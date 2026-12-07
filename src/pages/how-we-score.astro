@@ -49,7 +49,8 @@ import { SITE } from '../lib/site';
       <p><strong>Watchdogs have ties too.</strong> Where a watchdog has a funding or working relationship with a platform it reviews, we note it on that listing. For example, FOSI's members include Discord and Anthropic; Thorn helped Discord build teen protections; Anthropic and the OpenAI Foundation fund Common Sense Media's Youth AI Safety Institute.</p>
       <p><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.</p>
       <p><strong>Updated monthly.</strong> Each listing shows its review date. The site was last updated {formatDate(LAST_UPDATED)}.</p>
-      <p>{SITE.independence}</p>
+      <p><strong>Who runs this site.</strong> {SITE.independence} <a href={SITE.author.linkedin}>LinkedIn</a></p>
+      <p><strong>Corrections.</strong> Spot something wrong or out of date, including a platform disputing a rating? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with a link to the source, and we'll review it at the next monthly update or sooner.</p>
     </section>
   </div>
 </Base>

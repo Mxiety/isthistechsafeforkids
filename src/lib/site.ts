@@ -3,18 +3,20 @@ export const SITE = {
   domain: 'isthistechsafeforkids.com',
   subtitle:
     "Helping parents and policymakers track the safety of kids' tech, from lawsuits, to policy, to a review framework. With independent watchdogs cited for an extra layer of review.",
-  // TODO(Marie): confirm this statement before launch.
-  independence: '[Independence and funding statement to confirm before launch.]',
+  independence:
+    "This website is a self-funded project of a Child Advocacy and Policy Master's grad student with over nine years of experience in educational communications, translating research and policy for educator, social worker, health care professional and public audiences.",
   author: {
-    // TODO(Marie): confirm how you want your name shown.
     name: 'Marie Shanley',
     shortName: 'Marie',
     url: 'https://mxiety.com',
+    linkedin: 'https://www.linkedin.com/in/mariashanley16/',
   },
+  email: 'mxiety.marie@gmail.com',
+  ogImage: 'https://isthistechsafeforkids.com/og.png',
   organization: {
     '@type': 'Organization',
     name: 'Is This Tech Safe For Kids',
     url: 'https://isthistechsafeforkids.com',
-    logo: 'https://isthistechsafeforkids.com/favicon.svg',
+    logo: 'https://isthistechsafeforkids.com/logo.png',
   },
 } as const;

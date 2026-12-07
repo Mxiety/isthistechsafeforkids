@@ -36,13 +36,19 @@ const nav = [
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={SITE.ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${SITE.name}: kids' tech safety ratings`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={SITE.ogImage} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -71,7 +77,9 @@ const nav = [
         <div class="stack" style="--gap: 8px; max-width: 600px">
           <p class="footer-name">{SITE.name}</p>
           <p>{SITE.subtitle}</p>
-          <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled. {SITE.independence}</p>
+          <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled.</p>
+          <p>{SITE.independence} <a href={SITE.author.linkedin}>LinkedIn</a></p>
+          <p>Corrections, notes or want to get in touch? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
           <p>Last updated {formatDate(LAST_UPDATED)}.</p>
         </div>
         <nav aria-label="Footer" class="footer-nav">
@@ -112,6 +120,7 @@ const nav = [
     padding-top: 40px; padding-bottom: 40px;
   }
   .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
+  .site-footer p a { color: #fff; }
   .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: flex-start; }
   .footer-nav a { color: #fff; padding: 12px 0; }
 </style>
