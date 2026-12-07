@@ -20,13 +20,29 @@ eyebrow: "Method"
 heading: "How we score"
 
 # Sentence under the headline
-lead: "Every version of every platform is rated on the same four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
+lead: "Every version of every platform is rated on the four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
 
-# Heading and intro for the label tables, which the site builds
+# Heading and intro for the LAMP section. The label tables are built
 # from the tracker automatically (set showLabels to false to hide them)
 showLabels: true
 labelsHeading: "The four LAMP checks and their labels"
-labelsIntro: "LAMP is the guidelines checklist from the RGB LAMP framework. Each check has its own set of labels, and every version of a platform gets one label per check. Relationships and Biases (the R and B) are background every parent should know, explained on the RGB LAMP page, and are not rated."
+labelsIntro: "LAMP is a quick checklist for reviewing any app, game, device or AI tool. Apps, devices and games that let a parent adjust these settings are safer than those that don't. Every version of a platform gets one label for each check."
+
+# The four LAMP checks. "question" is the question parents ask;
+# "weLookAt" says what we check in each platform's settings.
+checks:
+  location:
+    question: "If the app requests location services, are they necessary? Who else will be able to see where your kid is?"
+    weLookAt: "Whether other people can see where a child is, and whether a parent can see or switch off location sharing."
+  access:
+    question: "Who will have access to your child through the tech? Will your account connect to theirs, use a shared email, share passwords?"
+    weLookAt: "Who can find a child, whether a child can sign up without a parent, and whether settings go through a parent."
+  messaging:
+    question: "Review who can speak with, message or interact with your child through the service."
+    weLookAt: "Who can message a child under default settings, and whether parents can review or approve contacts."
+  parentalControls:
+    question: "Under federal COPPA, no child under 13 should be able to make an account without a parent's permission. Safe apps always let a parent change settings for a child's safety."
+    weLookAt: "How many of the Location, Access and Messaging settings a parent controls."
 ---
 
 <!--
