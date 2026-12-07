@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isthistechsafeforkids.com/sitemap-index.xml

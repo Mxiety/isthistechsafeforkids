@@ -1,0 +1,64 @@
+---
+import { CHECK_INFO } from '../lib/data';
+import type { CheckKey, CheckVerdict } from '../lib/types';
+
+interface Props {
+  check: CheckKey;
+  verdict: CheckVerdict;
+}
+const { check, verdict } = Astro.props;
+const info = CHECK_INFO[check];
+const tone = { Meets: 'meets', 'Partially meets': 'partial', 'Does not meet': 'not', Unknown: 'unknown' }[verdict];
+const letterTone = info.group.startsWith('Guidelines') ? 'g' : check === 'relationships' ? 'r' : 'b';
+---
+<article class="tile">
+  <div class="head">
+    <span class:list={['letter', letterTone]} aria-hidden="true">{info.letter}</span>
+    <div>
+      <h4>{info.name}</h4>
+      <span class="group">{info.group}</span>
+    </div>
+  </div>
+  <p class="q">{info.question}</p>
+  <p class:list={['chip', tone]}>
+    {tone === 'meets' && (
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+    )}
+    {tone === 'partial' && (
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" /></svg>
+    )}
+    {tone === 'not' && (
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    )}
+    {tone === 'unknown' && (
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.7v.5" /><path d="M12 18v.01" /></svg>
+    )}
+    {verdict}
+  </p>
+</article>
+
+<style>
+  .tile {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .head { display: flex; align-items: center; gap: 12px; }
+  h4 { font: 600 1.0625rem/1.2 var(--font-head); margin: 0; }
+  .group { font: 500 0.75rem/1.2 var(--font-body); color: var(--muted); }
+  .letter {
+    width: 40px; height: 40px; border-radius: 10px; display: inline-flex; align-items: center;
+    justify-content: center; font: 700 1.25rem/1 var(--font-head); color: #fff; flex: none;
+  }
+  .letter.g { background: var(--amber); }
+  .letter.r { background: var(--red-letter); }
+  .letter.b { background: var(--blue-letter); }
+  .q { font-size: 0.875rem; line-height: 1.5; color: var(--ink-3); }
+  .chip {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+    font: 600 0.875rem/1 var(--font-body); padding: 8px 12px; border-radius: 999px;
+  }
+  .meets { color: var(--safe-fg); background: var(--safe-bg); }
+  .partial { color: var(--partial-fg); background: var(--partial-bg); }
+  .not { color: var(--notrec-fg); background: var(--notrec-bg); }
+  .unknown { color: var(--unknown-fg); background: var(--unknown-bg); }
+</style>

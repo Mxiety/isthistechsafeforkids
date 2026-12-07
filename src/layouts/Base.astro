@@ -1,0 +1,117 @@
+---
+import '../styles/global.css';
+import { LAST_UPDATED, formatDate } from '../lib/data';
+import { SITE } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  /** JSON-LD objects to add to the page */
+  schema?: object[];
+  current?: 'platforms' | 'rgb-lamp' | 'how-we-score';
+}
+
+const { title, description, schema = [], current } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const siteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: Astro.site?.href,
+  description: SITE.subtitle,
+  publisher: SITE.organization,
+};
+const nav = [
+  { href: '/#platforms', label: 'Platforms', key: 'platforms' },
+  { href: '/rgb-lamp/', label: 'RGB LAMP', key: 'rgb-lamp' },
+  { href: '/how-we-score/', label: 'How we score', key: 'how-we-score' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify([siteSchema, ...schema])} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a href="/" class="brand">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-name">{SITE.name}</span>
+        </a>
+        <nav aria-label="Main">
+          {nav.map((item) => (
+            <a href={item.href} aria-current={current === item.key ? 'page' : undefined}>{item.label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div class="stack" style="--gap: 8px; max-width: 600px">
+          <p class="footer-name">{SITE.name}</p>
+          <p>{SITE.subtitle}</p>
+          <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled. {SITE.independence}</p>
+          <p>Last updated {formatDate(LAST_UPDATED)}.</p>
+        </div>
+        <nav aria-label="Footer" class="footer-nav">
+          <a href="/rgb-lamp/">RGB LAMP</a>
+          <a href="/how-we-score/">How we score</a>
+          <a href={SITE.author.url}>About {SITE.author.shortName}</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header { background: var(--night); }
+  .header-row {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px 16px; padding-top: 14px; padding-bottom: 14px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
+  .brand-name { font: 700 1.25rem/1.1 var(--font-head); color: #fff; }
+  .brand-mark { position: relative; width: 40px; height: 32px; flex: none; }
+  .brand-mark span {
+    position: absolute; width: 22px; height: 22px; border-radius: 50%; mix-blend-mode: screen;
+  }
+  .brand-mark span:nth-child(1) { left: 0; top: 6px; background: #ff3b3b; }
+  .brand-mark span:nth-child(2) { left: 9px; top: 0; background: #2bd96b; }
+  .brand-mark span:nth-child(3) { left: 18px; top: 6px; background: #3b7bff; }
+  header nav { display: flex; flex-wrap: wrap; gap: 6px; }
+  header nav a {
+    font: 500 0.9375rem/1 var(--font-body); color: #d7dae0; text-decoration: none;
+    padding: 14px; border-radius: 8px;
+  }
+  header nav a:hover { color: #fff; background: var(--night-2); }
+  header nav a[aria-current='page'] { color: #fff; background: var(--night-2); }
+  .site-footer { background: var(--night); color: #c9cdd4; margin-top: 64px; font-size: 0.875rem; }
+  .footer-row {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px;
+    padding-top: 40px; padding-bottom: 40px;
+  }
+  .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
+  .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: flex-start; }
+  .footer-nav a { color: #fff; padding: 12px 0; }
+</style>

@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import { CHECK_INFO, LAST_UPDATED, formatDate } from '../lib/data';
+import { CHECK_KEYS } from '../lib/types';
+import { SITE } from '../lib/site';
+
+const applied: Record<string, string> = {
+  location: "What location data the platform collects, whether it's needed, and whether other users can see a child's location.",
+  access: "Who can find, friend or join a child's spaces; how the platform checks age; how parent and child accounts connect.",
+  messaging: 'Default message, chat, voice, video and friend-request settings for minors, and whether strangers can reach them.',
+  parentalControls: 'Whether under-13 rules are enforced; what a parent can see and change; whether a child can switch it off.',
+  relationships: 'Whether the tools help parents and kids talk and use it together (co-use, shared visibility, family guides), not only monitoring.',
+  biases: "How the platform uses a child's interests: recommendation algorithms, targeted ads, spending prompts, exposure to manipulation or misinformation.",
+};
+---
+<Base
+  title={`How We Score Kids' Tech | ${SITE.name}`}
+  description="How every platform is rated: six checks, four check verdicts, three overall verdicts, independent sources for and against, and monthly updates."
+  current="how-we-score"
+>
+  <div class="wrap page">
+    <header class="stack" style="--gap: 16px">
+      <p class="eyebrow">Method</p>
+      <h1>How we score</h1>
+      <p class="lead">Every version of every platform is rated on the same six checks, then given one overall verdict. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
+    </header>
+
+    <section class="card stack" style="--gap: 16px" aria-labelledby="overall">
+      <h2 id="overall">Overall verdicts</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Safer choice</strong></td><td>Meets most checks with no serious open findings.</td></tr>
+            <tr><td><strong>Use with caution</strong></td><td>Usable for the stated ages with parent setup and ongoing conversation.</td></tr>
+            <tr><td><strong>Not recommended</strong></td><td>Serious gaps for the ages it attracts.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
+      <h2 id="checks">The six checks</h2>
+      <p>The checks come from the <a href="/rgb-lamp/">RGB LAMP framework</a>. Each one gets its own verdict.</p>
+      <div class="table-scroll">
+        <table style="min-width: 640px">
+          <thead><tr><th scope="col">Check</th><th scope="col">The question</th><th scope="col">What we look at</th></tr></thead>
+          <tbody>
+            {CHECK_KEYS.map((k) => (
+              <tr><td><strong>{CHECK_INFO[k].letter}: {CHECK_INFO[k].name}</strong></td><td>{CHECK_INFO[k].question}</td><td>{applied[k]}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Content, the C in the full CLAMP version of the framework, is not scored yet.</p>
+    </section>
+
+    <section class="card stack" style="--gap: 16px" aria-labelledby="check-verdicts">
+      <h2 id="check-verdicts">Verdicts for each check</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Meets</strong></td><td>Official policy covers the question and no independent finding in the last 12 months shows it failing.</td></tr>
+            <tr><td><strong>Partially meets</strong></td><td>Policy covers part of the question, or covers it but independent findings show gaps in practice.</td></tr>
+            <tr><td><strong>Does not meet</strong></td><td>No meaningful policy, or independent findings show the policy is not working.</td></tr>
+            <tr><td><strong>Unknown</strong></td><td>Not enough public information to judge yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card prose" aria-labelledby="sources">
+      <h2 id="sources" style="margin-top: 0">Sources and independence</h2>
+      <p><strong>Both sides, every time.</strong> Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Sources include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.</p>
+      <p><strong>"No Implementation Independent Review Yet."</strong> When a platform announces a policy that no independent group has tested, we say so. Ratings that rest mainly on company documentation say that too.</p>
+      <p><strong>Company-funded research is labeled.</strong> When a platform pays for a study of its own features, we note it.</p>
+      <p><strong>Watchdogs have ties too.</strong> Where a watchdog has a funding or working relationship with a platform it reviews, we note it on that listing. For example, FOSI's members include Discord and Anthropic; Thorn helped Discord build teen protections; Anthropic and the OpenAI Foundation fund Common Sense Media's Youth AI Safety Institute.</p>
+      <p><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.</p>
+      <p><strong>Updated monthly.</strong> Each listing shows its review date. The site was last updated {formatDate(LAST_UPDATED)}.</p>
+      <p>{SITE.independence}</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { display: flex; flex-direction: column; gap: 32px; padding-top: 40px; }
+  header .lead { max-width: 760px; color: var(--ink-2); }
+</style>

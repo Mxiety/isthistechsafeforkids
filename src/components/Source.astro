@@ -1,0 +1,18 @@
+---
+import type { SourceLink } from '../lib/types';
+
+/** Renders the site-wide citation pattern: "Source: Page name" with the page name linked. */
+interface Props {
+  source?: SourceLink;
+}
+const { source } = Astro.props;
+---
+{source ? (
+  <span class="source">Source: <a href={source.url} rel="noopener">{source.label}</a></span>
+) : (
+  <span class="source">Source: needed</span>
+)}
+
+<style>
+  .source { font-size: 0.8125rem; color: var(--muted); }
+</style>

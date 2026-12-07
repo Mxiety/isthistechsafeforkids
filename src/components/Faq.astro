@@ -1,0 +1,23 @@
+---
+export interface FaqItem {
+  q: string;
+  /** Plain-text answer, used for the page and for structured data */
+  a: string;
+  link?: { label: string; url: string };
+}
+interface Props {
+  items: FaqItem[];
+}
+const { items } = Astro.props;
+---
+<div class="faqs">
+  {items.map((item) => (
+    <details class="faq">
+      <summary>{item.q}</summary>
+      <div>
+        <p>{item.a}</p>
+        {item.link && <p style="margin-top: 8px">Source: <a href={item.link.url}>{item.link.label}</a></p>}
+      </div>
+    </details>
+  ))}
+</div>

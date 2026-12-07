@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import ListingSection from '../../components/ListingSection.astro';
+import PlatformPicker from '../../components/PlatformPicker.astro';
+import VerdictBadge from '../../components/VerdictBadge.astro';
+import Faq from '../../components/Faq.astro';
+import { PLATFORMS, formatDate, slugify } from '../../lib/data';
+import { platformFaqs, faqSchema } from '../../lib/faq';
+import { SITE } from '../../lib/site';
+import type { Platform } from '../../lib/types';
+
+export function getStaticPaths() {
+  return PLATFORMS.map((platform) => ({ params: { slug: platform.slug }, props: { platform } }));
+}
+
+interface Props {
+  platform: Platform;
+}
+const { platform } = Astro.props;
+const reviewed = platform.listings.map((l) => l.reviewed).sort().at(-1) ?? '';
+const monthYear = formatDate(reviewed, 'month');
+const title = `Is ${platform.name} Safe for Kids? Ratings, Parental Controls and Lawsuits (Updated ${monthYear})`;
+const description = `Independent rating of ${platform.name} for parents: what ${platform.company === platform.name ? platform.name : `${platform.name} (${platform.company})`} promises, what testers and courts found, and the settings to change tonight. Updated monthly.`;
+const faqs = platformFaqs(platform);
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: `Is ${platform.name} safe for kids?`,
+    description,
+    dateModified: reviewed,
+    author: { '@type': 'Person', name: SITE.author.name, url: SITE.author.url },
+    publisher: SITE.organization,
+    mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+  },
+  faqSchema(faqs),
+];
+---
+<Base title={title} description={description} schema={schema} current="platforms">
+  <section class="hero">
+    <div class="wrap stack" style="--gap: 20px">
+      <p class="kicker">Reviewed {formatDate(reviewed)} · Updated monthly</p>
+      <h1>Is {platform.name} safe for kids?</h1>
+      <p class="lead hero-lead">Made by {platform.company}. Each version is rated on its own against the same six checks, with sources for and against.</p>
+      <PlatformPicker selected={platform.slug} label="Switch platform" />
+    </div>
+  </section>
+
+  <div class="wrap content">
+    <nav class="card versions" aria-label={`${platform.name} versions`}>
+      <p class="eyebrow">Versions of {platform.name}</p>
+      <ul>
+        {platform.listings.map((l) => (
+          <li>
+            <a href={`#${slugify(l.version)}`}>{l.version}</a>
+            <VerdictBadge verdict={l.verdict} size="small" />
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    {platform.listings.map((l) => <ListingSection listing={l} platformName={platform.name} />)}
+
+    <section class="card stack" style="--gap: 12px" aria-labelledby="faq-title">
+      <p class="eyebrow">Common questions</p>
+      <h2 id="faq-title">{platform.name}: questions parents ask</h2>
+      <Faq items={faqs} />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .hero { background: var(--night); color: #fff; padding: 40px 0 88px; }
+  .hero h1 { color: #fff; }
+  .kicker { font: 600 0.8125rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #ffc266; }
+  .hero-lead { color: #c9cdd4; max-width: 720px; }
+  .content { margin-top: -56px; display: flex; flex-direction: column; gap: 48px; }
+  .versions ul { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .versions li {
+    display: flex; align-items: center; gap: 10px; border: 1.5px solid #d6d3cb; border-radius: 999px;
+    padding: 6px 8px 6px 16px; min-height: 44px;
+  }
+  .versions a { font-weight: 500; color: var(--ink); text-decoration: none; }
+  .versions a:hover { text-decoration: underline; }
+</style>

@@ -1,0 +1,50 @@
+---
+import { PLATFORMS } from '../lib/data';
+
+interface Props {
+  selected?: string;
+  label?: string;
+}
+const { selected, label = 'Pick a platform' } = Astro.props;
+---
+<form class="picker" action="/platforms/" method="get" data-picker>
+  <label for="platform-select">{label}</label>
+  <div class="row">
+    <select id="platform-select" name="p">
+      {!selected && <option value="" disabled selected>Choose one</option>}
+      {PLATFORMS.map((p) => (
+        <option value={p.slug} selected={p.slug === selected}>{p.name}</option>
+      ))}
+    </select>
+    <button type="submit">Go</button>
+  </div>
+</form>
+
+<script>
+  // Jump straight to the platform's page when a choice is made.
+  document.querySelectorAll<HTMLFormElement>('[data-picker]').forEach((form) => {
+    const select = form.querySelector('select');
+    const go = () => {
+      if (select && select.value) window.location.href = `/platforms/${select.value}/`;
+    };
+    select?.addEventListener('change', go);
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      go();
+    });
+  });
+</script>
+
+<style>
+  .picker { display: flex; flex-direction: column; gap: 8px; max-width: 460px; width: 100%; }
+  label { font: 600 0.875rem/1 var(--font-body); color: #fff; }
+  .row { display: flex; gap: 8px; }
+  select {
+    flex: 1; font: 500 1.125rem/1.2 var(--font-body); color: var(--ink); background: #fff;
+    border: 0; border-radius: 10px; padding: 14px 16px; min-height: 52px;
+  }
+  button {
+    font: 600 1rem/1 var(--font-body); color: var(--ink); background: #ffc266; border: 0;
+    border-radius: 10px; padding: 0 20px; min-height: 52px; cursor: pointer;
+  }
+</style>
