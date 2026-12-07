@@ -76,7 +76,7 @@ export const CHECK_INFO: Record<CheckKey, { letter: string; name: string; group:
   access: { letter: 'A', name: 'Access', group: 'Guidelines (LAMP)', question: 'Who can reach your child or their information? Are accounts linked or shared?' },
   messaging: { letter: 'M', name: 'Messaging', group: 'Guidelines (LAMP)', question: 'Who can message, talk to or interact with your child?' },
   parentalControls: { letter: 'P', name: 'Parental controls', group: 'Guidelines (LAMP)', question: 'Can a parent change the settings that matter, and keep them changed?' },
-  relationships: { letter: 'R', name: 'Relationships', group: 'Foundation (RGB)', question: 'Do the tools help you stay curious about and connected to what your child does?' },
+  relationships: { letter: 'R', name: 'Relationships', group: 'Foundation (RGB)', question: 'Does this tech product naturally help build relationships?' },
   biases: { letter: 'B', name: 'Biases', group: 'Foundation (RGB)', question: 'Does the design steer your child by what they are drawn to: feeds, ads, purchases?' },
 };
 

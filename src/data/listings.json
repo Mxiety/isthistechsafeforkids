@@ -132,7 +132,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Does not meet",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -155,7 +155,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Does not meet",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -335,7 +335,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Meets",
+      "relationships": "Partially meets",
       "biases": "Meets"
     },
     "reviewed": "2026-12-06"
@@ -427,7 +427,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -450,7 +450,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -473,7 +473,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -496,7 +496,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -519,7 +519,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -565,7 +565,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -588,7 +588,7 @@
       "access": "Does not meet",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -611,7 +611,7 @@
       "access": "Partially meets",
       "messaging": "Meets",
       "parentalControls": "Does not meet",
-      "relationships": "Unknown",
+      "relationships": "Does not meet",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -634,7 +634,7 @@
       "access": "Meets",
       "messaging": "Meets",
       "parentalControls": "Partially meets",
-      "relationships": "Unknown",
+      "relationships": "Meets",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -653,7 +653,7 @@
       "access": "Unknown",
       "messaging": "Meets",
       "parentalControls": "Unknown",
-      "relationships": "Unknown",
+      "relationships": "Meets",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -699,7 +699,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -722,7 +722,7 @@
       "access": "Meets",
       "messaging": "Meets",
       "parentalControls": "Partially meets",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Meets"
     },
     "reviewed": "2026-12-06"
@@ -745,7 +745,7 @@
       "access": "Meets",
       "messaging": "Meets",
       "parentalControls": "Partially meets",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Meets"
     },
     "reviewed": "2026-12-06"
@@ -768,7 +768,7 @@
       "access": "Partially meets",
       "messaging": "Meets",
       "parentalControls": "Meets",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -791,7 +791,7 @@
       "access": "Partially meets",
       "messaging": "Unknown",
       "parentalControls": "Meets",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Partially meets"
     },
     "reviewed": "2026-12-06"
@@ -814,7 +814,7 @@
       "access": "Partially meets",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -837,7 +837,7 @@
       "access": "Does not meet",
       "messaging": "Partially meets",
       "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
+      "relationships": "Meets",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
@@ -883,7 +883,7 @@
       "access": "Meets",
       "messaging": "Meets",
       "parentalControls": "Meets",
-      "relationships": "Meets",
+      "relationships": "Does not meet",
       "biases": "Does not meet"
     },
     "reviewed": "2026-12-06"
