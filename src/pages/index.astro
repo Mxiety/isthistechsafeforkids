@@ -7,10 +7,6 @@ import { LISTINGS, PLATFORMS, LAST_UPDATED, formatDate } from '../lib/data';
 import { faqSchema } from '../lib/faq';
 import { SITE } from '../lib/site';
 
-const safer = PLATFORMS.flatMap((p) =>
-  p.listings.filter((l) => l.verdict === 'Safer choice').map((l) => `${p.name} (${l.version})`),
-);
-
 const faqs: FaqItem[] = [
   {
     q: 'How do I know if an app is safe for my child?',
@@ -27,10 +23,6 @@ const faqs: FaqItem[] = [
     link: { label: 'UCF: Apps to keep children safe online may be counterproductive', url: 'https://www.ucf.edu/news/apps-keep-children-safe-online-may-counterproductive/' },
   },
   {
-    q: 'What do "Safer choice," "Use with caution" and "Not recommended" mean?',
-    a: 'Safer choice: meets most checks with no serious open findings. Use with caution: usable for the stated ages with parent setup and ongoing conversation. Not recommended: serious gaps for the ages it attracts.',
-  },
-  {
     q: 'Why does the app get a different rating than the website?',
     a: 'Features differ by version. For example, Instagram Map is only in the mobile app, and most TikTok and YouTube videos can be watched on the web without signing in, so no teen protections apply. Each version is rated on its own.',
   },
@@ -41,10 +33,6 @@ const faqs: FaqItem[] = [
   {
     q: 'How often are ratings updated?',
     a: `Every month. Each listing shows its review date; the site was last updated ${formatDate(LAST_UPDATED)}.`,
-  },
-  {
-    q: 'Which apps are safest for young kids?',
-    a: safer.length ? `These listings currently rate Safer choice: ${safer.join(', ')}.` : 'No listing currently rates Safer choice.',
   },
   {
     q: 'What should I do if a stranger contacts my child online or threatens to share images?',

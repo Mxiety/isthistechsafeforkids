@@ -22,11 +22,10 @@ function joinVersions(p: Platform, pick: (v: Platform['listings'][number]) => st
 /** The same questions on every platform page, answered from that platform's rows. */
 export function platformFaqs(p: Platform): FaqItem[] {
   const first = p.listings[0];
-  const verdicts = joinVersions(p, (l) => l.verdict);
   const items: FaqItem[] = [
     {
       q: `Is ${p.name} safe for kids?`,
-      a: `We rate ${p.name} as follows: ${verdicts}. ${first.whatParentsShouldKnow.split('. ')[0].replace(/\.$/, '')}.`,
+      a: `${first.whatParentsShouldKnow.split('. ')[0].replace(/\.$/, '')}. Each version of ${p.name} is rated on seven RGB LAMP checks; see the ratings below.`,
     },
     {
       q: `What age is ${p.name} for?`,
@@ -45,7 +44,7 @@ export function platformFaqs(p: Platform): FaqItem[] {
   if (p.listings.length > 1) {
     items.push({
       q: `Why does ${p.name} have more than one rating?`,
-      a: `Each version is rated on its own because features and settings differ: ${p.listings.map((l) => `${l.version} (${l.verdict})`).join(', ')}.`,
+      a: `Each version is rated on its own because features and settings differ: ${p.listings.map((l) => l.version).join(', ')}.`,
     });
   }
   return items;

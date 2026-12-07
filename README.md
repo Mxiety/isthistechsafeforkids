@@ -19,7 +19,6 @@ Built with [Astro](https://astro.build) and TypeScript. Every page is generated 
 
 Allowed values:
 
-- `verdict`: `Safer choice`, `Use with caution`, `Not recommended`
 - each check: one of the labels listed for it in `src/lib/labels.ts` (same words as the tracker's Criteria Key), or `Unknown`
 - `reviewed`: a date like `2026-12-06`
 

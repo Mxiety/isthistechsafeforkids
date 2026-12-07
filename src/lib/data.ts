@@ -4,12 +4,10 @@ import { DETAILS } from '../data/details';
 import { CHECK_LABELS } from './labels';
 import {
   CHECK_KEYS,
-  VERDICTS,
   type CheckKey,
   type CheckVerdict,
   type Listing,
   type Platform,
-  type Verdict,
 } from './types';
 
 /**
@@ -24,9 +22,6 @@ function validate(rows: unknown[]): Listing[] {
       if (typeof r[field] !== 'string' || r[field].trim() === '') {
         throw new Error(`${where}: "${field}" is missing`);
       }
-    }
-    if (!VERDICTS.includes(r.verdict)) {
-      throw new Error(`${where}: verdict "${r.verdict}" must be one of ${VERDICTS.join(', ')}`);
     }
     for (const key of CHECK_KEYS) {
       const allowed = CHECK_LABELS[key].map((l) => l.label);
@@ -43,7 +38,6 @@ function validate(rows: unknown[]): Listing[] {
     const listing: Listing = {
       platform: r.platform,
       version: r.version,
-      verdict: r.verdict as Verdict,
       ages: r.ages,
       proofOfAge: r.proofOfAge,
       whatParentsShouldKnow: r.whatParentsShouldKnow,

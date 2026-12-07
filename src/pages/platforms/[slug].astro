@@ -2,7 +2,6 @@
 import Base from '../../layouts/Base.astro';
 import ListingSection from '../../components/ListingSection.astro';
 import PlatformPicker from '../../components/PlatformPicker.astro';
-import VerdictBadge from '../../components/VerdictBadge.astro';
 import Faq from '../../components/Faq.astro';
 import { PLATFORMS, formatDate, slugify } from '../../lib/data';
 import { platformFaqs, faqSchema } from '../../lib/faq';
@@ -53,7 +52,6 @@ const schema = [
         {platform.listings.map((l) => (
           <li>
             <a href={`#${slugify(l.version)}`}>{l.version}</a>
-            <VerdictBadge verdict={l.verdict} size="small" />
           </li>
         ))}
       </ul>

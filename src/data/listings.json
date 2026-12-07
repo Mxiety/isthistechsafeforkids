@@ -2,7 +2,6 @@
   {
     "platform": "Discord",
     "version": "Web & desktop app",
-    "verdict": "Use with caution",
     "ages": "13+ (Discord bans under 13)",
     "proofOfAge": {
       "answer": "Usually just a birth date; a face scan or ID only for age-restricted spaces.",
@@ -26,7 +25,6 @@
   {
     "platform": "Discord",
     "version": "Mobile app",
-    "verdict": "Use with caution",
     "ages": "13+ (Discord bans under 13)",
     "proofOfAge": {
       "answer": "Usually just a birth date; a face scan or ID only for age-restricted spaces.",
@@ -50,7 +48,6 @@
   {
     "platform": "ChatGPT",
     "version": "Web & desktop app",
-    "verdict": "Not recommended",
     "ages": "13+ (under 13 not allowed)",
     "proofOfAge": {
       "answer": "Birth date and AI age prediction; a selfie or ID only if flagged.",
@@ -74,7 +71,6 @@
   {
     "platform": "ChatGPT",
     "version": "Mobile app",
-    "verdict": "Not recommended",
     "ages": "13+ (under 13 not allowed)",
     "proofOfAge": {
       "answer": "Birth date and AI age prediction; a selfie or ID only if flagged.",
@@ -98,7 +94,6 @@
   {
     "platform": "ChatGPT",
     "version": "ChatGPT for Teens (13-17)",
-    "verdict": "Not recommended",
     "ages": "13-17 (applied automatically)",
     "proofOfAge": {
       "answer": "Birth date or AI age prediction; leaving Teens takes a selfie or ID.",
@@ -122,7 +117,6 @@
   {
     "platform": "Claude",
     "version": "Web & desktop app",
-    "verdict": "Not recommended",
     "ages": "18+ only (no teen accounts)",
     "proofOfAge": {
       "answer": "Yes, by checking a box; a selfie or ID only if flagged.",
@@ -146,7 +140,6 @@
   {
     "platform": "Claude",
     "version": "Mobile app",
-    "verdict": "Not recommended",
     "ages": "18+ only (no teen accounts)",
     "proofOfAge": {
       "answer": "A checkbox, plus app-store age info in some US states.",
@@ -170,7 +163,6 @@
   {
     "platform": "Xbox",
     "version": "Console",
-    "verdict": "Safer choice",
     "ages": "All ages with a child account linked to a parent",
     "proofOfAge": {
       "answer": "Birth date; a parent approves child accounts. Face scan or ID only where the law requires it.",
@@ -194,7 +186,6 @@
   {
     "platform": "Xbox",
     "version": "PC & cloud",
-    "verdict": "Use with caution",
     "ages": "All ages with a child account linked to a parent",
     "proofOfAge": {
       "answer": "Birth date; a parent approves child accounts. Face scan or ID only where the law requires it.",
@@ -218,7 +209,6 @@
   {
     "platform": "Xbox",
     "version": "Xbox mobile app",
-    "verdict": "Use with caution",
     "ages": "All ages with a child account linked to a parent",
     "proofOfAge": {
       "answer": "Birth date; a parent approves child accounts. Face scan or ID only where the law requires it.",
@@ -242,7 +232,6 @@
   {
     "platform": "Minecraft",
     "version": "Bedrock Edition",
-    "verdict": "Use with caution",
     "ages": "8+ per Common Sense Media; rated E10+",
     "proofOfAge": {
       "answer": "Birth date; a parent consents for under-18s.",
@@ -266,7 +255,6 @@
   {
     "platform": "Minecraft",
     "version": "Java Edition",
-    "verdict": "Use with caution",
     "ages": "8+ per Common Sense Media; rated E10+",
     "proofOfAge": {
       "answer": "Birth date; a parent consents for under-18s.",
@@ -290,7 +278,6 @@
   {
     "platform": "Minecraft",
     "version": "Minecraft Education",
-    "verdict": "Safer choice",
     "ages": "School-age students (school accounts)",
     "proofOfAge": {
       "answer": "School-issued accounts. Source needed."
@@ -310,7 +297,6 @@
   {
     "platform": "Nintendo",
     "version": "Console (Switch 2 & Switch)",
-    "verdict": "Safer choice",
     "ages": "All ages; GameChat needs a parent's setup for under-16s",
     "proofOfAge": {
       "answer": "A parent creates it and confirms with a 50-cent card charge (kids 12 and under).",
@@ -334,7 +320,6 @@
   {
     "platform": "Nintendo",
     "version": "Nintendo Switch App (phone)",
-    "verdict": "Use with caution",
     "ages": "Follows the child's Nintendo Account",
     "proofOfAge": {
       "answer": "Follows the parent-created Nintendo Account.",
@@ -358,7 +343,6 @@
   {
     "platform": "Roblox",
     "version": "Web & desktop app",
-    "verdict": "Use with caution",
     "ages": "Roblox Kids (5-8), Select (9-15), standard (16+)",
     "proofOfAge": {
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
@@ -382,7 +366,6 @@
   {
     "platform": "Roblox",
     "version": "Mobile app",
-    "verdict": "Use with caution",
     "ages": "Roblox Kids (5-8), Select (9-15), standard (16+)",
     "proofOfAge": {
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
@@ -406,7 +389,6 @@
   {
     "platform": "Roblox",
     "version": "Consoles & VR",
-    "verdict": "Use with caution",
     "ages": "Roblox Kids (5-8), Select (9-15), standard (16+)",
     "proofOfAge": {
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
@@ -430,7 +412,6 @@
   {
     "platform": "Instagram",
     "version": "Teen Accounts (13-17)",
-    "verdict": "Use with caution",
     "ages": "13+; Teen Accounts 13-17; no accounts under 13",
     "proofOfAge": {
       "answer": "Birth date and AI prediction; many must send a video selfie or ID.",
@@ -454,7 +435,6 @@
   {
     "platform": "Instagram",
     "version": "Mobile app",
-    "verdict": "Use with caution",
     "ages": "13+; Teen Accounts 13-17",
     "proofOfAge": {
       "answer": "Birth date and AI prediction; many must send a video selfie or ID.",
@@ -478,7 +458,6 @@
   {
     "platform": "Instagram",
     "version": "Web",
-    "verdict": "Use with caution",
     "ages": "13+; Teen Accounts 13-17",
     "proofOfAge": {
       "answer": "Birth date and AI prediction; many must send a video selfie or ID.",
@@ -502,7 +481,6 @@
   {
     "platform": "Facebook",
     "version": "App & web (Teen Accounts)",
-    "verdict": "Use with caution",
     "ages": "13+; Teen Accounts 13-17",
     "proofOfAge": {
       "answer": "Birth date and age prediction; a face check if Meta questions it.",
@@ -526,7 +504,6 @@
   {
     "platform": "Facebook",
     "version": "Messenger (Teen Accounts)",
-    "verdict": "Use with caution",
     "ages": "13+; Teen Accounts 13-17",
     "proofOfAge": {
       "answer": "Birth date and age prediction; a face check if Meta questions it.",
@@ -550,7 +527,6 @@
   {
     "platform": "Facebook",
     "version": "Messenger Kids (under 13)",
-    "verdict": "Safer choice",
     "ages": "Under 13; a parent sets it up",
     "proofOfAge": {
       "answer": "No check needed: only a parent can create it.",
@@ -574,7 +550,6 @@
   {
     "platform": "TikTok",
     "version": "Mobile app (teens 13-17)",
-    "verdict": "Use with caution",
     "ages": "13+; separate under-13 experience in the US",
     "proofOfAge": {
       "answer": "Birth date; a face scan, card or ID if flagged.",
@@ -598,7 +573,6 @@
   {
     "platform": "TikTok",
     "version": "Web",
-    "verdict": "Use with caution",
     "ages": "13+; teen accounts 13-17",
     "proofOfAge": {
       "answer": "None to watch: most videos play without an account.",
@@ -622,7 +596,6 @@
   {
     "platform": "TikTok",
     "version": "Under-13 experience (US)",
-    "verdict": "Use with caution",
     "ages": "Under 13, US only",
     "proofOfAge": {
       "answer": "Birth date only.",
@@ -646,7 +619,6 @@
   {
     "platform": "Imagine Island",
     "version": "imagineisland.game",
-    "verdict": "Safer choice",
     "ages": "Designed for kids under 13; ESRB E",
     "proofOfAge": {
       "answer": "A parent verifies through k-ID.",
@@ -670,7 +642,6 @@
   {
     "platform": "Imagine Island",
     "version": "On CrazyGames",
-    "verdict": "Use with caution",
     "ages": "Designed for kids under 13",
     "proofOfAge": {
       "answer": "Unknown."
@@ -690,7 +661,6 @@
   {
     "platform": "PlayStation",
     "version": "Console (PS5 & PS4)",
-    "verdict": "Safer choice",
     "ages": "Child accounts managed by a parent",
     "proofOfAge": {
       "answer": "A parent creates child accounts; UK and Ireland adults verify by face scan or ID.",
@@ -714,7 +684,6 @@
   {
     "platform": "PlayStation",
     "version": "PlayStation App (phone)",
-    "verdict": "Use with caution",
     "ages": "Child accounts managed by a parent",
     "proofOfAge": {
       "answer": "A parent creates child accounts; UK and Ireland adults verify by face scan or ID.",
@@ -738,7 +707,6 @@
   {
     "platform": "PBS KIDS Games",
     "version": "App (phone & tablet)",
-    "verdict": "Safer choice",
     "ages": "About 3-8",
     "proofOfAge": {
       "answer": "Not needed: no accounts or logins.",
@@ -762,7 +730,6 @@
   {
     "platform": "PBS KIDS Games",
     "version": "pbskids.org",
-    "verdict": "Safer choice",
     "ages": "About 3-8",
     "proofOfAge": {
       "answer": "Not needed: no accounts or logins.",
@@ -786,7 +753,6 @@
   {
     "platform": "Netflix",
     "version": "Kids profile",
-    "verdict": "Safer choice",
     "ages": "Kids profile intended for 12 and under",
     "proofOfAge": {
       "answer": "No check: the adult account holder sets up profiles.",
@@ -810,7 +776,6 @@
   {
     "platform": "Netflix",
     "version": "Standard profile & Netflix Games",
-    "verdict": "Use with caution",
     "ages": "Any age, set by maturity rating",
     "proofOfAge": {
       "answer": "No check: the adult account holder sets up profiles.",
@@ -834,7 +799,6 @@
   {
     "platform": "YouTube",
     "version": "Mobile app (teens 13-17)",
-    "verdict": "Use with caution",
     "ages": "13+ for own account",
     "proofOfAge": {
       "answer": "Birth date and AI age estimation (US).",
@@ -858,7 +822,6 @@
   {
     "platform": "YouTube",
     "version": "Web",
-    "verdict": "Use with caution",
     "ages": "13+ for own account",
     "proofOfAge": {
       "answer": "None when signed out.",
@@ -882,7 +845,6 @@
   {
     "platform": "YouTube",
     "version": "Supervised for pre-teens",
-    "verdict": "Use with caution",
     "ages": "Under 13; parent picks 9+, 13+ or most of YouTube",
     "proofOfAge": {
       "answer": "A parent sets it up in Google Family Link.",
@@ -906,7 +868,6 @@
   {
     "platform": "YouTube Kids",
     "version": "YouTube Kids app",
-    "verdict": "Use with caution",
     "ages": "Up to 12; Common Sense Media suggests 7+",
     "proofOfAge": {
       "answer": "A parent sets it up; the lock is a math problem unless you add a passcode.",

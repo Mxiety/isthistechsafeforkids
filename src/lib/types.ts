@@ -1,6 +1,3 @@
-export const VERDICTS = ['Safer choice', 'Use with caution', 'Not recommended'] as const;
-export type Verdict = (typeof VERDICTS)[number];
-
 /** Order shown on the site: R, G, B, then the LAMP checklist inside Guidelines. */
 export const CHECK_KEYS = [
   'relationships',
@@ -51,7 +48,6 @@ export interface Detail {
 export interface Listing {
   platform: string;
   version: string;
-  verdict: Verdict;
   ages: string;
   proofOfAge: { answer: string; source?: SourceLink };
   whatParentsShouldKnow: string;

@@ -1,5 +1,4 @@
 ---
-import VerdictBadge from './VerdictBadge.astro';
 import CheckTile from './CheckTile.astro';
 import Source from './Source.astro';
 import { CHECK_KEYS, type Listing } from '../lib/types';
@@ -16,8 +15,6 @@ const d = listing.detail;
 <section id={id} class="listing" aria-labelledby={`${id}-title`}>
   <div class="card summary">
     <div class="side stack" style="--gap: 16px">
-      <p class="eyebrow">Overall verdict</p>
-      <VerdictBadge verdict={listing.verdict} />
       <div class="stack" style="--gap: 4px">
         <p class="eyebrow">Ages</p>
         <p class="fact">{listing.ages}</p>
@@ -27,7 +24,7 @@ const d = listing.detail;
         <p class="fact">{listing.proofOfAge.answer}</p>
         <Source source={listing.proofOfAge.source} />
       </div>
-      <p class="small">Reviewed {formatDate(listing.reviewed)}. <a href="/how-we-score/">How verdicts work</a></p>
+      <p class="small">Reviewed {formatDate(listing.reviewed)}. <a href="/how-we-score/">How we score</a></p>
     </div>
     <div class="main stack" style="--gap: 10px">
       <h2 id={`${id}-title`}>{platformName}: {listing.version}</h2>

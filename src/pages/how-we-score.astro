@@ -9,31 +9,17 @@ import { SITE } from '../lib/site';
 ---
 <Base
   title={`How We Score Kids' Tech | ${SITE.name}`}
-  description="How every platform is rated: seven RGB LAMP checks, each with its own labels, three overall verdicts, independent sources for and against, and monthly updates."
+  description="How every platform is rated: seven RGB LAMP checks, each with its own labels, independent sources for and against, and monthly updates."
   current="how-we-score"
 >
   <div class="wrap page">
     <header class="stack" style="--gap: 16px">
       <p class="eyebrow">Method</p>
       <h1>How we score</h1>
-      <p class="lead">Every version of every platform is rated on the same seven checks, then given one overall verdict. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
+      <p class="lead">Every version of every platform is rated on the same seven checks. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
     </header>
 
-    <section class="card stack" style="--gap: 16px" aria-labelledby="overall">
-      <h2 id="overall">Overall verdicts</h2>
-      <div class="table-scroll">
-        <table>
-          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Safer choice</strong></td><td>Mostly protective labels across the checks, with no serious open findings.</td></tr>
-            <tr><td><strong>Use with caution</strong></td><td>Usable for the stated ages with parent setup and ongoing conversation.</td></tr>
-            <tr><td><strong>Not recommended</strong></td><td>Serious gaps for the ages it attracts.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
+        <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
       <h2 id="checks">The seven checks and their labels</h2>
       <p>The checks come from the <a href="/rgb-lamp/">RGB LAMP framework</a>: Relationships, Guidelines and Biases, plus the LAMP checklist inside Guidelines. Each check has its own set of labels, and every version of a platform gets one label per check.</p>
       {CHECK_KEYS.map((k) => (

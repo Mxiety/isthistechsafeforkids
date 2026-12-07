@@ -1,5 +1,4 @@
 ---
-import VerdictBadge from './VerdictBadge.astro';
 import { PLATFORMS } from '../lib/data';
 ---
 <ul class="grid-auto platforms" role="list">
@@ -12,7 +11,6 @@ import { PLATFORMS } from '../lib/data';
           {p.listings.map((l) => (
             <span class="row">
               <span>{l.version}</span>
-              <VerdictBadge verdict={l.verdict} size="small" />
             </span>
           ))}
         </span>
