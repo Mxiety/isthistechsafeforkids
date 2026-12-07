@@ -1,5 +1,6 @@
 ---
 import { CHECK_INFO } from '../lib/data';
+import { labelFor } from '../lib/labels';
 import type { CheckKey, CheckVerdict } from '../lib/types';
 
 interface Props {
@@ -8,8 +9,9 @@ interface Props {
 }
 const { check, verdict } = Astro.props;
 const info = CHECK_INFO[check];
-const tone = { Meets: 'meets', 'Partially meets': 'partial', 'Does not meet': 'not', Unknown: 'unknown' }[verdict];
-const letterTone = info.group.startsWith('Guidelines') ? 'g' : check === 'relationships' ? 'r' : 'b';
+const label = labelFor(check, verdict);
+const tone = label?.tone ?? 'unknown';
+const letterTone = check === 'relationships' ? 'r' : check === 'biases' ? 'b' : 'g';
 ---
 <article class="tile">
   <div class="head">
@@ -21,20 +23,24 @@ const letterTone = info.group.startsWith('Guidelines') ? 'g' : check === 'relati
   </div>
   <p class="q">{info.question}</p>
   <p class:list={['chip', tone]}>
-    {tone === 'meets' && (
+    {tone === 'good' && (
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
     )}
-    {tone === 'partial' && (
+    {(tone === 'mid' || tone === 'warn') && (
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" /></svg>
     )}
-    {tone === 'not' && (
+    {tone === 'bad' && (
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
     )}
     {tone === 'unknown' && (
       <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.7v.5" /><path d="M12 18v.01" /></svg>
     )}
+    {tone === 'info' && (
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v6" /><path d="M12 7.5v.01" /></svg>
+    )}
     {verdict}
   </p>
+  {label && <p class="meaning">{label.meaning}</p>}
 </article>
 
 <style>
@@ -57,8 +63,12 @@ const letterTone = info.group.startsWith('Guidelines') ? 'g' : check === 'relati
     align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
     font: 600 0.875rem/1 var(--font-body); padding: 8px 12px; border-radius: 999px;
   }
-  .meets { color: var(--safe-fg); background: var(--safe-bg); }
-  .partial { color: var(--partial-fg); background: var(--partial-bg); }
-  .not { color: var(--notrec-fg); background: var(--notrec-bg); }
+  .chip { line-height: 1.25; }
+  .meaning { font-size: 0.8125rem; line-height: 1.45; color: var(--muted); margin: 0; }
+  .good { color: var(--safe-fg); background: var(--safe-bg); }
+  .mid { color: var(--partial-fg); background: var(--partial-bg); }
+  .warn { color: var(--caution-fg); background: var(--caution-bg); }
+  .bad { color: var(--notrec-fg); background: var(--notrec-bg); }
+  .info { color: #1f4aa8; background: #e5ecfb; }
   .unknown { color: var(--unknown-fg); background: var(--unknown-bg); }
 </style>

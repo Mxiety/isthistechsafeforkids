@@ -13,12 +13,13 @@
     },
     "whatParentsShouldKnow": "Built for older teens and adults, not kids. Since Sept 2026, teen protections switch on automatically, but they depend on Discord guessing age correctly, and parental controls only work if your teen agrees to link accounts. Six states are suing Discord over child safety. If your teen uses it, set up Family Center together and talk about who they meet in servers.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "Anyone Can Message You By Default",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -36,12 +37,13 @@
     },
     "whatParentsShouldKnow": "Same account and rules as the web version. The phone is where Family Center linking and app-store age checks happen, and phone-level controls (Apple Screen Time, Google Family Link) can add time and app limits on top of Discord's settings. Six states are suing Discord over child safety.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "Anyone Can Message You By Default",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -59,12 +61,13 @@
     },
     "whatParentsShouldKnow": "ChatGPT is a general AI assistant for ages 13+. Teens are supposed to land in ChatGPT for Teens automatically, but independent testers found that teens who signed up as adults stayed in the adult version and were never asked to verify their age. Ten states are suing OpenAI over child safety. If your teen uses ChatGPT, make sure they sign up with their real birth date and link accounts through Parental Controls.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
-      "biases": "Partially meets"
+      "relationships": "Disconnector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -82,12 +85,13 @@
     },
     "whatParentsShouldKnow": "Same account and rules as the web version. On phones, ChatGPT can use precise location if location sharing is turned on (it's off by default). Phone-level controls (Apple Screen Time, Google Family Link) can add time and app limits on top of ChatGPT's Quiet Hours. Ten states are suing OpenAI over child safety.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
-      "biases": "Partially meets"
+      "relationships": "Disconnector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -105,12 +109,13 @@
     },
     "whatParentsShouldKnow": "OpenAI's separate experience for ages 13-17, applied by stated age or age prediction. It blocks sexual and romantic roleplay, adds Study Mode, and lets linked parents set Quiet Hours and get alerts in limited high-risk situations. Parents can't read chats. Common Sense Media rated it Unacceptable Risk in Oct 2026, finding parent alerts and crisis referrals unreliable; OpenAI disputes the testing. Treat parent alerts as a backup, not a safety net.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
-      "biases": "Partially meets"
+      "relationships": "Disconnector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -128,12 +133,13 @@
     },
     "whatParentsShouldKnow": "Claude is for adults only: Anthropic doesn't allow anyone under 18 and offers no teen version or parental controls. Users confirm they're 18 at signup, and Anthropic says it disables accounts that show signs of a minor. Common Sense Media rated Claude Moderate Risk (Mar 2026), praising its crisis responses but finding its age checks easy to get around. Kids may also meet Claude inside other apps that license it.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Does not meet",
-      "relationships": "Does not meet",
-      "biases": "Partially meets"
+      "relationships": "Disconnector",
+      "guidelines": "No Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -151,12 +157,13 @@
     },
     "whatParentsShouldKnow": "Same rules as the web version. On phones, Anthropic can also use app-store age information to flag users under 18. If your teen has the Claude app, it's against Anthropic's rules and there are no parent tools to set up; phone-level controls (Apple Screen Time, Google Family Link) can block the app.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Does not meet",
-      "relationships": "Does not meet",
-      "biases": "Partially meets"
+      "relationships": "Disconnector",
+      "guidelines": "No Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -174,12 +181,13 @@
     },
     "whatParentsShouldKnow": "Xbox has some of the most complete parental controls in gaming, but only if your child has their own child account linked to yours. With that set up, you control who can message or play with them, which games they can open, screen time and spending, and only a parent can change those settings. Outside the UK and Australia, Xbox doesn't verify age, so a teen who signs up as an adult skips all of this. Independent testing of Xbox is thin, so this rating leans on Microsoft's own documentation.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -197,12 +205,13 @@
     },
     "whatParentsShouldKnow": "The same Xbox account rules and communication settings apply on PC, and screen time can cover Xbox and Windows on one schedule. The gap: PCs run games from other stores and launchers (like Steam) that Xbox's content filters and spending controls don't reach. Set up Microsoft Family on the PC itself and check any other launchers your child uses.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -220,12 +229,13 @@
     },
     "whatParentsShouldKnow": "The Xbox phone app lets kids message friends, join parties and stream games. Your child account's communication settings still apply, but Microsoft says the Xbox Family Settings app can't extend its controls to mobile gaming, and Xbox screen time doesn't cover the phone. Use your phone's own controls alongside Xbox's.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -243,12 +253,13 @@
     },
     "whatParentsShouldKnow": "Minecraft itself is creative and gentle, but its online play is only as safe as the account settings behind it. Child accounts start with chat off, and parents control multiplayer through Microsoft Family and the console's own settings. Australia's online safety regulator found in Oct 2026 that Mojang relies on kids self-reporting their age and doesn't proactively moderate third-party servers. Stick to Realms or worlds with friends you know, and set spending limits.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -266,12 +277,13 @@
     },
     "whatParentsShouldKnow": "Java is the PC version kids often use for community servers and mods. It has no built-in parental settings: parents can only turn multiplayer on or off through the child's Microsoft account, and most Java servers are run by third parties that Mojang doesn't proactively moderate. If your child plays Java online, ask which servers they join and check each server's rules.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "Can Change Settings Without Parents",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -285,12 +297,13 @@
     },
     "whatParentsShouldKnow": "Minecraft Education is a separate version that schools license. Students sign in with school accounts and can only play with people in the same school or district, and teachers have classroom tools to manage worlds. The gap: students can host worlds from home with classmates when no teacher is present. Ask your school how it manages multiplayer outside class.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -308,12 +321,13 @@
     },
     "whatParentsShouldKnow": "Nintendo's consoles are built with young players in mind. The free Nintendo Switch Parental Controls app lets you set play time limits, block games by age rating, restrict communication, and, on Switch 2, decide exactly which friends your child can voice or video chat with in GameChat. Independent testing of Nintendo is thin, so this rating leans on Nintendo's own documentation.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -331,12 +345,13 @@
     },
     "whatParentsShouldKnow": "The Nintendo Switch App on phones handles voice chat for some original Switch games and other online features. Nintendo says its Parental Controls app does not include settings for this phone app, including its voice chat, so parents have to use the phone's own controls to limit it.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Partially meets",
-      "biases": "Meets"
+      "relationships": "Connector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -354,12 +369,13 @@
     },
     "whatParentsShouldKnow": "Roblox made big changes in 2026: everyone must pass a face-based age check to chat, chat is limited to similar ages, and kids under 16 now get Roblox Kids or Roblox Select accounts with a curated game library. But regulators keep finding gaps: in Aug 2026 Australia found adults could still send connection requests to young children. Roblox faces 170+ federal child exploitation lawsuits and suits from at least 10 states. Link accounts, approve games, and keep chat off for young kids.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Anyone Can Find You",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -377,12 +393,13 @@
     },
     "whatParentsShouldKnow": "Same account, age checks and parental controls as the web version. The face-based age check is done in the app using the phone's camera. Phone-level controls can add time limits and block Robux purchases through the app store.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Anyone Can Find You",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -400,12 +417,13 @@
     },
     "whatParentsShouldKnow": "Same Roblox account rules apply on consoles and VR, so set controls in Roblox's Parental Controls, not just the console. Console-level controls (Xbox, PlayStation, Meta) add another layer for time, spending and communication.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Encourages Collaboration",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Anyone Can Find You",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -423,12 +441,13 @@
     },
     "whatParentsShouldKnow": "Every user under 18 is placed in a Teen Account: private by default, a 13+ content setting, and no messages from adults the teen doesn't follow. Under-16s need a parent to loosen settings. But independent testers keep finding gaps: a June 2026 audit rated 66% of Instagram's teen safety features as broken, buried or missing. In 2026 Meta lost a jury trial in New Mexico and settled with 52 attorneys general; the settlement adds a default 2-hour daily limit, a midnight to 6am block, hidden like counts and a non-algorithmic feed option, mostly arriving by about Feb 2027. Set up Supervision, which needs your teen's agreement.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Location Sharing In Parent Settings",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -446,12 +465,13 @@
     },
     "whatParentsShouldKnow": "The mobile app is where nearly every teen uses Instagram and has every feature: Reels, DMs, Stories, live video and Instagram Map. Map location sharing is off by default and opt-in; if you supervise your teen you get a notice when they turn it on. Teens can still end supervision on their own, and tagged posts can reveal where they have been.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Location Sharing In Parent Settings",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -469,12 +489,13 @@
     },
     "whatParentsShouldKnow": "The website has the feed, Reels, profiles and DMs but not Instagram Map or live location sharing, so the location risk is lower. Supervision is set up in the mobile app (Family Center), not on the web. Time limits and sleep mode follow the account.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -492,12 +513,13 @@
     },
     "whatParentsShouldKnow": "Teens 13-17 on Facebook get Teen Accounts: limits on who can contact them, 13+ content settings, and parent approval for looser settings under 16. Facebook is covered by the same 2026 verdicts and 52-state settlement as Instagram, so the 2-hour daily limit (shared across Facebook and Instagram) and overnight block are coming here too. Almost no independent testing has looked at Facebook's teen protections specifically.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -515,12 +537,13 @@
     },
     "whatParentsShouldKnow": "Teen Accounts limit messages to people teens follow or have messaged before, and adults can't start chats with teens they're not connected to. Personal chats are end-to-end encrypted by default, which protects privacy but means Meta can't scan message content for grooming; supervising parents can see who their teen messages, not what they say. Live location can be shared in chats.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -538,12 +561,13 @@
     },
     "whatParentsShouldKnow": "A chat and video-call service for kids that parents create and control. Kids can only chat with contacts a parent approves, and there are no ads, no feed, no AI and no disappearing messages. Meta is moving Messenger Kids into the main Messenger app; parents will then see text, audio and GIFs and can set a daily time limit. This rating rests mostly on Meta's own documentation.",
     "checks": {
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "No Algorithm",
       "location": "Unknown",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Meets"
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -561,12 +585,13 @@
     },
     "whatParentsShouldKnow": "Under-16s are private and can't send DMs, and every teen gets a 60-minute daily screen time prompt (teens can enter a passcode to keep going). Family Pairing lets you set limits and see who your teen follows. But in 2026 the EU found teen accounts unsafe, an independent audit found half of TikTok's teen safety features failed, and TikTok paid $400M to settle a US claim that it let millions of under-13s use regular accounts. Use Family Pairing and keep younger teens private.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Anyone Can Find You",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -584,12 +609,13 @@
     },
     "whatParentsShouldKnow": "TikTok's website lets anyone watch public videos without logging in, so a child can see the For You feed with no account and no teen protections at all. Logged-in teen accounts carry the same settings as the app, but Family Pairing is set up in the mobile app.",
     "checks": {
-      "location": "Partially meets",
-      "access": "Does not meet",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Anyone Can Find You",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -607,12 +633,13 @@
     },
     "whatParentsShouldKnow": "Kids who enter an age under 13 get a limited TikTok: a curated feed with no posting, comments, messages or profile. That design is safer, but the US government alleged in a lawsuit TikTok settled for $400M that it collected these kids' data without parental consent and let many children use regular accounts instead.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Does not meet",
-      "relationships": "Does not meet",
-      "biases": "Partially meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -630,12 +657,13 @@
     },
     "whatParentsShouldKnow": "A virtual world built by former Club Penguin developers. Kids chat by filtered typing or approved phrases, conversations happen only in shared spaces (no private DMs), and filters are backed by human moderators. Accounts and parental consent run through k-ID. This rating rests on the company's own description: no watchdog has reviewed it yet.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -649,12 +677,13 @@
     },
     "whatParentsShouldKnow": "Also playable on CrazyGames, a general browser game site that surrounds it with other games not made for young kids. Whether the parent consent step works the same way there is Unknown. Prefer playing at imagineisland.game.",
     "checks": {
-      "location": "Meets",
+      "relationships": "Connector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
       "access": "Unknown",
-      "messaging": "Meets",
-      "parentalControls": "Unknown",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Unknown"
     },
     "reviewed": "2026-12-06"
   },
@@ -672,12 +701,13 @@
     },
     "whatParentsShouldKnow": "A parent creates the child's account and controls it from the console, the web, or the free PlayStation Family app: game age limits, playtime, spending, web browsing, and who can message or voice chat with the child. This rating rests mostly on Sony's documentation: no independent watchdog has tested PlayStation's child protections in the last 12 months.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -695,12 +725,13 @@
     },
     "whatParentsShouldKnow": "The PlayStation App lets players message friends, join voice chat parties and buy games from a phone. Communication limits set by a parent also apply in the app, but phone use is harder to see than console play.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Partially meets"
+      "relationships": "Connector",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "Parents Review For Messaging Available",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -718,12 +749,13 @@
     },
     "whatParentsShouldKnow": "A free collection of 250+ learning games. There is no chat, no account or login, no ads and no in-app purchases, so strangers can't reach your child. After federal funding cuts in 2025, PBS KIDS removed more than 80 games and stopped offering offline games. There are no in-app time limits; use your device's screen time settings.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Does not meet",
-      "biases": "Meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "No Account Needed",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -741,12 +773,13 @@
     },
     "whatParentsShouldKnow": "Most of the same games in a browser with no account needed, plus PBS KIDS videos. No chat and no ads aimed at kids. Use your browser or device controls for time limits.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Does not meet",
-      "biases": "Meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "No Algorithm",
+      "location": "Not Shared by Default",
+      "access": "No Account Needed",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
   },
@@ -764,12 +797,13 @@
     },
     "whatParentsShouldKnow": "A Netflix Kids profile only shows titles picked for kids, hides Netflix Games, and blocks settings. There's no contact with other users. Parents set maturity ratings, block titles, turn off autoplay and check viewing history. Watch for two things: kids can switch into an adult profile unless you lock it with a PIN, and YouTube creator shows are now in the kids row.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Does not meet",
-      "biases": "Partially meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "Can Change Settings Without Parents",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -787,12 +821,13 @@
     },
     "whatParentsShouldKnow": "A standard profile with a maturity rating gives older kids the full app, including Netflix Games, vertical video clips and creator content. Set a maturity rating, PIN-lock your own profile, and check viewing history.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Unknown",
-      "parentalControls": "Meets",
-      "relationships": "Does not meet",
-      "biases": "Partially meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Some Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Can Change Settings Without Parents",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -810,12 +845,13 @@
     },
     "whatParentsShouldKnow": "Teens get private uploads, break and bedtime reminders on by default, search safety and no age-restricted videos; in the US, AI age estimation applies these protections even if a teen lists an adult birthday. Parents can link a supervised teen account and set a Shorts timer. But a jury found YouTube negligent in a 2026 addiction trial, an independent audit found 55% of YouTube's teen safety features failed, and anyone can watch most videos signed out.",
     "checks": {
-      "location": "Meets",
-      "access": "Partially meets",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -833,12 +869,13 @@
     },
     "whatParentsShouldKnow": "On the website, most videos play without signing in, so a child can watch with no teen protections, no supervision and no history for a parent to see. Signed-in teen accounts get the same protections as the app.",
     "checks": {
-      "location": "Meets",
-      "access": "Does not meet",
-      "messaging": "Partially meets",
-      "parentalControls": "Partially meets",
-      "relationships": "Meets",
-      "biases": "Does not meet"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -856,12 +893,13 @@
     },
     "whatParentsShouldKnow": "For kids ready to move beyond YouTube Kids, parents can set up a supervised account on regular YouTube with one of three content levels. Kids can't upload, comment or buy anything. Common Sense Media warns the filters aren't comprehensive and inappropriate videos still get through.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Partially meets",
-      "biases": "Partially meets"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Heavy Algorithm Focus",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   },
@@ -879,12 +917,13 @@
     },
     "whatParentsShouldKnow": "No comments, no uploads and no messaging. Parents can pick an age level, turn off search, block channels, set a timer, or choose Approved content only (the safest setting). The main concern is the feed: in 2026 more than 200 groups asked YouTube to ban AI-generated low-quality videos from YouTube Kids. The free app shows limited ads.",
     "checks": {
-      "location": "Meets",
-      "access": "Meets",
-      "messaging": "Meets",
-      "parentalControls": "Meets",
-      "relationships": "Does not meet",
-      "biases": "Does not meet"
+      "relationships": "Content for Common Ground",
+      "guidelines": "Clear Guidelines for Youth",
+      "biases": "Algorithm and Natural Content Discovery",
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parents",
+      "messaging": "No Messaging",
+      "parentalControls": "Parents Control All LAM Settings"
     },
     "reviewed": "2026-12-06"
   }

@@ -2,27 +2,21 @@
 import Base from '../layouts/Base.astro';
 import { CHECK_INFO, LAST_UPDATED, formatDate } from '../lib/data';
 import { CHECK_KEYS } from '../lib/types';
+import { CHECK_LABELS } from '../lib/labels';
 import { SITE } from '../lib/site';
 
-const applied: Record<string, string> = {
-  location: "What location data the platform collects, whether it's needed, and whether other users can see a child's location.",
-  access: "Who can find, friend or join a child's spaces; how the platform checks age; how parent and child accounts connect.",
-  messaging: 'Default message, chat, voice, video and friend-request settings for minors, and whether strangers can reach them.',
-  parentalControls: 'Whether under-13 rules are enforced; what a parent can see and change; whether a child can switch it off.',
-  relationships: "Whether the product's core features help a child connect with other people, including friends and family who don't live close by (chat, calls, multiplayer play, following, sharing). The risks that come with those connections are scored under Access and Messaging.",
-  biases: "How the platform uses a child's interests: recommendation algorithms, targeted ads, spending prompts, exposure to manipulation or misinformation.",
-};
+
 ---
 <Base
   title={`How We Score Kids' Tech | ${SITE.name}`}
-  description="How every platform is rated: six checks, four check verdicts, three overall verdicts, independent sources for and against, and monthly updates."
+  description="How every platform is rated: seven RGB LAMP checks, each with its own labels, three overall verdicts, independent sources for and against, and monthly updates."
   current="how-we-score"
 >
   <div class="wrap page">
     <header class="stack" style="--gap: 16px">
       <p class="eyebrow">Method</p>
       <h1>How we score</h1>
-      <p class="lead">Every version of every platform is rated on the same six checks, then given one overall verdict. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
+      <p class="lead">Every version of every platform is rated on the same seven checks, then given one overall verdict. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
     </header>
 
     <section class="card stack" style="--gap: 16px" aria-labelledby="overall">
@@ -31,7 +25,7 @@ const applied: Record<string, string> = {
         <table>
           <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
           <tbody>
-            <tr><td><strong>Safer choice</strong></td><td>Meets most checks with no serious open findings.</td></tr>
+            <tr><td><strong>Safer choice</strong></td><td>Mostly protective labels across the checks, with no serious open findings.</td></tr>
             <tr><td><strong>Use with caution</strong></td><td>Usable for the stated ages with parent setup and ongoing conversation.</td></tr>
             <tr><td><strong>Not recommended</strong></td><td>Serious gaps for the ages it attracts.</td></tr>
           </tbody>
@@ -40,34 +34,25 @@ const applied: Record<string, string> = {
     </section>
 
     <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
-      <h2 id="checks">The six checks</h2>
-      <p>The checks come from the <a href="/rgb-lamp/">RGB LAMP framework</a>. Each one gets its own verdict.</p>
-      <div class="table-scroll">
-        <table style="min-width: 640px">
-          <thead><tr><th scope="col">Check</th><th scope="col">The question</th><th scope="col">What we look at</th></tr></thead>
-          <tbody>
-            {CHECK_KEYS.map((k) => (
-              <tr><td><strong>{CHECK_INFO[k].letter}: {CHECK_INFO[k].name}</strong></td><td>{CHECK_INFO[k].question}</td><td>{applied[k]}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p class="small">Content, the C in the full CLAMP version of the framework, is not scored yet.</p>
-    </section>
-
-    <section class="card stack" style="--gap: 16px" aria-labelledby="check-verdicts">
-      <h2 id="check-verdicts">Verdicts for each check</h2>
-      <div class="table-scroll">
-        <table>
-          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Meets</strong></td><td>Official policy covers the question and no independent finding in the last 12 months shows it failing.</td></tr>
-            <tr><td><strong>Partially meets</strong></td><td>Policy covers part of the question, or covers it but independent findings show gaps in practice.</td></tr>
-            <tr><td><strong>Does not meet</strong></td><td>No meaningful policy, or independent findings show the policy is not working.</td></tr>
-            <tr><td><strong>Unknown</strong></td><td>Not enough public information to judge yet.</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <h2 id="checks">The seven checks and their labels</h2>
+      <p>The checks come from the <a href="/rgb-lamp/">RGB LAMP framework</a>: Relationships, Guidelines and Biases, plus the LAMP checklist inside Guidelines. Each check has its own set of labels, and every version of a platform gets one label per check.</p>
+      {CHECK_KEYS.map((k) => (
+        <div class="stack" style="--gap: 8px">
+          <h3>{CHECK_INFO[k].letter}: {CHECK_INFO[k].name}</h3>
+          <p>{CHECK_INFO[k].question}</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">Label</th><th scope="col">What it means</th></tr></thead>
+              <tbody>
+                {CHECK_LABELS[k].map((l) => (
+                  <tr><td><strong>{l.label}</strong></td><td>{l.meaning}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+      <p class="small">Content, the C in the full CLAMP version of the framework, is not scored yet. The risks that come with connecting to other people are covered by Access and Messaging, not Relationships.</p>
     </section>
 
     <section class="card prose" aria-labelledby="sources">

@@ -1,9 +1,9 @@
 import raw from '../data/listings.json';
 import { PLATFORM_INFO } from '../data/platforms';
 import { DETAILS } from '../data/details';
+import { CHECK_LABELS } from './labels';
 import {
   CHECK_KEYS,
-  CHECK_VERDICTS,
   VERDICTS,
   type CheckKey,
   type CheckVerdict,
@@ -29,8 +29,9 @@ function validate(rows: unknown[]): Listing[] {
       throw new Error(`${where}: verdict "${r.verdict}" must be one of ${VERDICTS.join(', ')}`);
     }
     for (const key of CHECK_KEYS) {
-      if (!CHECK_VERDICTS.includes(r.checks?.[key])) {
-        throw new Error(`${where}: check "${key}" is "${r.checks?.[key]}"; use ${CHECK_VERDICTS.join(', ')}`);
+      const allowed = CHECK_LABELS[key].map((l) => l.label);
+      if (!allowed.includes(r.checks?.[key])) {
+        throw new Error(`${where}: check "${key}" is "${r.checks?.[key]}"; use ${allowed.join(', ')}`);
       }
     }
     if (!/^\d{4}-\d{2}-\d{2}$/.test(r.reviewed)) {
@@ -72,12 +73,13 @@ for (const l of LISTINGS) {
 }
 
 export const CHECK_INFO: Record<CheckKey, { letter: string; name: string; group: string; question: string }> = {
-  location: { letter: 'L', name: 'Location', group: 'Guidelines (LAMP)', question: 'Does it track where your child is, and who can see it?' },
-  access: { letter: 'A', name: 'Access', group: 'Guidelines (LAMP)', question: 'Who can reach your child or their information? Are accounts linked or shared?' },
-  messaging: { letter: 'M', name: 'Messaging', group: 'Guidelines (LAMP)', question: 'Who can message, talk to or interact with your child?' },
-  parentalControls: { letter: 'P', name: 'Parental controls', group: 'Guidelines (LAMP)', question: 'Can a parent change the settings that matter, and keep them changed?' },
   relationships: { letter: 'R', name: 'Relationships', group: 'Foundation (RGB)', question: 'Does this tech product naturally help build relationships?' },
-  biases: { letter: 'B', name: 'Biases', group: 'Foundation (RGB)', question: 'Does the design steer your child by what they are drawn to: feeds, ads, purchases?' },
+  guidelines: { letter: 'G', name: 'Guidelines', group: 'Foundation (RGB)', question: 'Does the product have clear guidelines for youth?' },
+  biases: { letter: 'B', name: 'Biases', group: 'Foundation (RGB)', question: 'How much does a recommendation algorithm decide what your child sees?' },
+  location: { letter: 'L', name: 'Location', group: 'Guidelines (LAMP)', question: 'Does it share where your child is, and who can see it?' },
+  access: { letter: 'A', name: 'Access', group: 'Guidelines (LAMP)', question: 'Who can find your child, and do accounts and settings go through a parent?' },
+  messaging: { letter: 'M', name: 'Messaging', group: 'Guidelines (LAMP)', question: 'Who can message your child by default?' },
+  parentalControls: { letter: 'P', name: 'Parental controls', group: 'Guidelines (LAMP)', question: 'How many of the Location, Access and Messaging settings can a parent control?' },
 };
 
 export function slugify(s: string): string {

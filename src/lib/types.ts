@@ -1,18 +1,29 @@
 export const VERDICTS = ['Safer choice', 'Use with caution', 'Not recommended'] as const;
 export type Verdict = (typeof VERDICTS)[number];
 
-export const CHECK_VERDICTS = ['Meets', 'Partially meets', 'Does not meet', 'Unknown'] as const;
-export type CheckVerdict = (typeof CHECK_VERDICTS)[number];
-
+/** Order shown on the site: R, G, B, then the LAMP checklist inside Guidelines. */
 export const CHECK_KEYS = [
+  'relationships',
+  'guidelines',
+  'biases',
   'location',
   'access',
   'messaging',
   'parentalControls',
-  'relationships',
-  'biases',
 ] as const;
 export type CheckKey = (typeof CHECK_KEYS)[number];
+
+/** Colour family for a label: good (green), mid (yellow), warn (orange), bad (red), info (blue), unknown (grey). */
+export type Tone = 'good' | 'mid' | 'warn' | 'bad' | 'info' | 'unknown';
+
+export interface CheckLabel {
+  label: string;
+  tone: Tone;
+  meaning: string;
+}
+
+/** A check's value is one of its labels, written exactly as in the tracker. */
+export type CheckVerdict = string;
 
 export interface SourceLink {
   label: string;
