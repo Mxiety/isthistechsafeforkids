@@ -67,13 +67,10 @@ for (const l of LISTINGS) {
 }
 
 export const CHECK_INFO: Record<CheckKey, { letter: string; name: string; group: string; question: string }> = {
-  relationships: { letter: 'R', name: 'Relationships', group: 'Foundation (RGB)', question: 'Does this tech product naturally help build relationships?' },
-  guidelines: { letter: 'G', name: 'Guidelines', group: 'Foundation (RGB)', question: 'Does the product have clear guidelines for youth?' },
-  biases: { letter: 'B', name: 'Biases', group: 'Foundation (RGB)', question: 'How much does a recommendation algorithm decide what your child sees?' },
-  location: { letter: 'L', name: 'Location', group: 'Guidelines (LAMP)', question: 'Does it share where your child is, and who can see it?' },
-  access: { letter: 'A', name: 'Access', group: 'Guidelines (LAMP)', question: 'Who can find your child, and do accounts and settings go through a parent?' },
-  messaging: { letter: 'M', name: 'Messaging', group: 'Guidelines (LAMP)', question: 'Who can message your child by default?' },
-  parentalControls: { letter: 'P', name: 'Parental controls', group: 'Guidelines (LAMP)', question: 'How many of the Location, Access and Messaging settings can a parent control?' },
+  location: { letter: 'L', name: 'Location', group: 'LAMP checklist', question: 'Does it share where your child is, and who can see it?' },
+  access: { letter: 'A', name: 'Access', group: 'LAMP checklist', question: 'Who can find your child, and do accounts and settings go through a parent?' },
+  messaging: { letter: 'M', name: 'Messaging', group: 'LAMP checklist', question: 'Who can message your child by default?' },
+  parentalControls: { letter: 'P', name: 'Parental controls', group: 'LAMP checklist', question: 'How many of the Location, Access and Messaging settings can a parent control?' },
 };
 
 export function slugify(s: string): string {

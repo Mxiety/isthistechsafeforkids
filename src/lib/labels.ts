@@ -4,25 +4,6 @@ const UNKNOWN: CheckLabel = { label: 'Unknown', tone: 'unknown', meaning: 'Not e
 
 /** Allowed labels for each check, in the same words as the tracker's Criteria Key. */
 export const CHECK_LABELS: Record<CheckKey, CheckLabel[]> = {
-  relationships: [
-    { label: 'Connector', tone: 'good', meaning: 'Helps a child stay in touch with people they know or meet, near or far: chat, calls, following, sharing.' },
-    { label: 'Encourages Collaboration', tone: 'good', meaning: 'Built around making or playing something together with other people.' },
-    { label: 'Content for Common Ground', tone: 'info', meaning: 'No contact with others, or little, but shared shows, games or videos give families and friends something to talk about.' },
-    { label: 'Disconnector', tone: 'bad', meaning: 'Built around one person and the product, and can stand in for time with people (for example, an AI chatbot).' },
-    UNKNOWN,
-  ],
-  guidelines: [
-    { label: 'Clear Guidelines for Youth', tone: 'good', meaning: 'Written rules for minors that are on by default: age limits, teen or child accounts, and parent tools.' },
-    { label: 'Some Guidelines for Youth', tone: 'mid', meaning: "Some youth rules exist, but they are partial, opt-in, or don't cover this version." },
-    { label: 'No Guidelines for Youth', tone: 'bad', meaning: 'No youth-specific rules, usually because the product is meant for adults only.' },
-    UNKNOWN,
-  ],
-  biases: [
-    { label: 'Heavy Algorithm Focus', tone: 'bad', meaning: "What a child sees is mostly chosen by a recommendation feed based on their behavior." },
-    { label: 'Algorithm and Natural Content Discovery', tone: 'mid', meaning: 'Some recommendations, but kids also find content by choosing it themselves: searching, browsing, or joining friends.' },
-    { label: 'No Algorithm', tone: 'good', meaning: 'No recommendation feed: the child or a parent chooses everything.' },
-    UNKNOWN,
-  ],
   location: [
     { label: 'Shares Where You Are by Default', tone: 'bad', meaning: 'Other people can see where the child is unless someone turns it off.' },
     { label: 'Not Shared by Default', tone: 'good', meaning: "No one else sees the child's location unless the child chooses to share it (or there's no location feature)." },

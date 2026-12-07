@@ -11,7 +11,7 @@ const { check, verdict } = Astro.props;
 const info = CHECK_INFO[check];
 const label = labelFor(check, verdict);
 const tone = label?.tone ?? 'unknown';
-const letterTone = check === 'relationships' ? 'r' : check === 'biases' ? 'b' : 'g';
+const letterTone = 'g';
 ---
 <article class="tile">
   <div class="head">

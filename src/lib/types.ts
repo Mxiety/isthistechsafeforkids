@@ -1,8 +1,5 @@
-/** Order shown on the site: R, G, B, then the LAMP checklist inside Guidelines. */
+/** The four rated LAMP checks. RGB is background for parents and is not rated. */
 export const CHECK_KEYS = [
-  'relationships',
-  'guidelines',
-  'biases',
   'location',
   'access',
   'messaging',
