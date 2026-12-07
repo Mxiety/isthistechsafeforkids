@@ -185,7 +185,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -209,7 +209,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -233,7 +233,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control Some LAM Settings"
     },
@@ -257,7 +257,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -281,7 +281,7 @@
       "guidelines": "Some Guidelines for Youth",
       "biases": "No Algorithm",
       "location": "Not Shared by Default",
-      "access": "Can Change Settings Without Parents",
+      "access": "Can Change Settings Without Parent",
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
@@ -301,9 +301,9 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "No Algorithm",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "Adult Controlled",
       "messaging": "You Decide Who Messages You",
-      "parentalControls": "No Parent Controls"
+      "parentalControls": "Adult Controlled"
     },
     "reviewed": "2026-12-06"
   },
@@ -565,7 +565,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "No Algorithm",
       "location": "Unknown",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -661,8 +661,8 @@
       "guidelines": "Some Guidelines for Youth",
       "biases": "No Algorithm",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
-      "messaging": "You Decide Who Messages You",
+      "access": "All Settings Go Through Parent",
+      "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
@@ -682,7 +682,7 @@
       "biases": "No Algorithm",
       "location": "Not Shared by Default",
       "access": "Unknown",
-      "messaging": "You Decide Who Messages You",
+      "messaging": "No Private Messaging",
       "parentalControls": "Unknown"
     },
     "reviewed": "2026-12-06"
@@ -705,7 +705,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -729,7 +729,7 @@
       "guidelines": "Some Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control Some LAM Settings"
     },
@@ -755,7 +755,7 @@
       "location": "Not Shared by Default",
       "access": "No Account Needed",
       "messaging": "No Messaging",
-      "parentalControls": "No Parent Controls"
+      "parentalControls": "Not Applicable"
     },
     "reviewed": "2026-12-06"
   },
@@ -779,7 +779,7 @@
       "location": "Not Shared by Default",
       "access": "No Account Needed",
       "messaging": "No Messaging",
-      "parentalControls": "No Parent Controls"
+      "parentalControls": "Not Applicable"
     },
     "reviewed": "2026-12-06"
   },
@@ -801,7 +801,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "Can Change Settings Without Parents",
+      "access": "Can Change Settings Without Parent",
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -825,7 +825,7 @@
       "guidelines": "Some Guidelines for Youth",
       "biases": "Heavy Algorithm Focus",
       "location": "Not Shared by Default",
-      "access": "Can Change Settings Without Parents",
+      "access": "Can Change Settings Without Parent",
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -850,7 +850,7 @@
       "biases": "Heavy Algorithm Focus",
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
-      "messaging": "No Messaging",
+      "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
@@ -874,7 +874,7 @@
       "biases": "Heavy Algorithm Focus",
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
-      "messaging": "No Messaging",
+      "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "reviewed": "2026-12-06"
@@ -897,7 +897,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Heavy Algorithm Focus",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
@@ -921,7 +921,7 @@
       "guidelines": "Clear Guidelines for Youth",
       "biases": "Algorithm and Natural Content Discovery",
       "location": "Not Shared by Default",
-      "access": "All Settings Go Through Parents",
+      "access": "All Settings Go Through Parent",
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
