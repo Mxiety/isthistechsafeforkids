@@ -11,7 +11,7 @@
 title: "How We Score Kids' Tech | Is This Tech Safe For Kids"
 
 # Gray text under the Google headline (keep under 155 characters)
-description: "How every platform is rated: seven RGB LAMP checks, each with its own labels, independent sources for and against, and monthly updates."
+description: "How every platform is rated on the four LAMP checks (Location, Access, Messaging, Parental controls), with independent sources for and against."
 
 # Small label above the headline
 eyebrow: "Method"
@@ -20,13 +20,13 @@ eyebrow: "Method"
 heading: "How we score"
 
 # Sentence under the headline
-lead: "Every version of every platform is rated on the same seven checks. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
+lead: "Every version of every platform is rated on the same four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
 
 # Heading and intro for the label tables, which the site builds
 # from the tracker automatically (set showLabels to false to hide them)
 showLabels: true
-labelsHeading: "The seven checks and their labels"
-labelsIntro: "The checks come from the RGB LAMP framework: Relationships, Guidelines and Biases, plus the LAMP checklist inside Guidelines. Each check has its own set of labels, and every version of a platform gets one label per check."
+labelsHeading: "The four LAMP checks and their labels"
+labelsIntro: "LAMP is the guidelines checklist from the RGB LAMP framework. Each check has its own set of labels, and every version of a platform gets one label per check. Relationships and Biases (the R and B) are background every parent should know, explained on the RGB LAMP page, and are not rated."
 ---
 
 <!--

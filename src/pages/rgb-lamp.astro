@@ -23,13 +23,13 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
 ---
 <Base
   title={`RGB LAMP: The Research Behind Our Kids' Tech Safety Checks | ${SITE.name}`}
-  description="RGB LAMP is a seven-check framework for judging whether an app, game or AI tool is safe for a child: Relationships, Guidelines (Location, Access, Messaging, Parental controls) and Biases. Here is the research behind each part."
+  description="RGB LAMP is an online safety framework for parents: what to know (Relationships, Guidelines, Biases) and a four-part checklist for any app (Location, Access, Messaging, Parental controls)."
   current="rgb-lamp"
 >
   <section class="hero">
     <div class="wrap stack" style="--gap: 18px">
       <p class="kicker">The framework</p>
-      <h1>RGB LAMP: the research behind our seven checks</h1>
+      <h1>RGB LAMP: the research behind the framework</h1>
       <p class="lead hero-lead">RGB LAMP gives parents and the professionals who support them a short, repeatable way to look at any new app, game or AI tool. RGB is the foundation: Relationships, Guidelines and Biases. LAMP is the checklist inside Guidelines: Location, Access, Messaging and Parental controls.</p>
     </div>
   </section>
@@ -56,14 +56,12 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
       <p>RGB LAMP is built for the enabling approach: understand the tech, set guidelines that fit your family, and keep talking.</p>
 
       <h2 id="relationships">R: Relationships</h2>
-      <p class="pull">Does this tech product naturally help build relationships?</p>
+      <p class="pull">Curiosity about a child's interests builds trust.</p>
       <p>Parents usually learn what's happening in a child's life because the child tells them, not because they watch. In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.<sup><a href={`#ref-${n('stattin')}`}>{n('stattin')}</a></sup></p>
       <p>Online, that openness is under strain. In Thorn's 2025 survey of young people, one in five minors who had an online sexual interaction told no one, and the share who turned to a trusted adult dropped 9 points from the year before.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.<sup><a href={`#ref-${n('ghosh')}`}>{n('ghosh')}</a></sup></p>
-      <p><strong>What we check:</strong> whether the product's core features help a child connect with other people. Labels: Connector, Encourages Collaboration, Content for Common Ground, or Disconnector.</p>
 
       <h2 id="guidelines">G: Guidelines (LAMP)</h2>
       <p>Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.</p>
-      <p><strong>What we check:</strong> whether the product has written rules for young users that are on by default. Labels: Clear, Some, or No Guidelines for Youth.</p>
 
       <h3>L: Location</h3>
       <p class="pull">If the app requests location services, are they necessary? Who else will be able to see where your kid is?</p>
@@ -88,7 +86,6 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
       <h2 id="biases">B: Biases</h2>
       <p class="pull">Knowing what a child (and your family) is drawn to is knowing what they are vulnerable to.</p>
       <p>Platforms learn what holds a child's attention, and so do people who want to exploit it. When the Center for Countering Digital Hate set up TikTok accounts as 13-year-olds who paused on body image and mental health videos, the app recommended suicide content within 2.6 minutes and eating disorder content within 8 minutes. Accounts with "loseweight" in the username were shown three times as many harmful videos and 12 times as many self-harm videos.<sup><a href={`#ref-${n('ccdh')}`}>{n('ccdh')}</a></sup> The APA's health advisory also calls out algorithms that push young people toward harmful content.<sup><a href={`#ref-${n('apa')}`}>{n('apa')}</a></sup> The same holds for a child's favorite show: a search for a popular children's character can surface videos no one has reviewed.</p>
-      <p><strong>What we check:</strong> how much a recommendation algorithm decides what a child sees. Labels: Heavy Algorithm Focus, Algorithm and Natural Content Discovery, or No Algorithm.</p>
 
       <h2 id="content">C: Content</h2>
       <p>The full version of the framework, CLAMP, adds Content: is it educational, does it fit your family's values, does it include harmful depictions? Content isn't scored on this site yet, because it depends so much on each family.</p>
