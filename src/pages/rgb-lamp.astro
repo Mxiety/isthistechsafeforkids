@@ -1,36 +1,24 @@
 ---
+/**
+ * The words on this page live in src/content/rgb-lamp.md, so they can be
+ * edited on GitHub without touching code. This file only lays them out.
+ */
 import Base from '../layouts/Base.astro';
-import { SITE } from '../lib/site';
+import { Content, frontmatter as fm, getHeadings } from '../content/rgb-lamp.md';
 
-const refs = [
-  { id: 'livingstone', text: 'Livingstone, S., Ólafsson, K., Helsper, E. J., Lupiáñez-Villanueva, F., Veltri, G. A., & Folkvord, F. (2017). Maximizing opportunities and minimizing risks for children online: The role of digital skills in emerging strategies of parental mediation. Journal of Communication, 67(1), 82-105.', url: 'https://researchonline.lse.ac.uk/id/eprint/68612' },
-  { id: 'eukids', text: 'Duerager, A., & Livingstone, S. (2012). How can parents support children\'s internet safety? EU Kids Online, London School of Economics and Political Science.', url: 'https://researchonline.lse.ac.uk/id/eprint/42872' },
-  { id: 'katz', text: 'Katz, V. S., Gonzalez, C., & Clark, K. (2017). Digital inequality and developmental trajectories of low-income, immigrant, and minority children. Pediatrics, 140(Supplement 2), S132-S136.', url: 'https://www.childrenandscreens.org/learn-explore/research/digital-inequality-and-developmental-trajectories-of-low-income-immigrant-and-minority-children/' },
-  { id: 'kowert', text: 'Kowert, R. (2026). Raising Good Gamers: What families need to know about video games and well-being. Games for Change.', url: 'https://www.gamedeveloper.com/press-release/the-secret-to-healthy-video-gaming-at-home-asking-better-questions' },
-  { id: 'stattin', text: 'Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. Child Development, 71(4), 1072-1085.', url: 'https://pubmed.ncbi.nlm.nih.gov/11462873/' },
-  { id: 'thorn-yp', text: 'Thorn. (2025). Youth perspectives on online safety, 2025.', url: 'https://www.thorn.org/research/library/2025-youth-perspectives-on-online-safety' },
-  { id: 'thorn-sx', text: 'Thorn. (2025). Sexual extortion and young people: Navigating threats in digital environments.', url: 'https://www.thorn.org/research/library/sexual-extortion-young-people/' },
-  { id: 'ghosh', text: 'University of Central Florida. (2018). Apps to keep children safe online may be counterproductive [Summary of studies by A. K. Ghosh & P. Wisniewski].', url: 'https://www.ucf.edu/news/apps-keep-children-safe-online-may-counterproductive/' },
-  { id: 'wisniewski', text: 'Penn State News. (2017). Online security apps focus on parental control, not teen self-regulation.', url: 'https://www.psu.edu/news/research/story/online-security-apps-focus-parental-control-not-teen-self-regulation' },
-  { id: 'coppa', text: 'Federal Trade Commission. (2013). Children\'s Online Privacy Protection Rule, final amendments. Federal Register, 78(12).', url: 'https://www.govinfo.gov/content/pkg/FR-2013-01-17/html/2012-31341.htm' },
-  { id: 'cybertip', text: 'Cybertip.ca. (2025). Kids are broadcasting their real-time location online. These are the risks.', url: 'https://cybertip.ca/en/online-harms/alerts/2025/location-sharing/' },
-  { id: 'griffith', text: 'Meyer, S., & Atiénzar Prieto, M. (2025). Location-sharing apps are enabling domestic violence, but young people aren\'t aware of the danger. Griffith University.', url: 'https://news.griffith.edu.au/2025/04/23/location-sharing-apps-are-enabling-domestic-violence-but-young-people-arent-aware-of-the-danger/' },
-  { id: 'ncmec', text: 'National Center for Missing & Exploited Children. (2026). CyberTipline 2025 report.', url: 'https://www.missingkids.org/cybertiplinedata' },
-  { id: 'apa', text: 'American Psychological Association. (2023). Health advisory on social media use in adolescence.', url: 'https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use' },
-  { id: 'ccdh', text: 'Center for Countering Digital Hate. (2022). Deadly by design.', url: 'https://counterhate.com/research/deadly-by-design/' },
-];
-const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
+for (const key of ['title', 'description', 'heading']) {
+  if (typeof fm[key] !== 'string' || fm[key].trim() === '') {
+    throw new Error(`src/content/rgb-lamp.md: the "${key}" setting at the top is missing or empty`);
+  }
+}
+const toc = getHeadings().filter((h) => h.depth === 2 && h.slug !== 'footnote-label');
 ---
-<Base
-  title={`RGB LAMP: The Research Behind Our Kids' Tech Safety Checks | ${SITE.name}`}
-  description="RGB LAMP is an online safety framework for parents: what to know (Relationships, Guidelines, Biases) and a four-part checklist for any app (Location, Access, Messaging, Parental controls)."
-  current="rgb-lamp"
->
+<Base title={fm.title} description={fm.description} current="rgb-lamp">
   <section class="hero">
-    <div class="wrap stack" style="--gap: 18px">
-      <p class="kicker">The framework</p>
-      <h1>RGB LAMP: the research behind the framework</h1>
-      <p class="lead hero-lead">RGB LAMP gives parents and the professionals who support them a short, repeatable way to look at any new app, game or AI tool. RGB is the foundation: Relationships, Guidelines and Biases. LAMP is the checklist inside Guidelines: Location, Access, Messaging and Parental controls.</p>
+    <div class="wrap stack" style="--gap: 14px">
+      {fm.eyebrow && <p class="kicker">{fm.eyebrow}</p>}
+      <h1>{fm.heading}</h1>
+      {fm.subheading && <p class="sub">{fm.subheading}</p>}
     </div>
   </section>
 
@@ -38,64 +26,12 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
     <nav class="toc card" aria-label="On this page">
       <p class="eyebrow">On this page</p>
       <ol>
-        <li><a href="#why">Why not just block it?</a></li>
-        <li><a href="#relationships">R: Relationships</a></li>
-        <li><a href="#guidelines">G: Guidelines (LAMP)</a></li>
-        <li><a href="#biases">B: Biases</a></li>
-        <li><a href="#content">C: Content</a></li>
-        <li><a href="#references">References</a></li>
+        {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
       </ol>
     </nav>
 
     <article class="prose card">
-      <p>The name borrows from light. Red, green and blue are the primary colors of light: combined, they make white light, the full picture. LAMP is the light you shine on a specific app before your child uses it. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers.</p>
-
-      <h2 id="why">Why not just block it?</h2>
-      <p>Blocking feels safest, and it does cut some risks. A survey of 6,400 parents of 6- to 14-year-olds in eight European countries found that restrictive rules were linked to fewer online risks, but at the cost of children's opportunities and digital skills. Parents who took an "enabling" approach (talking, setting safety rules, using controls together) saw more opportunities for their kids, along with some risk.<sup><a href={`#ref-${n('livingstone')}`}>{n('livingstone')}</a></sup> An earlier EU Kids Online analysis of 25,142 children found the same pattern: restrictions reduced risk and skills, while active parental involvement was linked to more skills.<sup><a href={`#ref-${n('eukids')}`}>{n('eukids')}</a></sup></p>
-      <p>Who gets left behind matters too. Researchers writing in <em>Pediatrics</em> found that children in low-income, immigrant and minority families already face gaps in internet and device access, and argued against advice that treats screen time as the only problem.<sup><a href={`#ref-${n('katz')}`}>{n('katz')}</a></sup> A 2026 Games for Change white paper on gaming reached a related conclusion: time played is a weak measure of well-being on its own, and the quality of play, the relationships around it and family conversations say more.<sup><a href={`#ref-${n('kowert')}`}>{n('kowert')}</a></sup></p>
-      <p>RGB LAMP is built for the enabling approach: understand the tech, set guidelines that fit your family, and keep talking.</p>
-
-      <h2 id="relationships">R: Relationships</h2>
-      <p class="pull">Curiosity about a child's interests builds trust.</p>
-      <p>Parents usually learn what's happening in a child's life because the child tells them, not because they watch. In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.<sup><a href={`#ref-${n('stattin')}`}>{n('stattin')}</a></sup></p>
-      <p>Online, that openness is under strain. In Thorn's 2025 survey of young people, one in five minors who had an online sexual interaction told no one, and the share who turned to a trusted adult dropped 9 points from the year before.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.<sup><a href={`#ref-${n('ghosh')}`}>{n('ghosh')}</a></sup></p>
-
-      <h2 id="guidelines">G: Guidelines (LAMP)</h2>
-      <p>Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.</p>
-
-      <h3>L: Location</h3>
-      <p class="pull">If the app requests location services, are they necessary? Who else will be able to see where your kid is?</p>
-      <p>US law has treated a child's geolocation as protected personal information since the Federal Trade Commission updated the COPPA rule in 2013.<sup><a href={`#ref-${n('coppa')}`}>{n('coppa')}</a></sup> Canada's child exploitation tipline warned in 2025 that real-time location sharing on Instagram and Snapchat can expose teens to coercive control, emotional distress and sextortion threats.<sup><a href={`#ref-${n('cybertip')}`}>{n('cybertip')}</a></sup> Researchers at Griffith University found that young people widely treat location sharing with partners as normal and often underestimate the risks.<sup><a href={`#ref-${n('griffith')}`}>{n('griffith')}</a></sup></p>
-      <p><strong>What we check:</strong> whether other people can see where a child is. Labels: Shares Where You Are by Default, Not Shared by Default, or Location Sharing In Parent Settings.</p>
-
-      <h3>A: Access</h3>
-      <p class="pull">Who will have access to your child through the tech? Will your account connect to theirs, use a shared email, share passwords?</p>
-      <p>Under COPPA, apps and sites must get verifiable parental consent before collecting personal information from children under 13.<sup><a href={`#ref-${n('coppa')}`}>{n('coppa')}</a></sup> In practice, age limits leak: in Thorn's 2025 survey, 47% of minors said they had used an app, website or platform before they met its minimum age.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> That's why every listing on this site answers "How do you prove age?"</p>
-      <p><strong>What we check:</strong> who can find a child and whether accounts and settings go through a parent. Labels: Anyone Can Find You, Can Make Account Without Parent, Can Change Settings Without Parent, All Settings Go Through Parent, Adult Controlled, or No Account Needed.</p>
-
-      <h3>M: Messaging</h3>
-      <p class="pull">Review who can speak with, message or interact with your child through the service.</p>
-      <p>Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberTipline received 21.3 million reports, and online enticement reports rose 158% from 2024. NCMEC received an average of 137 financial sextortion reports a day.<sup><a href={`#ref-${n('ncmec')}`}>{n('ncmec')}</a></sup> Thorn found that one in four minors aged 9 to 17 had an online sexual interaction, including 22% with someone they believed was an adult.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> In Thorn's sextortion research, 81% of threats happened entirely online, and one in six victims was 12 or younger when it first happened.<sup><a href={`#ref-${n('thorn-sx')}`}>{n('thorn-sx')}</a></sup></p>
-      <p><strong>What we check:</strong> who can message a child under default settings. Labels: Anyone Can Message You By Default, You Decide Who Messages You, Parents Review For Messaging Available, No Private Messaging, or No Messaging.</p>
-
-      <h3>P: Parental controls</h3>
-      <p class="pull">Safe apps will always let a parent change settings for a child's safety.</p>
-      <p>Controls matter, but they are tools, not a substitute for involvement. The American Psychological Association describes useful monitoring as coaching and discussion, with limits that fit a child's development, balanced against a teen's need for privacy.<sup><a href={`#ref-${n('apa')}`}>{n('apa')}</a></sup> In a study of 215 parent and teen pairs, parental involvement and direct supervision were linked to fewer online problems, but use of parental control apps was not.<sup><a href={`#ref-${n('ghosh')}`}>{n('ghosh')}</a></sup> A review of 74 safety apps found 89% of their features were about parental control and only 11% helped teens manage risk themselves.<sup><a href={`#ref-${n('wisniewski')}`}>{n('wisniewski')}</a></sup></p>
-      <p><strong>What we check:</strong> how many of the Location, Access and Messaging settings a parent controls. Labels: Parents Control All LAM Settings, Parents Control Some LAM Settings, No Parent Controls, Adult Controlled, or Not Applicable.</p>
-
-      <h2 id="biases">B: Biases</h2>
-      <p class="pull">Knowing what a child (and your family) is drawn to is knowing what they are vulnerable to.</p>
-      <p>Platforms learn what holds a child's attention, and so do people who want to exploit it. When the Center for Countering Digital Hate set up TikTok accounts as 13-year-olds who paused on body image and mental health videos, the app recommended suicide content within 2.6 minutes and eating disorder content within 8 minutes. Accounts with "loseweight" in the username were shown three times as many harmful videos and 12 times as many self-harm videos.<sup><a href={`#ref-${n('ccdh')}`}>{n('ccdh')}</a></sup> The APA's health advisory also calls out algorithms that push young people toward harmful content.<sup><a href={`#ref-${n('apa')}`}>{n('apa')}</a></sup> The same holds for a child's favorite show: a search for a popular children's character can surface videos no one has reviewed.</p>
-
-      <h2 id="content">C: Content</h2>
-      <p>The full version of the framework, CLAMP, adds Content: is it educational, does it fit your family's values, does it include harmful depictions? Content isn't scored on this site yet, because it depends so much on each family.</p>
-
-      <h2 id="references">References</h2>
-      <ol class="refs">
-        {refs.map((r, i) => (
-          <li id={`ref-${i + 1}`}>{r.text} <a href={r.url}>{r.url}</a></li>
-        ))}
-      </ol>
+      <Content />
     </article>
   </div>
 </Base>
@@ -104,19 +40,22 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
   .hero { background: var(--night); color: #fff; padding: 40px 0 88px; }
   .hero h1 { color: #fff; max-width: 860px; }
   .kicker { font: 600 0.8125rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #ffc266; }
-  .hero-lead { color: #c9cdd4; max-width: 760px; }
+  .sub { font: 600 clamp(1.25rem, 2.6vw, 1.75rem)/1.25 var(--font-head); color: #c9cdd4; max-width: 860px; }
   .layout { margin-top: -56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
   .toc { flex: 1 1 220px; max-width: 280px; }
   .toc ol { margin: 10px 0 0; padding-left: 20px; }
   .toc li { padding: 6px 0; }
   article { flex: 999 1 560px; min-width: 0; max-width: none; }
   article :global(h2) { scroll-margin-top: 16px; }
-  .pull {
+  article :global(blockquote) {
     font: 500 1.125rem/1.5 var(--font-head); color: var(--ink); border-left: 0; background: var(--ground);
-    padding: 14px 18px; border-radius: 10px;
+    padding: 14px 18px; border-radius: 10px; margin: 0 0 16px;
   }
-  sup { font-size: 0.7em; line-height: 0; }
-  sup a { text-decoration: none; padding: 0 2px; }
-  .refs { font-size: 0.875rem; color: var(--ink-3); padding-left: 22px; }
-  .refs li { margin-bottom: 10px; scroll-margin-top: 16px; word-break: break-word; }
+  article :global(blockquote p) { margin: 0; }
+  article :global(sup) { font-size: 0.7em; line-height: 0; }
+  article :global(sup a) { text-decoration: none; padding: 0 2px; }
+  article :global(.footnotes) { font-size: 0.875rem; color: var(--ink-3); margin-top: 0; }
+  article :global(.footnotes ol) { padding-left: 22px; }
+  article :global(.footnotes li) { margin-bottom: 10px; scroll-margin-top: 16px; word-break: break-word; }
+  article :global(.footnotes li p) { margin: 0; }
 </style>
