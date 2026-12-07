@@ -1,0 +1,33 @@
+---
+import { PLATFORMS } from '../lib/data';
+---
+<ul class="grid-auto platforms" role="list">
+  {PLATFORMS.map((p) => (
+    <li>
+      <a href={`/platforms/${p.slug}/`} class="pcard">
+        <span class="pname">{p.name}</span>
+        <span class="pco">{p.company}</span>
+        <span class="rows">
+          {p.listings.map((l) => (
+            <span class="row">
+              <span>{l.version}</span>
+            </span>
+          ))}
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .platforms { list-style: none; margin: 0; padding: 0; }
+  .pcard {
+    height: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px;
+    display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--ink);
+  }
+  .pcard:hover { border-color: var(--ink); }
+  .pname { font: 600 1.125rem/1.2 var(--font-head); }
+  .pco { font-size: 0.8125rem; color: var(--muted); }
+  .rows { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; font-size: 0.8125rem; color: var(--ink-3); }
+</style>

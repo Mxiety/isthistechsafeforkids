@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import PlatformGrid from '../../components/PlatformGrid.astro';
+import { PLATFORMS, LISTINGS } from '../../lib/data';
+import { SITE } from '../../lib/site';
+---
+<Base
+  title={`All Platforms: Kids' App Safety Ratings | ${SITE.name}`}
+  description={`Safety ratings for ${PLATFORMS.length} apps, games and AI tools kids use (${LISTINGS.length} listings), updated monthly.`}
+  current="platforms"
+>
+  <div class="wrap stack" style="--gap: 24px; padding-top: 40px">
+    <h1>All platforms</h1>
+    <p class="lead">Pick a platform to see its ratings, the seven checks, and sources for and against.</p>
+    <PlatformGrid />
+  </div>
+</Base>

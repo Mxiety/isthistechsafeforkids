@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import { CHECK_INFO, LAST_UPDATED, formatDate } from '../lib/data';
+import { CHECK_KEYS } from '../lib/types';
+import { CHECK_LABELS } from '../lib/labels';
+import { SITE } from '../lib/site';
+
+
+---
+<Base
+  title={`How We Score Kids' Tech | ${SITE.name}`}
+  description="How every platform is rated: seven RGB LAMP checks, each with its own labels, independent sources for and against, and monthly updates."
+  current="how-we-score"
+>
+  <div class="wrap page">
+    <header class="stack" style="--gap: 16px">
+      <p class="eyebrow">Method</p>
+      <h1>How we score</h1>
+      <p class="lead">Every version of every platform is rated on the same seven checks. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source.</p>
+    </header>
+
+        <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
+      <h2 id="checks">The seven checks and their labels</h2>
+      <p>The checks come from the <a href="/rgb-lamp/">RGB LAMP framework</a>: Relationships, Guidelines and Biases, plus the LAMP checklist inside Guidelines. Each check has its own set of labels, and every version of a platform gets one label per check.</p>
+      {CHECK_KEYS.map((k) => (
+        <div class="stack" style="--gap: 8px">
+          <h3>{CHECK_INFO[k].letter}: {CHECK_INFO[k].name}</h3>
+          <p>{CHECK_INFO[k].question}</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">Label</th><th scope="col">What it means</th></tr></thead>
+              <tbody>
+                {CHECK_LABELS[k].map((l) => (
+                  <tr><td><strong>{l.label}</strong></td><td>{l.meaning}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+      <p class="small">Content, the C in the full CLAMP version of the framework, is not scored yet. The risks that come with connecting to other people are covered by Access and Messaging, not Relationships.</p>
+    </section>
+
+    <section class="card prose" aria-labelledby="sources">
+      <h2 id="sources" style="margin-top: 0">Sources and independence</h2>
+      <p><strong>Both sides, every time.</strong> Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Sources include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.</p>
+      <p><strong>"No Implementation Independent Review Yet."</strong> When a platform announces a policy that no independent group has tested, we say so. Ratings that rest mainly on company documentation say that too.</p>
+      <p><strong>Company-funded research is labeled.</strong> When a platform pays for a study of its own features, we note it.</p>
+      <p><strong>Watchdogs have ties too.</strong> Where a watchdog has a funding or working relationship with a platform it reviews, we note it on that listing. For example, FOSI's members include Discord and Anthropic; Thorn helped Discord build teen protections; Anthropic and the OpenAI Foundation fund Common Sense Media's Youth AI Safety Institute.</p>
+      <p><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.</p>
+      <p><strong>Updated monthly.</strong> Each listing shows its review date. The site was last updated {formatDate(LAST_UPDATED)}.</p>
+      <p><strong>Who runs this site.</strong> {SITE.independence} <a href={SITE.author.linkedin}>LinkedIn</a></p>
+      <p><strong>Corrections.</strong> Spot something wrong or out of date, including a platform disputing a rating? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with a link to the source, and we'll review it at the next monthly update or sooner.</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { display: flex; flex-direction: column; gap: 32px; padding-top: 40px; }
+  header .lead { max-width: 760px; color: var(--ink-2); }
+</style>

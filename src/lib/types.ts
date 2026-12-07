@@ -1,0 +1,65 @@
+/** Order shown on the site: R, G, B, then the LAMP checklist inside Guidelines. */
+export const CHECK_KEYS = [
+  'relationships',
+  'guidelines',
+  'biases',
+  'location',
+  'access',
+  'messaging',
+  'parentalControls',
+] as const;
+export type CheckKey = (typeof CHECK_KEYS)[number];
+
+/** Colour family for a label: good (green), mid (yellow), warn (orange), bad (red), info (blue), unknown (grey). */
+export type Tone = 'good' | 'mid' | 'warn' | 'bad' | 'info' | 'unknown';
+
+export interface CheckLabel {
+  label: string;
+  tone: Tone;
+  meaning: string;
+}
+
+/** A check's value is one of its labels, written exactly as in the tracker. */
+export type CheckVerdict = string;
+
+export interface SourceLink {
+  label: string;
+  url: string;
+}
+
+export interface Claim {
+  title: string;
+  text: string;
+  source: SourceLink;
+}
+
+export interface Case {
+  name: string;
+  status: string;
+  date: string;
+}
+
+export interface Detail {
+  platformSays: Claim[];
+  reviewersFound: Claim[];
+  lawsuits: Case[];
+}
+
+export interface Listing {
+  platform: string;
+  version: string;
+  ages: string;
+  proofOfAge: { answer: string; source?: SourceLink };
+  whatParentsShouldKnow: string;
+  checks: Record<CheckKey, CheckVerdict>;
+  /** ISO date (YYYY-MM-DD) of the last review */
+  reviewed: string;
+  detail?: Detail;
+}
+
+export interface Platform {
+  slug: string;
+  name: string;
+  company: string;
+  listings: Listing[];
+}
