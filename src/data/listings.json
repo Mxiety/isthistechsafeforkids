@@ -521,7 +521,7 @@
         "url": "https://familycenter.meta.com/resources/meta-age-assurance/"
       }
     },
-    "whatParentsShouldKnow": "Teen Accounts limit messages to people teens follow or have messaged before, and adults can't start chats with teens they're not connected to. Personal chats are end-to-end encrypted by default, which protects privacy but means Meta can't scan message content for grooming; supervising parents can see who their teen messages, not what they say. Live location can be shared in chats.",
+    "whatParentsShouldKnow": "Teen Accounts limit messages to people teens follow or have messaged before, and adults can't start chats with teens they're not connected to. Personal chats are end-to-end encrypted by default, which protects privacy but means Meta can't scan message content for grooming; supervising parents can see who their teen messages, not what they say. Live location sharing in chats is off by default, but a teen can turn it on without a parent; supervision does not include a location setting.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
