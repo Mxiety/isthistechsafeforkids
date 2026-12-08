@@ -692,7 +692,17 @@
         "text": "None found related to child safety."
       }
     ],
-    "notes": [],
+    "notes": [
+      {
+        "label": "Netflix Playground games app",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "None found."
+          }
+        ]
+      }
+    ],
     "sources": []
   },
   "youtube": {
@@ -735,6 +745,15 @@
             "text": "Covered by the same YouTube cases listed above."
           }
         ]
+      },
+      {
+        "label": "YouTube Kids app",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No lawsuit specific to YouTube Kids found in the last 12 months. The YouTube-wide cases above apply to the company behind it."
+          }
+        ]
       }
     ],
     "sources": [
@@ -761,16 +780,5 @@
         ]
       }
     ]
-  },
-  "youtube-kids": {
-    "blocks": [
-      {
-        "kind": "p",
-        "text": "No lawsuit specific to YouTube Kids found in the last 12 months. YouTube-wide cases are listed on the YouTube page.",
-        "link": "/platforms/youtube/#lawsuits"
-      }
-    ],
-    "notes": [],
-    "sources": []
   }
 }

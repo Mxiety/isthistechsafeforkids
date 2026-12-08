@@ -692,6 +692,26 @@
     "reviewed": "2026-12-06"
   },
   {
+    "platform": "Netflix",
+    "version": "Netflix Playground games app (8 and under)",
+    "ages": "Built for 8 and under; app stores rate it 4+",
+    "proofOfAge": {
+      "answer": "No check: kids sign in with the parent's Netflix account.",
+      "source": {
+        "label": "Internet Matters: Netflix Playground",
+        "url": "https://www.internetmatters.org/advice/apps-and-platforms/online-gaming/netflix-playground/"
+      }
+    },
+    "whatParentsShouldKnow": "A separate games app for young kids, included with Netflix since April 2026, with characters like Peppa Pig, Sesame Street and Dr. Seuss. Games are single player, with no ads or in-app purchases, and work offline. Internet Matters says the app has no parent settings of its own, so use your phone or tablet's screen time limits. Regular Netflix Games don't appear on Kids profiles; Playground is Netflix's games option for young kids.",
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "Not Applicable"
+    },
+    "reviewed": "2026-12-07"
+  },
+  {
     "platform": "YouTube",
     "version": "Mobile app (teens 13-17)",
     "ages": "13+ for own account",
@@ -752,7 +772,7 @@
     "reviewed": "2026-12-06"
   },
   {
-    "platform": "YouTube Kids",
+    "platform": "YouTube",
     "version": "YouTube Kids app",
     "ages": "Up to 12; Common Sense Media suggests 7+",
     "proofOfAge": {
