@@ -6,6 +6,7 @@ export const PLATFORM_INFO: { name: string; slug: string; company: string }[] = 
   { name: 'Discord', slug: 'discord', company: 'Discord' },
   { name: 'ChatGPT', slug: 'chatgpt', company: 'OpenAI' },
   { name: 'Claude', slug: 'claude', company: 'Anthropic' },
+  { name: 'Muse', slug: 'muse', company: 'Meta' },
   { name: 'Xbox', slug: 'xbox', company: 'Microsoft' },
   { name: 'Minecraft', slug: 'minecraft', company: 'Microsoft / Mojang' },
   { name: 'Nintendo', slug: 'nintendo', company: 'Nintendo' },

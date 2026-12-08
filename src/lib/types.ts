@@ -49,6 +49,8 @@ export interface Listing {
   proofOfAge: { answer: string; source?: SourceLink };
   whatParentsShouldKnow: string;
   checks: Record<CheckKey, CheckVerdict>;
+  /** Set when a built-in AI can send messages (email, chat) on the user's behalf. Shown as a red alert on the Messaging check. */
+  aiSendsMessages?: { note: string; source?: SourceLink };
   /** ISO date (YYYY-MM-DD) of the last review */
   reviewed: string;
   detail?: Detail;

@@ -57,6 +57,13 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
+    "aiSendsMessages": {
+      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "source": {
+        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
+        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+      }
+    },
     "reviewed": "2026-12-06"
   },
   {
@@ -97,6 +104,13 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
+    "aiSendsMessages": {
+      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "source": {
+        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
+        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+      }
+    },
     "reviewed": "2026-12-06"
   },
   {
@@ -116,6 +130,13 @@
       "access": "Can Make Account Without Parent",
       "messaging": "No Messaging",
       "parentalControls": "No Parent Controls"
+    },
+    "aiSendsMessages": {
+      "note": "With Gmail, Slack or other connectors added, Claude can send emails and messages as the account holder. By default it asks for approval before each action, but users can turn that off.",
+      "source": {
+        "label": "Claude Help Center: Use Google Workspace connectors",
+        "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+      }
     },
     "reviewed": "2026-12-06"
   },
@@ -138,6 +159,60 @@
       "parentalControls": "No Parent Controls"
     },
     "reviewed": "2026-12-06"
+  },
+  {
+    "platform": "Muse",
+    "version": "App & web (muse.ai)",
+    "ages": "18+ only (no teen accounts); US only",
+    "proofOfAge": {
+      "answer": "Birth date at signup.",
+      "source": {
+        "label": "Internet Matters: Muse",
+        "url": "https://www.internetmatters.org/advice/apps-and-platforms/entertainment/muse/"
+      }
+    },
+    "whatParentsShouldKnow": "Muse is Meta's personal AI agent, launched in the US in Sept 2026 for adults 18+. Once connected to email, calendars and shopping accounts, it can send emails, fill out forms, book travel and make purchases for the user, and keeps working after the app is closed. Meta says Muse asks for approval before sending an email or buying something, lets users choose whether it can send email or only read it, and runs in a private, secure system. Privacy experts have raised concerns about giving an AI this much access to personal accounts. There are no teen accounts or parental controls.",
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
+    },
+    "aiSendsMessages": {
+      "note": "Users choose whether Muse can only read their email or also send it. Meta says Muse asks for approval before sending an email or making a purchase, but it can complete \"low-risk\" tasks without sign-off.",
+      "source": {
+        "label": "Meta: Introducing Muse",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse"
+      }
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "platform": "Muse",
+    "version": "Inside WhatsApp",
+    "ages": "18+ only; WhatsApp itself allows 13+",
+    "proofOfAge": {
+      "answer": "Birth date at signup, the same as the app.",
+      "source": {
+        "label": "Internet Matters: Muse",
+        "url": "https://www.internetmatters.org/advice/apps-and-platforms/entertainment/muse/"
+      }
+    },
+    "whatParentsShouldKnow": "Muse also works inside WhatsApp, where you message it like a contact. WhatsApp allows users from age 13, and Muse's 18+ rule relies on the birth date people enter, so a teen who lists an adult birthday could reach an agent that sends email and makes purchases from an app they already use. If your teen uses WhatsApp, talk about Muse and check which accounts, if any, are connected to it.",
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "No Parent Controls"
+    },
+    "aiSendsMessages": {
+      "note": "Users choose whether Muse can only read their email or also send it. Meta says Muse asks for approval before sending an email or making a purchase, but it can complete \"low-risk\" tasks without sign-off.",
+      "source": {
+        "label": "Meta: Introducing Muse",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse"
+      }
+    },
+    "reviewed": "2026-12-08"
   },
   {
     "platform": "Xbox",
