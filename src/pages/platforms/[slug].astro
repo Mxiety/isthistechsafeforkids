@@ -20,8 +20,8 @@ interface Props {
 const { platform } = Astro.props;
 const reviewed = platform.listings.map((l) => l.reviewed).sort().at(-1) ?? '';
 const monthYear = formatDate(reviewed, 'month');
-const title = `Is ${platform.name} Safe for Kids? Ratings, Parental Controls and Lawsuits (Updated ${monthYear})`;
-const description = `Independent rating of ${platform.name} for parents: what ${platform.company === platform.name ? platform.name : `${platform.name} (${platform.company})`} promises, what testers and courts found, and the settings to change tonight. Updated monthly.`;
+const title = `Is ${platform.name} Safe for Kids? Ratings, Lawsuits from ${monthYear}`;
+const description = `Independent rating of ${platform.name} for parents: what ${platform.company === platform.name ? platform.name : `${platform.name} (${platform.company})`} promises and what testers and courts found. Updated monthly.`;
 const faqs = platformFaqs(platform);
 const schema = [
   {

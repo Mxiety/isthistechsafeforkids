@@ -11,7 +11,7 @@
 title: "RGB LAMP: An Online Safety Checklist for Parents"
 
 # SEO: gray text under the Google headline (Google shows about 155 characters)
-description: "RGB LAMP is a free online safety checklist for parents focused on three factors that impact children's well-being: Relationships, Guidelines and Biases. Location, Access, Messaging, and Parental Controls help parents remember what to review first."
+description: "RGB LAMP is a free online safety checklist for parents: Relationships, Guidelines and Biases, plus Location, Access, Messaging and Parental Controls."
 
 # Small label above the headline
 eyebrow: "The framework"
