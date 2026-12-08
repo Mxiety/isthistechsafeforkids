@@ -11,7 +11,7 @@
 title: "How We Score Kids' Tech | Is This Tech Safe For Kids"
 
 # Gray text under the Google headline (keep under 155 characters)
-description: "How every platform is rated on the four LAMP checks (Location, Access, Messaging, Parental controls), with independent sources for and against."
+description: "How every platform is rated on the four LAMP checks (Location, Access, Messaging, Parental controls), with additional independent sources for and against."
 
 # Small label above the headline
 eyebrow: "Method"
@@ -56,7 +56,7 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 ## Sources and independence
 
-**Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Sources include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.
+**Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Watchdogs include include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.
 
 **"No Implementation Independent Review Yet."** When a platform announces a policy that no independent group has tested, we say so. Ratings that rest mainly on company documentation say that too.
 
