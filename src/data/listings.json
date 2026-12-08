@@ -804,7 +804,14 @@
       "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "messagingNote": {
+      "text": "Comments under videos are visible and teens can post.",
+      "source": {
+        "label": "YouTube Help: Supervised teen account",
+        "url": "https://support.google.com/youtube/answer/15253498"
+      }
+    }
   },
   {
     "platform": "YouTube",
@@ -824,7 +831,14 @@
       "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "messagingNote": {
+      "text": "Comments under videos are visible and teens can post.",
+      "source": {
+        "label": "YouTube Help: Supervised teen account",
+        "url": "https://support.google.com/youtube/answer/15253498"
+      }
+    }
   },
   {
     "platform": "YouTube",
@@ -844,7 +858,14 @@
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "messagingNote": {
+      "text": "Comments under videos are visible on the two higher content levels, but kids cannot post.",
+      "source": {
+        "label": "YouTube Help: Video comments for supervised kid accounts",
+        "url": "https://support.google.com/youtube/answer/14323217"
+      }
+    }
   },
   {
     "platform": "YouTube",
@@ -864,6 +885,13 @@
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "messagingNote": {
+      "text": "Comments under videos are not visible and kids cannot post.",
+      "source": {
+        "label": "YouTube: My Family",
+        "url": "https://www.youtube.com/myfamily/"
+      }
+    }
   }
 ]

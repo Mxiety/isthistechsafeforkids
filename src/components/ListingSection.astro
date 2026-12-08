@@ -38,7 +38,7 @@ const id = slugify(listing.version);
       <a href="/rgb-lamp/">Why these four? The research behind RGB LAMP</a>
     </div>
     <div class="grid-auto" style="--min: 240px">
-      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} />)}
+      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} />)}
     </div>
   </div>
 

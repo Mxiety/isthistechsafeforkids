@@ -51,6 +51,8 @@ export interface Listing {
   checks: Record<CheckKey, CheckVerdict>;
   /** Set when a built-in AI can send messages (email, chat) on the user's behalf. Shown as a red alert on the Messaging check. */
   aiSendsMessages?: { note: string; source?: SourceLink };
+  /** Extra line under the Messaging check, e.g. whether video comments are visible. */
+  messagingNote?: { text: string; source?: SourceLink };
   /** ISO date (YYYY-MM-DD) of the last review */
   reviewed: string;
   detail?: Detail;
