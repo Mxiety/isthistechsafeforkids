@@ -41,7 +41,7 @@ export const DETAILS: Record<string, Detail> = {
       },
       {
         title: 'Only 8 of 47 tools fully worked',
-        text: 'Earlier test by Arturo Bejar, Fairplay and Molly Rose Foundation, Sept 2025.',
+        text: 'Earlier test by Arturo Béjar, Fairplay and Molly Rose Foundation, Sept 2025.',
         source: { label: 'Fairplay: Teen Accounts, Broken Promises', url: 'https://fairplayforkids.org/pf/teenaccountsbrokenpromises/' },
       },
       {
