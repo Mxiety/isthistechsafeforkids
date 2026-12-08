@@ -1,4 +1,5 @@
 ---
+import ExtLink from '../components/ExtLink.astro';
 import '../styles/global.css';
 import { LAST_UPDATED, formatDate } from '../lib/data';
 import { SITE } from '../lib/site';
@@ -78,17 +79,29 @@ const nav = [
           <p class="footer-name">{SITE.name}</p>
           <p>{SITE.subtitle}</p>
           <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled.</p>
-          <p>{SITE.independence} <a href={SITE.author.linkedin}>LinkedIn</a></p>
+          <p>{SITE.independence} <ExtLink href={SITE.author.linkedin}>LinkedIn</ExtLink></p>
           <p>Corrections, notes or want to get in touch? Email mxiety[dot]marie@gmail[dot]com</p>
           <p>Last updated {formatDate(LAST_UPDATED)}.</p>
         </div>
         <nav aria-label="Footer" class="footer-nav">
           <a href="/rgb-lamp/">RGB LAMP</a>
           <a href="/how-we-score/">How we score</a>
-          <a href={SITE.author.url}>About {SITE.author.shortName}</a>
+          <ExtLink href={SITE.author.url}>About {SITE.author.shortName}</ExtLink>
         </nav>
       </div>
     </footer>
+    <script is:inline>
+      // Outside links (including those written in Markdown pages) open in a new tab.
+      document.querySelectorAll('a[href^="http"]').forEach((a) => {
+        if (a.host === location.host || a.target === '_blank') return;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        const note = document.createElement('span');
+        note.className = 'sr-only';
+        note.textContent = ' (opens in a new tab)';
+        a.append(note);
+      });
+    </script>
   </body>
 </html>
 

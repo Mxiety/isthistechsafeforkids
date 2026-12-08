@@ -1,4 +1,5 @@
 ---
+import ExtLink from './ExtLink.astro';
 import type { SourceLink } from '../lib/types';
 
 /** Renders the site-wide citation pattern: "Source: Page name" with the page name linked. */
@@ -8,7 +9,7 @@ interface Props {
 const { source } = Astro.props;
 ---
 {source ? (
-  <span class="source">Source: <a href={source.url} rel="noopener">{source.label}</a></span>
+  <span class="source">Source: <ExtLink href={source.url}>{source.label}</ExtLink></span>
 ) : (
   <span class="source">Source: needed</span>
 )}
