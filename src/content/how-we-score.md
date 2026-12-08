@@ -56,6 +56,8 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 ## Sources and independence
 
+**Is This Tech Safe For Kids** is an independent project which uses research, policy trackers, and a decade of industry knowledge to build a parent and policy maker focused dashboard. All links have been reviewed. Data and research has been vetted by humans, with a Claude used as the AI foundation to build review workflows, automated updates and the website itself. Which was then again, reviewed by humans. Both, humans and AI can make mistakes. All information is meant to be...well, informative and not final, not reccomendation for or against any specific platform.
+
 **Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Watchdogs include include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.
 
 **"No Implementation Independent Review Yet."** When a platform announces a policy that no independent group has tested, we say so. Ratings that rest mainly on company documentation say that too.
@@ -70,4 +72,4 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 **Who runs this site.** This website is a self-funded project of a Child Advocacy and Policy Master's grad student with over nine years of experience in educational communications, translating research and policy for educator, social worker, health care professional and public audiences. [LinkedIn](https://www.linkedin.com/in/mariashanley16/)
 
-**Corrections.** Spot something wrong or out of date, including a platform disputing a rating? Email [mxiety.marie@gmail.com](mailto:mxiety.marie@gmail.com) with a link to the source, and we'll review it at the next monthly update or sooner.
+**Corrections.** Spot something wrong or out of date, including a platform disputing a rating? Email [mxiety[dot]marie@gmail[dot]com] with the info and I will do my best to update the page within the month.
