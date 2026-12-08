@@ -90,7 +90,7 @@
         "url": "https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt"
       }
     },
-    "whatParentsShouldKnow": "OpenAI's separate experience for ages 13-17, applied by stated age or age prediction. It blocks sexual and romantic roleplay, adds Study Mode, and lets linked parents set Quiet Hours and get alerts in limited high-risk situations. Parents can't read chats. Common Sense Media rated it Unacceptable Risk in Oct 2026, finding parent alerts and crisis referrals unreliable; OpenAI disputes the testing. Treat parent alerts as a backup, not a safety net.",
+    "whatParentsShouldKnow": "OpenAI's separate experience for ages 13-17, applied by stated age or age prediction. It blocks sexual and romantic roleplay, adds Study Mode, and lets linked parents set Quiet Hours and get alerts in limited high-risk situations. Parents can't read chats. Common Sense Media rated it Unacceptable Risk in Oct 2026, finding parent alerts and crisis referrals unreliable; OpenAI disputes the testing. Treat parent alerts as a backup, not guaranteed safety.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
