@@ -8,8 +8,9 @@ interface Props {
   check: CheckKey;
   verdict: CheckVerdict;
   aiAlert?: Listing['aiSendsMessages'];
+  note?: Listing['messagingNote'];
 }
-const { check, verdict, aiAlert } = Astro.props;
+const { check, verdict, aiAlert, note } = Astro.props;
 const info = CHECK_INFO[check];
 const label = labelFor(check, verdict);
 const tone = label?.tone ?? 'unknown';
@@ -43,6 +44,12 @@ const letterTone = 'g';
     {verdict}
   </p>
   {label && <p class="meaning">{label.meaning}</p>}
+  {note && (
+    <div class="extra-note" role="note">
+      <p>{note.text}</p>
+      {note.source && <Source source={note.source} />}
+    </div>
+  )}
   {aiAlert && (
     <div class="ai-alert" role="note">
       <p class="ai-title">
@@ -83,6 +90,8 @@ const letterTone = 'g';
   .bad { color: var(--notrec-fg); background: var(--notrec-bg); }
   .info { color: #1f4aa8; background: #e5ecfb; }
   .unknown { color: var(--unknown-fg); background: var(--unknown-bg); }
+  .extra-note { border-left: 3px solid var(--line); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
+  .extra-note p { margin: 0; font-size: 0.875rem; line-height: 1.45; color: var(--ink-2); font-weight: 600; }
   .ai-alert { border: 2px solid var(--notrec-fg); background: var(--notrec-bg); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
   .ai-title { display: flex; align-items: center; gap: 8px; margin: 0; font: 700 0.9375rem/1.25 var(--font-body); color: var(--notrec-fg); }
   .ai-note { margin: 0; font-size: 0.8125rem; line-height: 1.45; color: var(--ink-2); }
