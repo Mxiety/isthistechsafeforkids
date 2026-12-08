@@ -10,7 +10,6 @@ interface Props {
 }
 const { listing, platformName } = Astro.props;
 const id = slugify(listing.version);
-const d = listing.detail;
 ---
 <section id={id} class="listing" aria-labelledby={`${id}-title`}>
   <div class="card summary">
@@ -43,44 +42,7 @@ const d = listing.detail;
     </div>
   </div>
 
-  <div class="card stack" style="--gap: 24px">
-    <div class="stack" style="--gap: 8px">
-      <p class="eyebrow">Both sides, with sources</p>
-      <h3 class="sides-title">What the platform says, and what testers and courts found</h3>
-    </div>
-    {d ? (
-      <>
-        <div class="sides">
-          <div class="side-col for stack" style="--gap: 14px">
-            <h4>The platform's answer</h4>
-            {d.platformSays.map((c) => (
-              <div class="stack" style="--gap: 4px">
-                <p class="claim-title">{c.title}</p>
-                <p class="claim">{c.text}</p>
-                <Source source={c.source} />
-              </div>
-            ))}
-          </div>
-          <div class="side-col against stack" style="--gap: 14px">
-            <h4>What independent reviewers found</h4>
-            {d.reviewersFound.map((c) => (
-              <div class="stack" style="--gap: 4px">
-                <p class="claim-title">{c.title}</p>
-                <p class="claim">{c.text}</p>
-                <Source source={c.source} />
-              </div>
-            ))}
-          </div>
-        </div>
-        <p class="small"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
-            </>
-    ) : (
-      <>
-        <p class="pending">The full list of sources for and against this listing (the platform's policy, examples of it in action and watchdog tests) is being added. It will appear here in the next monthly update.</p>
-        <p class="small"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
-      </>
-    )}
-  </div>
+  <p class="lawsuits-link"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
 </section>
 
 <style>
@@ -92,12 +54,5 @@ const d = listing.detail;
   .know { font-size: 1.0625rem; line-height: 1.65; color: var(--ink-2); }
   .checks-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
   .checks-head a { font-weight: 600; padding: 12px 0; }
-  .sides-title { font-size: 1.375rem; }
-  .sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-  .side-col { border-top: 4px solid var(--link); padding-top: 16px; }
-  .side-col.against { border-top-color: var(--amber); }
-  h4 { font: 600 1.125rem/1.3 var(--font-head); margin: 0; }
-  .claim-title { font-weight: 600; }
-  .claim { color: var(--ink-3); font-size: 0.9375rem; }
-  .pending { background: var(--ground); border-radius: 12px; padding: 20px 24px; color: var(--ink-3); }
+  .lawsuits-link { font-weight: 600; }
 </style>
