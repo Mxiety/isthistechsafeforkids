@@ -35,7 +35,7 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Based on how Technology is now impacting every single aspect of our lives, tech-related information can no longer feel like a specialized, intimidating topic. Through the foundational knowledge outlined below, every parent can feel confident making decisions around technology their child encounters.
 
-RGB LAMP is a digital literacy foundation for families and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers. The name borrows from light. Red, green, and blue are the primary colors of light: combined, they make white.
+RGB LAMP is a digital literacy foundation for families and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers. The name borrows from light. Red, green, and blue are the primary colors of light. Combined, they provide full illumination.
 
 RGB serves as a reminder of what to focus on when it comes to tech, no matter the technology.
 
@@ -83,11 +83,11 @@ Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberT
 
 Controls matter, but they are tools, not a substitute for involvement. The American Psychological Association describes useful monitoring as coaching and discussion, with limits that fit a child's development, balanced against a teen's need for privacy.[^apa] In a study of 215 parent and teen pairs, parental involvement and direct supervision were linked to fewer online problems, but use of parental control apps was not.[^ucf] A review of 74 safety apps found 89% of their features were about parental control and only 11% helped teens manage risk themselves.[^pennstate]
 
-**What we check:** how many of the Location, Access and Messaging settings a parent controls. Labels: Parents Control All LAM Settings, Parents Control Some LAM Settings, No Parent Controls, Adult Controlled, or Not Applicable. [See every label and what it means](/how-we-score/).
+**What we check:** how many of the Location, Access and Messaging settings a parent controls. Labels: Parents Control All LAM Settings, Parents Control Some LAM Settings, No Parent Controls, Adult Controlled, or Not Applicable.
 
 ## B: Biases
 
-> Knowing what a child (and your family) is drawn to is knowing what they are vulnerable to.
+> Knowing what a child (and your family) is drawn to is knowing where you are vulnerable.
 
 Platforms learn what holds a child's attention, and so do people who want to exploit it. When the Center for Countering Digital Hate set up TikTok accounts as 13-year-olds who paused on body image and mental health videos, the app recommended suicide content within 2.6 minutes and eating disorder content within 8 minutes. Accounts with "loseweight" in the username were shown three times as many harmful videos and 12 times as many self-harm videos.[^ccdh] The APA's health advisory also calls out algorithms that push young people toward harmful content.[^apa] The same holds for a child's favorite show: a search for a popular children's character can surface videos no one has reviewed.
 
