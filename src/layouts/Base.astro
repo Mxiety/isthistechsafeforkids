@@ -81,6 +81,7 @@ const nav = [
           <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled.</p>
           <p>{SITE.independence} <ExtLink href={SITE.author.linkedin}>LinkedIn</ExtLink> · Portfolio &amp; Website: <ExtLink href={SITE.author.url}>Mxiety.com</ExtLink></p>
           <p>Corrections, notes or want to get in touch? Email mxiety[dot]marie@gmail[dot]com</p>
+          <p class="footer-disclaimer"><strong>DISCLAIMER</strong> <strong>Is This Tech Safe For Kids</strong> is an independent project which uses research, policy trackers, and a decade of industry knowledge to build a parent and policy maker focused dashboard. All links have been reviewed. Data and research has been vetted by humans, with a Claude used as the AI foundation to build review workflows, automated updates and the website itself. Which was then again, reviewed by humans. Both, humans and AI can make mistakes. All information is meant to be...well, informative and not final, not recommendation for or against any specific platform.</p>
           <p>Last updated {formatDate(LAST_UPDATED)}.</p>
         </div>
         <nav aria-label="Footer" class="footer-nav">
@@ -131,6 +132,7 @@ const nav = [
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px;
     padding-top: 40px; padding-bottom: 40px;
   }
+  .footer-disclaimer strong { color: #fff; }
   .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
   .site-footer p :global(a) { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .site-footer :global(a:hover) { color: #ffd479; }
