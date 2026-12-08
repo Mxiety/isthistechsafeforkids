@@ -41,6 +41,10 @@
         "what": "Florida sued Discord over child safety.",
         "links": [
           {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-lawsuit-against-discord-deceiving-florida"
+          },
+          {
             "label": "FOX 35",
             "url": "https://www.fox35orlando.com/news/florida-sues-discord-over-child-safety-violations"
           },
@@ -82,6 +86,10 @@
         "what": "Texas sued Discord under its deceptive trade practices law.",
         "links": [
           {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-files-landmark-lawsuit-against-discord-deceiving-parents-and-exposing"
+          },
+          {
             "label": "Texas Tribune",
             "url": "https://www.texastribune.org/2026/05/22/texas-sues-discord-child-endangerment/"
           }
@@ -92,6 +100,10 @@
         "who": "Indiana Attorney General",
         "what": "Indiana sued Roblox and Discord.",
         "links": [
+          {
+            "label": "Indiana Attorney General",
+            "url": "https://events.in.gov/event/to-protect-hoosier-children-from-online-predators-attorney-general-todd-rokita-sues-roblox-corp-and-discord-inc"
+          },
           {
             "label": "WRTV",
             "url": "https://www.wrtv.com/news/local-news/indiana-attorney-general-sues-roblox-and-discord-over-child-safety-concerns"
@@ -151,6 +163,10 @@
         "who": "Oregon Attorney General",
         "what": "Oregon sued OpenAI for at least $2.035 billion.",
         "links": [
+          {
+            "label": "Oregon Department of Justice",
+            "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-files-2b-lawsuit-against-open-ai-launches-keeping-kids-safe-initiative/"
+          },
           {
             "label": "OPB",
             "url": "https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/"
@@ -369,6 +385,10 @@
         "what": "Indiana sued Roblox and Discord.",
         "links": [
           {
+            "label": "Indiana Attorney General",
+            "url": "https://events.in.gov/event/to-protect-hoosier-children-from-online-predators-attorney-general-todd-rokita-sues-roblox-corp-and-discord-inc"
+          },
+          {
             "label": "WRTV",
             "url": "https://www.wrtv.com/news/local-news/indiana-attorney-general-sues-roblox-and-discord-over-child-safety-concerns"
           }
@@ -379,6 +399,14 @@
         "who": "Alabama and West Virginia Attorneys General",
         "what": "Settlements requiring child safety changes (others reported).",
         "links": [
+          {
+            "label": "Alabama Attorney General",
+            "url": "https://www.alabamaag.gov/attorney-general-marshall-announces-12-2-million-settlement-with-roblox-to-ensure-child-safety/"
+          },
+          {
+            "label": "West Virginia Attorney General",
+            "url": "https://ago.wv.gov/article/west-virginia-reaches-11-million-settlement-roblox-prompts-major-child-safety-overhaul"
+          },
           {
             "label": "AddictionHelp tracker",
             "url": "https://www.addictionhelp.com/video-game-addiction/roblox/lawsuit/"
@@ -447,6 +475,10 @@
         "who": "New Mexico court",
         "what": "$567M public nuisance abatement order.",
         "links": [
+          {
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/court-orders-meta-to-pay-942-million-and-overhaul-protections-for-children-on-facebook-and-instagram-in-landmark-new-mexico-ruling/"
+          },
           {
             "label": "PBS NewsHour",
             "url": "https://www.pbs.org/newshour/nation/new-mexico-court-orders-meta-to-pay-567-million-over-mental-health-harms-to-kids-online"
@@ -535,6 +567,10 @@
         "what": "$567M public nuisance abatement order.",
         "links": [
           {
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/court-orders-meta-to-pay-942-million-and-overhaul-protections-for-children-on-facebook-and-instagram-in-landmark-new-mexico-ruling/"
+          },
+          {
             "label": "PBS NewsHour",
             "url": "https://www.pbs.org/newshour/nation/new-mexico-court-orders-meta-to-pay-567-million-over-mental-health-harms-to-kids-online"
           }
@@ -603,6 +639,10 @@
         "what": "Settlement of at least $100M plus teen safety changes.",
         "links": [
           {
+            "label": "Alabama Attorney General",
+            "url": "https://www.alabamaag.gov/attorney-general-marshall-announces-historic-multi-million-dollar-settlement-with-tiktok/"
+          },
+          {
             "label": "CBS News",
             "url": "https://cbsnews.com/news/tiktok-alabama-youth-safety-lawsuit-settlement"
           }
@@ -613,6 +653,10 @@
         "who": "US Department of Justice",
         "what": "$400M COPPA settlement.",
         "links": [
+          {
+            "label": "US Department of Justice",
+            "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy"
+          },
           {
             "label": "TechCrunch",
             "url": "https://techcrunch.com/2026/08/21/tiktok-reaches-400m-settlement-over-childrens-privacy-lawsuit/"
