@@ -39,7 +39,7 @@ const d = listing.detail;
       <a href="/rgb-lamp/">Why these four? The research behind RGB LAMP</a>
     </div>
     <div class="grid-auto" style="--min: 240px">
-      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} />)}
+      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} />)}
     </div>
   </div>
 

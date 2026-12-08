@@ -46,6 +46,7 @@ function validate(rows: unknown[]): Listing[] {
     };
     const detail = DETAILS[`${r.platform}|${r.version}`];
     if (detail) listing.detail = detail;
+    if (r.aiSendsMessages) listing.aiSendsMessages = r.aiSendsMessages;
     return listing;
   });
 }

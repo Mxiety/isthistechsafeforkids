@@ -57,6 +57,13 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
+    "aiSendsMessages": {
+      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "source": {
+        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
+        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+      }
+    },
     "reviewed": "2026-12-06"
   },
   {
@@ -97,6 +104,13 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
+    "aiSendsMessages": {
+      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "source": {
+        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
+        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+      }
+    },
     "reviewed": "2026-12-06"
   },
   {
@@ -116,6 +130,13 @@
       "access": "Can Make Account Without Parent",
       "messaging": "No Messaging",
       "parentalControls": "No Parent Controls"
+    },
+    "aiSendsMessages": {
+      "note": "With Gmail, Slack or other connectors added, Claude can send emails and messages as the account holder. By default it asks for approval before each action, but users can turn that off.",
+      "source": {
+        "label": "Claude Help Center: Use Google Workspace connectors",
+        "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+      }
     },
     "reviewed": "2026-12-06"
   },
