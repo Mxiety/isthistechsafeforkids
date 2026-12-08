@@ -213,11 +213,23 @@
     "blocks": [
       {
         "kind": "p",
-        "text": "No lawsuits found over Muse and minors as of Dec 2026. Meta's other lawsuits are listed on the Instagram and Facebook pages."
+        "text": "No lawsuits found over Muse as of Dec 2026. In Nov 2026, Montana's attorney general began leading a multi-state investigation into Muse over consumer protection and data privacy (an investigation, not a lawsuit). Meta's other lawsuits are listed on the Instagram and Facebook pages."
       }
     ],
     "notes": [],
-    "sources": []
+    "sources": [
+      {
+        "date": "2026-11-23",
+        "who": "Montana Attorney General (multi-state)",
+        "what": "Consumer protection and data privacy investigation into Muse.",
+        "links": [
+          {
+            "label": "Montana Department of Justice",
+            "url": "https://dojmt.gov/attorney-general-knudsen-leads-consumer-protection-investigation-into-metas-ai-assistant-muse-over-data-privacy/"
+          }
+        ]
+      }
+    ]
   },
   "xbox": {
     "blocks": [
