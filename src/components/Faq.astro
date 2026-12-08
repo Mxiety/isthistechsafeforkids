@@ -1,4 +1,5 @@
 ---
+import ExtLink from './ExtLink.astro';
 export interface FaqItem {
   q: string;
   /** Plain-text answer, used for the page and for structured data */
@@ -16,7 +17,7 @@ const { items } = Astro.props;
       <summary>{item.q}</summary>
       <div>
         <p>{item.a}</p>
-        {item.link && <p style="margin-top: 8px">Source: <a href={item.link.url}>{item.link.label}</a></p>}
+        {item.link && <p style="margin-top: 8px">Source: <ExtLink href={item.link.url}>{item.link.label}</ExtLink></p>}
       </div>
     </details>
   ))}

@@ -1,4 +1,5 @@
 ---
+import ExtLink from './ExtLink.astro';
 /** One list of lawsuits for every version of a platform, shown at the bottom of its page. */
 import data from '../data/lawsuits.json';
 
@@ -26,7 +27,7 @@ const fmt = (d: string) => {
     {entry.blocks.map((b) =>
       b.kind === 'h' ? <h3>{b.text}</h3>
       : b.kind === 'ul' ? <ul>{b.items!.map((i) => <li>{i}</li>)}</ul>
-      : <p>{b.label && <strong>{b.label}: </strong>}{b.text}{b.link && <> <a href={b.link}>See YouTube lawsuits</a></>}</p>
+      : <p>{b.label && <strong>{b.label}: </strong>}{b.text}{b.link && <> {b.link.startsWith('http') ? <ExtLink href={b.link}>See YouTube lawsuits</ExtLink> : <a href={b.link}>See YouTube lawsuits</a>}</>}</p>
     )}
 
     {entry.notes.map((n) => (
@@ -48,7 +49,7 @@ const fmt = (d: string) => {
                   <td style="white-space: nowrap">{fmt(s.date)}</td>
                   <td>{s.who}</td>
                   <td>{s.what}</td>
-                  <td>{s.links.map((l, i) => <>{i > 0 && ', '}<a href={l.url}>{l.label}</a></>)}</td>
+                  <td>{s.links.map((l, i) => <>{i > 0 && ', '}<ExtLink href={l.url}>{l.label}</ExtLink></>)}</td>
                 </tr>
               ))}
             </tbody>
