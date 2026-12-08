@@ -133,7 +133,8 @@ const nav = [
     padding-top: 40px; padding-bottom: 40px;
   }
   .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
-  .site-footer p a { color: #fff; }
+  .site-footer p :global(a) { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .site-footer :global(a:hover) { color: #ffd479; }
   .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: flex-start; }
-  .footer-nav a { color: #fff; padding: 12px 0; }
+  .footer-nav :global(a) { color: #fff; padding: 12px 0; }
 </style>
