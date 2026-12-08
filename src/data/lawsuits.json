@@ -223,7 +223,19 @@
       }
     ],
     "notes": [],
-    "sources": []
+    "sources": [
+      {
+        "date": "2025-08-25",
+        "who": "44 state attorneys general",
+        "what": "Letter to AI companies, including Anthropic, warning them to protect children (a letter, not a lawsuit).",
+        "links": [
+          {
+            "label": "National Association of Attorneys General",
+            "url": "https://www.naag.org/press-releases/bipartisan-coalition-of-state-attorneys-general-issues-letter-to-ai-industry-leaders-on-child-safety/"
+          }
+        ]
+      }
+    ]
   },
   "muse": {
     "blocks": [
