@@ -12,6 +12,8 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/in/mariashanley16/',
   },
   email: 'mxiety.marie@gmail.com',
+  // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX). Leave empty to turn tracking off.
+  analyticsId: '',
   ogImage: 'https://isthistechsafeforkids.com/og.png',
   organization: {
     '@type': 'Organization',
