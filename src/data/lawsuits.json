@@ -495,12 +495,16 @@
     "sources": [
       {
         "date": "2026-08-26",
-        "who": "52 state and territory attorneys general",
+        "who": "52 state and territory attorneys general (including California and New Jersey)",
         "what": "Settlement and consent judgment.",
         "links": [
           {
             "label": "California AG",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
+          },
+          {
+            "label": "New Jersey Attorney General",
+            "url": "https://www.njoag.gov/attorney-general-davenport-announces-historic-17-billion-settlement-with-meta/"
           }
         ]
       },
@@ -553,7 +557,7 @@
         "kind": "ul",
         "items": [
           "New Mexico AG: $375M jury verdict (Mar 24, 2026) and $567M abatement (Aug 6, 2026); Meta appealing",
-          "52 attorneys general: consent judgment Aug 26, 2026 (up to about $17-18B over 10 years plus product changes); Texas separately (up to $1B)",
+          "52 attorneys general (California, New Jersey and others): consent judgment Aug 26, 2026 (up to about $17-18B over 10 years plus product changes); Texas separately (up to $1B)",
           "Still ongoing: Florida AG case; federal MDL 3047 family and school district cases"
         ]
       },
@@ -586,12 +590,16 @@
     "sources": [
       {
         "date": "2026-08-26",
-        "who": "52 state and territory attorneys general",
+        "who": "52 state and territory attorneys general (including California and New Jersey)",
         "what": "Settlement and consent judgment.",
         "links": [
           {
             "label": "California AG",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
+          },
+          {
+            "label": "New Jersey Attorney General",
+            "url": "https://www.njoag.gov/attorney-general-davenport-announces-historic-17-billion-settlement-with-meta/"
           }
         ]
       },
