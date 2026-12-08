@@ -50,7 +50,7 @@
         "url": "https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt"
       }
     },
-    "whatParentsShouldKnow": "ChatGPT is a general AI assistant for ages 13+. Teens are supposed to land in ChatGPT for Teens automatically. In Oct 2026, Common Sense Media testers found that accounts registered as adults stayed in the adult version, even after saying they were 13. OpenAI disputes the testing, saying much of it happened before parent and teen accounts had finished linking. Ten states are suing OpenAI over child safety; OpenAI says it has built age protections that many other AI products lack. If your teen uses ChatGPT, make sure they sign up with their real birth date and link accounts through Parental Controls.",
+    "whatParentsShouldKnow": "ChatGPT is a general AI assistant for ages 13+. Teens are supposed to land in ChatGPT for Teens automatically. In Oct 2026, Common Sense Media testers found that accounts registered as adults stayed in the adult version, even after saying they were 13. OpenAI disputes the testing, saying much of it happened before parent and teen accounts had finished linking. Eleven states are suing OpenAI over child safety; OpenAI says it has built age protections that many other AI products lack. If your teen uses ChatGPT, make sure they sign up with their real birth date and link accounts through Parental Controls.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
@@ -77,7 +77,7 @@
         "url": "https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt"
       }
     },
-    "whatParentsShouldKnow": "Same account and rules as the web version. On phones, ChatGPT can use precise location if location sharing is turned on (it's off by default). Phone-level controls (Apple Screen Time, Google Family Link) can add time and app limits on top of ChatGPT's Quiet Hours. Ten states are suing OpenAI over child safety.",
+    "whatParentsShouldKnow": "Same account and rules as the web version. On phones, ChatGPT can use precise location if location sharing is turned on (it's off by default). Phone-level controls (Apple Screen Time, Google Family Link) can add time and app limits on top of ChatGPT's Quiet Hours. Eleven states are suing OpenAI over child safety.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
