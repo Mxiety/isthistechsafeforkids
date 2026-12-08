@@ -138,15 +138,16 @@
     "blocks": [
       {
         "kind": "h",
-        "text": "10 state cases plus private family suits, all ongoing"
+        "text": "11 state child-safety cases, a separate California case, plus private family suits, all ongoing"
       },
       {
         "kind": "ul",
         "items": [
           "Florida (June 1, 2026): sued OpenAI and CEO Sam Altman; seeks to stop collection of under-13 data without parental consent",
           "Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska, West Virginia (Oct 14, 2026): coordinated consumer protection suits; no ruling reported yet",
+          "Texas (Oct 23, 2026): sued OpenAI and CEO Sam Altman under its deceptive trade practices and SCOPE Act laws",
           "Oregon (Nov 17, 2026): seeks at least $2.035 billion, saying OpenAI misled the public about ChatGPT's safety for kids",
-          "California AG: investigation, with a subpoena served Oct 2026",
+          "California (Nov 16, 2026): sued OpenAI over unsafe testing of its AI models after a July 2026 hacking incident (a public safety case, not a child-safety case)",
           "Family lawsuits, including Raine v. OpenAI (filed Aug 2025) over a 16-year-old's suicide; current status Unknown"
         ]
       },
@@ -174,6 +175,28 @@
           {
             "label": "KATU",
             "url": "https://katu.com/news/local/oregon-attorney-general-dan-rayfield-sues-openai-for-2-billion-over-child-teens-safety-on-chatgpt-lawsuit-generative-artificial-intelligence-keeping-kids-safe-initiative-internet-crimes-children"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-16",
+        "who": "California Attorney General",
+        "what": "Sued OpenAI over AI model testing and cybersecurity incidents.",
+        "links": [
+          {
+            "label": "California Attorney General",
+            "url": "https://oag.ca.gov/node/632941"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-23",
+        "who": "Texas Attorney General",
+        "what": "Sued OpenAI and CEO Sam Altman.",
+        "links": [
+          {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-openai-and-ceo-sam-altman-lying-users-and-harming-texans"
           }
         ]
       },
@@ -499,12 +522,23 @@
         "what": "Settlement and consent judgment.",
         "links": [
           {
-            "label": "California AG",
+            "label": "California Attorney General",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
           },
           {
             "label": "New Jersey Attorney General",
             "url": "https://www.njoag.gov/attorney-general-davenport-announces-historic-17-billion-settlement-with-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-26",
+        "who": "Texas Attorney General",
+        "what": "Separate settlement: over $1B plus safety changes.",
+        "links": [
+          {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-over-1-billion-meta-historic-settlement-protects-texas-kids"
           }
         ]
       },
@@ -540,8 +574,23 @@
         "what": "$375M jury verdict.",
         "links": [
           {
-            "label": "NM DOJ",
+            "label": "New Mexico Department of Justice",
             "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2023-10",
+        "who": "Florida Attorney General",
+        "what": "Sued Meta over Instagram's harm to children; not part of the 2026 settlement, and in Oct 2026 asked the court for immediate limits on minors' use.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/node/26655"
+          },
+          {
+            "label": "WUSF",
+            "url": "https://www.wusf.org/courts-law/2026-10-11/florida-taking-next-step-against-instagram-after-rejecting-nationwide-settlement"
           }
         ]
       }
@@ -594,12 +643,23 @@
         "what": "Settlement and consent judgment.",
         "links": [
           {
-            "label": "California AG",
+            "label": "California Attorney General",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
           },
           {
             "label": "New Jersey Attorney General",
             "url": "https://www.njoag.gov/attorney-general-davenport-announces-historic-17-billion-settlement-with-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-26",
+        "who": "Texas Attorney General",
+        "what": "Separate settlement: over $1B plus safety changes.",
+        "links": [
+          {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-over-1-billion-meta-historic-settlement-protects-texas-kids"
           }
         ]
       },
@@ -624,8 +684,23 @@
         "what": "$375M jury verdict.",
         "links": [
           {
-            "label": "NM DOJ",
+            "label": "New Mexico Department of Justice",
             "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2023-10",
+        "who": "Florida Attorney General",
+        "what": "Sued Meta over Instagram's harm to children; not part of the 2026 settlement, and in Oct 2026 asked the court for immediate limits on minors' use.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/node/26655"
+          },
+          {
+            "label": "WUSF",
+            "url": "https://www.wusf.org/courts-law/2026-10-11/florida-taking-next-step-against-instagram-after-rejecting-nationwide-settlement"
           }
         ]
       }
@@ -652,6 +727,9 @@
       {
         "kind": "ul",
         "items": [
+          "Texas: a judge ruled on Sept 10, 2026 that TikTok misled parents about its safety controls, the first state finding of liability; the penalty trial is on hold while TikTok appeals (Nov 2026)",
+          "New state suits in late 2026: Arizona (Oct), West Virginia (Oct 29), Wisconsin (Nov 18), South Dakota and North Dakota (Nov 19), Rhode Island (Nov 23) and Idaho (Dec 2)",
+          "Florida (June 15, 2026): says TikTok breaks HB3, the state law barring accounts for under-14s and requiring parent consent at 14-15, and misleads parents about content; TikTok has asked the court to dismiss it",
           "More than a dozen state AG suits, including Kentucky (dismissal denied Feb 2026), Utah (trial set June 7, 2027, reported) and Nevada (state Supreme Court cleared it for trial on Nov 6, reported)",
           "Federal MDL 3047 family and school district cases",
           "EU Digital Services Act proceedings (preliminary findings, no final decision)"
@@ -676,6 +754,21 @@
     ],
     "sources": [
       {
+        "date": "2026-11-23",
+        "who": "Seven states (Oct to Dec 2026)",
+        "what": "New suits from Arizona, West Virginia, Wisconsin, South Dakota, North Dakota, Rhode Island and Idaho.",
+        "links": [
+          {
+            "label": "States Newsroom",
+            "url": "https://www.newsfromthestates.com/article/rhode-island-joins-growing-list-states-sue-tiktok"
+          },
+          {
+            "label": "West Virginia Attorney General",
+            "url": "https://ago.wv.gov/article/attorney-general-mccuskey-sues-tiktok-putting-west-virginia-kids-risk"
+          }
+        ]
+      },
+      {
         "date": "2026-09-25",
         "who": "Alabama Attorney General",
         "what": "Settlement of at least $100M plus teen safety changes.",
@@ -691,6 +784,21 @@
         ]
       },
       {
+        "date": "2026-09-10",
+        "who": "Texas court",
+        "what": "Judge found TikTok violated Texas consumer protection law; trial on penalties stayed Nov 2026 pending appeal.",
+        "links": [
+          {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-historic-victory-making-texas-first-state-nation-hold-tiktok"
+          },
+          {
+            "label": "Bloomberg Government",
+            "url": "https://news.bgov.com/litigation/tiktok-wins-stay-of-texas-jury-trial-over-social-media-harm-suit"
+          }
+        ]
+      },
+      {
         "date": "2026-08-21",
         "who": "US Department of Justice",
         "what": "$400M COPPA settlement.",
@@ -702,6 +810,17 @@
           {
             "label": "TechCrunch",
             "url": "https://techcrunch.com/2026/08/21/tiktok-reaches-400m-settlement-over-childrens-privacy-lawsuit/"
+          }
+        ]
+      },
+      {
+        "date": "2026-06-15",
+        "who": "Florida Attorney General",
+        "what": "Sued TikTok under HB3 and Florida's deceptive trade practices law.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/node/28216"
           }
         ]
       },
@@ -817,7 +936,7 @@
         "kind": "ul",
         "items": [
           "Federal MDL 3047 family and school district cases",
-          "State AG suits including Nevada (filed against Meta, TikTok, Snapchat, YouTube and Kik)"
+          "State AG suits: Arkansas (Sept 2024) and Nevada (June 2025)"
         ]
       },
       {
@@ -866,6 +985,28 @@
           {
             "label": "NPR",
             "url": "https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict"
+          }
+        ]
+      },
+      {
+        "date": "2025-06-16",
+        "who": "Nevada Attorney General",
+        "what": "Sued YouTube over harms to young users.",
+        "links": [
+          {
+            "label": "Nevada Attorney General",
+            "url": "https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Announces_Litigation_Against_YouTube_for_Harms_Against_Nevada_Youth/"
+          }
+        ]
+      },
+      {
+        "date": "2024-09-30",
+        "who": "Arkansas Attorney General",
+        "what": "Sued YouTube, Google and Alphabet over youth mental health.",
+        "links": [
+          {
+            "label": "Arkansas Attorney General",
+            "url": "https://arkansasag.gov/news-release/attorney-general-griffin-announces-lawsuit-against-google-youtube-and-parent-company-alphabet/"
           }
         ]
       }
