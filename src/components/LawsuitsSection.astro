@@ -1,0 +1,70 @@
+---
+/** One list of lawsuits for every version of a platform, shown at the bottom of its page. */
+import data from '../data/lawsuits.json';
+
+interface Block { kind: 'p' | 'h' | 'ul'; text?: string; label?: string; items?: string[]; link?: string }
+interface Entry {
+  blocks: Block[];
+  notes: { label: string; blocks: Block[] }[];
+  sources: { date: string; who: string; what: string; links: { label: string; url: string }[] }[];
+}
+interface Props { slug: string; platformName: string; asOf: string }
+const { slug, platformName, asOf } = Astro.props;
+const entry = (data as Record<string, Entry>)[slug];
+const fmt = (d: string) => {
+  const [y, m, day] = d.split('-').map(Number);
+  const month = m ? new Date(Date.UTC(y, m - 1, 1)).toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }) : '';
+  return day ? `${month} ${day}, ${y}` : month ? `${month} ${y}` : `${y}`;
+};
+---
+{entry && (
+  <section id="lawsuits" class="card stack lawsuits" style="--gap: 16px" aria-labelledby="lawsuits-title">
+    <p class="eyebrow">Lawsuits · all versions</p>
+    <h2 id="lawsuits-title">Lawsuits involving {platformName}</h2>
+    <p class="note">These cases cover every version of {platformName} on this page. Lawsuit claims are allegations, not findings, unless a court or jury has ruled. As of {asOf}.</p>
+
+    {entry.blocks.map((b) =>
+      b.kind === 'h' ? <h3>{b.text}</h3>
+      : b.kind === 'ul' ? <ul>{b.items!.map((i) => <li>{i}</li>)}</ul>
+      : <p>{b.label && <strong>{b.label}: </strong>}{b.text}{b.link && <> <a href={b.link}>See YouTube lawsuits</a></>}</p>
+    )}
+
+    {entry.notes.map((n) => (
+      <div class="version-note">
+        <h3>{n.label}</h3>
+        {n.blocks.map((b) => b.kind === 'ul' ? <ul>{b.items!.map((i) => <li>{i}</li>)}</ul> : <p>{b.text}</p>)}
+      </div>
+    ))}
+
+    {entry.sources.length > 0 && (
+      <div class="stack" style="--gap: 8px">
+        <h3>Sources</h3>
+        <div class="table-scroll">
+          <table style="min-width: 560px">
+            <thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What happened</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              {entry.sources.map((s) => (
+                <tr>
+                  <td style="white-space: nowrap">{fmt(s.date)}</td>
+                  <td>{s.who}</td>
+                  <td>{s.what}</td>
+                  <td>{s.links.map((l, i) => <>{i > 0 && ', '}<a href={l.url}>{l.label}</a></>)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    )}
+  </section>
+)}
+
+<style>
+  .lawsuits { scroll-margin-top: 16px; }
+  .lawsuits h3 { font-size: 1.0625rem; margin: 8px 0 0; }
+  .lawsuits ul { margin: 0; padding-left: 22px; }
+  .lawsuits li { margin-bottom: 6px; }
+  .lawsuits p { margin: 0; }
+  .note { color: var(--ink-3); font-size: 0.9375rem; }
+  .version-note { border-left: 3px solid #d6d3cb; padding-left: 14px; display: flex; flex-direction: column; gap: 6px; }
+</style>
