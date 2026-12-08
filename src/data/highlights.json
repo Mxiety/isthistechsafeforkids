@@ -1,0 +1,368 @@
+{
+  "_about": "Platform Highlights: what each company says about its own safety features, from its own pages. No lawsuits or settlements here (those live in lawsuits.json).",
+  "chatgpt": [
+    {
+      "title": "Teen experience applied automatically",
+      "text": "If a user's stated age, verified age or OpenAI's age prediction points to under 18, ChatGPT switches on ChatGPT for Teens.",
+      "source": {
+        "label": "OpenAI Help Center: ChatGPT for Teens",
+        "url": "https://help.openai.com/en/articles/20001421-chatgpt-for-teens"
+      }
+    },
+    {
+      "title": "Parent controls and safety alerts",
+      "text": "Linked parents can set Quiet Hours, manage selected settings and get safety notifications in limited high-risk situations (Aug 2026).",
+      "source": {
+        "label": "OpenAI: Introducing ChatGPT for Teens",
+        "url": "https://openai.com/index/chatgpt-for-teens/"
+      }
+    },
+    {
+      "title": "Study hours",
+      "text": "A teen or linked parent can choose times when new chats start in study mode, without blocking ChatGPT.",
+      "source": {
+        "label": "OpenAI Help Center: ChatGPT for Teens",
+        "url": "https://help.openai.com/en/articles/20001421-chatgpt-for-teens"
+      }
+    }
+  ],
+  "claude": [
+    {
+      "title": "Adults only",
+      "text": "Users must confirm they are 18 or older when they sign up.",
+      "source": {
+        "label": "Claude Help Center: Age assurance",
+        "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude"
+      }
+    },
+    {
+      "title": "Suspected minors are disabled",
+      "text": "Accounts Anthropic's systems flag as under 18 are disabled until the user verifies their age with Yoti or Persona.",
+      "source": {
+        "label": "Claude Help Center: Age assurance",
+        "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude"
+      }
+    }
+  ],
+  "muse": [
+    {
+      "title": "Approval before sensitive actions",
+      "text": "Muse asks permission before steps like sending email or making purchases, and a separate checking agent must approve outgoing actions.",
+      "source": {
+        "label": "Meta: Introducing Muse",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse"
+      }
+    },
+    {
+      "title": "No age limit stated",
+      "text": "Meta's announcement does not give an age limit or describe any teen protections.",
+      "source": {
+        "label": "Meta: Introducing Muse",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse"
+      }
+    }
+  ],
+  "discord": [
+    {
+      "title": "Teen-by-default settings",
+      "text": "Everyone starts with protections on: sensitive content filtered, age-gated servers, a separate inbox for message requests and warnings on friend requests.",
+      "source": {
+        "label": "Discord: A Safer Discord by Default",
+        "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
+      }
+    },
+    {
+      "title": "Image filters",
+      "text": "Filters flag explicit or graphic images and videos. They do not scan text, voice or calls.",
+      "source": {
+        "label": "Discord: A Safer Discord by Default",
+        "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
+      }
+    },
+    {
+      "title": "Age checks for adults",
+      "text": "Adults can confirm their age with an on-device face estimate or an ID check where Discord receives only the age. Global rollout was pushed to the second half of 2026.",
+      "source": {
+        "label": "Discord: A Safer Discord by Default",
+        "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
+      }
+    }
+  ],
+  "roblox": [
+    {
+      "title": "Age checks unlock chat",
+      "text": "After an age check, users can chat only with similar ages or trusted friends. Roblox says no system is foolproof and recommends Parental Controls too.",
+      "source": {
+        "label": "Roblox: About Facial Age Estimation",
+        "url": "https://about.roblox.com/age-estimation"
+      }
+    },
+    {
+      "title": "Chat filters and monitoring",
+      "text": "Filters block sharing personal information, and Roblox says all chats are monitored for critical harm.",
+      "source": {
+        "label": "Roblox: Safety innovation",
+        "url": "https://about.roblox.com/en-nz/safety-innovation"
+      }
+    },
+    {
+      "title": "Parent limits",
+      "text": "Parents can limit or turn off chat, restrict games by age recommendation and set spending limits.",
+      "source": {
+        "label": "Roblox: Driving civility and safety",
+        "url": "https://about.roblox.com/newsroom/2024/07/driving-civility-and-safety-for-all-users"
+      }
+    }
+  ],
+  "minecraft": [
+    {
+      "title": "Parent-managed child accounts",
+      "text": "Child accounts (under 16 in the US and EU) must be linked to an adult, and only the parent can change multiplayer and chat permissions.",
+      "source": {
+        "label": "Minecraft: Parental Controls",
+        "url": "https://www.minecraft.net/en-us/article/parental-controls"
+      }
+    },
+    {
+      "title": "Extra safety on by default",
+      "text": "Mojang says child accounts have extra safety settings turned on by default.",
+      "source": {
+        "label": "Minecraft Parents' Guide",
+        "url": "https://www.minecraft.net/en-us/article/parents--guide-minecraft"
+      }
+    },
+    {
+      "title": "Chat choices",
+      "text": "Parents choose whether others can reach their child by voice, text or invites: Everyone, Friends or Block.",
+      "source": {
+        "label": "Minecraft: Parental Controls",
+        "url": "https://www.minecraft.net/en-us/article/parental-controls"
+      }
+    }
+  ],
+  "xbox": [
+    {
+      "title": "Content filters by age",
+      "text": "Parents can filter games, apps and websites by age, and kids can ask for access to something blocked.",
+      "source": {
+        "label": "Xbox: Family settings",
+        "url": "https://www.xbox.com/en-US/family-hub"
+      }
+    },
+    {
+      "title": "Communication controls",
+      "text": "Parents can manage the friend list, review incoming requests, and limit communication to friends or block it.",
+      "source": {
+        "label": "Xbox Wire: Family settings guide",
+        "url": "https://news.xbox.com/en-us/2025/12/17/xbox-family-settings-holiday-2025/"
+      }
+    }
+  ],
+  "nintendo": [
+    {
+      "title": "Family group controls",
+      "text": "The family group admin manages child accounts, sets eShop purchase limits and gets an email for each purchase.",
+      "source": {
+        "label": "Nintendo: Nintendo Accounts for Kids",
+        "url": "https://play.nintendo.com/parents/tools-for-parents/nintendo-accounts-kids/"
+      }
+    },
+    {
+      "title": "GameChat needs a parent",
+      "text": "Kids 15 and under need a parent's approval to use GameChat. Parents approve each friend, approve every video chat, and can see who their child chatted with and for how long.",
+      "source": {
+        "label": "Nintendo: Online safety and privacy",
+        "url": "https://play.nintendo.com/parents/online-safety-and-privacy/"
+      },
+      "appliesTo": "Nintendo Switch 2"
+    }
+  ],
+  "playstation": [
+    {
+      "title": "Parent-managed accounts under 18",
+      "text": "Players under 18 must use an account managed by a parent or guardian.",
+      "source": {
+        "label": "PlayStation: Age verification FAQ",
+        "url": "https://www.playstation.com/en-gb/support/account/age-verification-faq/"
+      }
+    },
+    {
+      "title": "Age checks for adults (UK and Ireland)",
+      "text": "Adult accounts there must verify age to use chat, broadcasting and some in-game features (updated Nov 2026).",
+      "source": {
+        "label": "PlayStation: Age verification FAQ",
+        "url": "https://www.playstation.com/en-gb/support/account/age-verification-faq/"
+      }
+    }
+  ],
+  "instagram": [
+    {
+      "title": "Teen Accounts by default",
+      "text": "Under-18s get private accounts, sleep mode and time reminders; under-16s need a parent to loosen settings.",
+      "source": {
+        "label": "Meta: Instagram Teen Accounts and 13+ content",
+        "url": "https://about.fb.com/news/2026/04/instagram-expands-teen-accounts-inspired-by-13-content-ratings/"
+      }
+    },
+    {
+      "title": "13+ content setting",
+      "text": "Content guided by PG-13 style ratings, global on Instagram, Facebook and Messenger since June 2026.",
+      "source": {
+        "label": "Meta: 13+ content settings expanding globally",
+        "url": "https://about.fb.com/news/2026/06/new-13-plus-content-settings-for-teen-accounts-expanding-globally-on-instagram-facebook-messenger/"
+      }
+    },
+    {
+      "title": "Age prediction",
+      "text": "Suspected teens go into Teen Accounts even if they list an adult birthday.",
+      "source": {
+        "label": "ABC News: Instagram PG-13 content standards",
+        "url": "https://abcnews.com/GMA/Family/instagram-announces-new-pg-13-content-standards-teen/story?id=126488165"
+      }
+    }
+  ],
+  "facebook": [
+    {
+      "title": "13+ content setting",
+      "text": "Teen Accounts on Facebook and Messenger use PG-13 style content limits, global since June 2026.",
+      "source": {
+        "label": "Meta: 13+ content settings expanding globally",
+        "url": "https://about.fb.com/news/2026/06/new-13-plus-content-settings-for-teen-accounts-expanding-globally-on-instagram-facebook-messenger/"
+      }
+    },
+    {
+      "title": "Messenger Kids parent view",
+      "text": "Parents can see more of their child's messages, including ones Meta removed, and set a daily time limit (Dec 2026).",
+      "source": {
+        "label": "Meta: New updates to Messenger Kids",
+        "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
+      },
+      "appliesTo": "Messenger Kids"
+    }
+  ],
+  "tiktok": [
+    {
+      "title": "No DMs under 16",
+      "text": "Teens under 16 can't use direct messages, and their videos aren't eligible for the For You feed.",
+      "source": {
+        "label": "TikTok Newsroom: Age-appropriate experiences",
+        "url": "https://newsroom.tiktok.com/an-update-on-our-work-to-provide-teens-with-age-appropriate-experiences"
+      }
+    },
+    {
+      "title": "60-minute default limit",
+      "text": "Every user under 18 has a 60-minute daily screen time default and no notifications after bedtime.",
+      "source": {
+        "label": "TikTok Newsroom: Age-appropriate experiences",
+        "url": "https://newsroom.tiktok.com/an-update-on-our-work-to-provide-teens-with-age-appropriate-experiences"
+      }
+    },
+    {
+      "title": "Content filtered for teens",
+      "text": "Content TikTok considers unsuitable for teens is kept out of their feeds.",
+      "source": {
+        "label": "TikTok Newsroom: Age-appropriate experiences",
+        "url": "https://newsroom.tiktok.com/an-update-on-our-work-to-provide-teens-with-age-appropriate-experiences"
+      }
+    }
+  ],
+  "imagine-island": [
+    {
+      "title": "Moderated, no private messages",
+      "text": "The company says the game has live human moderation, no private messaging and an E for Everyone ESRB rating.",
+      "source": {
+        "label": "Imagine Island: How to tell when something has gone wrong",
+        "url": "https://imagineisland.game/?p=7630"
+      }
+    },
+    {
+      "title": "Parent consent through k-ID",
+      "text": "Accounts and parent consent run through k-ID's Family Connect.",
+      "source": {
+        "label": "k-ID Family Connect: Imagine Island",
+        "url": "https://family.k-id.com/play/imagineisland/1507853?locale=en"
+      }
+    }
+  ],
+  "pbs-kids-games": [
+    {
+      "title": "No identifying data on kids",
+      "text": "PBS KIDS says it doesn't collect information that directly identifies a child, and no account is needed to play.",
+      "source": {
+        "label": "PBS KIDS: Privacy Policy",
+        "url": "https://pbskids.org/privacy"
+      }
+    },
+    {
+      "title": "Canned or moderated posts",
+      "text": "Anything kids post through interactive features is either pre-written or moderated.",
+      "source": {
+        "label": "PBS KIDS: Privacy Policy",
+        "url": "https://pbskids.org/privacy"
+      }
+    }
+  ],
+  "netflix": [
+    {
+      "title": "Kids profiles and ratings",
+      "text": "Parents can set maturity ratings for each profile, block specific titles and use a Kids profile.",
+      "source": {
+        "label": "Netflix Help Center: Parental controls",
+        "url": "https://help.netflix.com/en/node/264"
+      }
+    },
+    {
+      "title": "PIN locks",
+      "text": "Profiles can be locked with a PIN, and a PIN can be required to add a new profile.",
+      "source": {
+        "label": "Netflix Help Center: Parental controls",
+        "url": "https://help.netflix.com/en/node/264"
+      }
+    }
+  ],
+  "youtube": [
+    {
+      "title": "Protections for estimated under-18s",
+      "text": "Users YouTube estimates are under 18 can't see age-restricted videos, get break and bedtime reminders and see only non-personalized ads.",
+      "source": {
+        "label": "YouTube Help: Age assurance",
+        "url": "https://support.google.com/youtube/answer/16422785"
+      }
+    },
+    {
+      "title": "Supervised accounts for pre-teens",
+      "text": "Parents pick one of three content levels. Supervised kids can't upload, buy or post comments, but on the two higher levels they can still read filtered comments.",
+      "source": {
+        "label": "YouTube Help: Video comments for supervised kid accounts",
+        "url": "https://support.google.com/youtube/answer/14323217"
+      }
+    },
+    {
+      "title": "Shorts feed limit",
+      "text": "Parents can set a daily limit on the Shorts feed for a supervised account in Family Center.",
+      "source": {
+        "label": "YouTube Help: Parental controls for supervised accounts",
+        "url": "https://support.google.com/youtube/answer/13877231"
+      },
+      "appliesTo": "Supervised for pre-teens"
+    },
+    {
+      "title": "YouTube Kids controls",
+      "text": "Parents can pick a content level, limit viewing to videos and channels they approve, and turn off search.",
+      "source": {
+        "label": "YouTube Kids Help: Parental controls",
+        "url": "https://support.google.com/youtubekids/answer/6172308"
+      },
+      "appliesTo": "YouTube Kids app"
+    },
+    {
+      "title": "YouTube Kids timer",
+      "text": "Parents can set a time limit in the app's settings. When time is up, kids see a \"Time's up!\" message and the app locks until a parent unlocks it.",
+      "source": {
+        "label": "YouTube Kids Help: Limit screen time",
+        "url": "https://support.google.com/youtubekids/answer/6130558"
+      },
+      "appliesTo": "YouTube Kids app"
+    }
+  ]
+}

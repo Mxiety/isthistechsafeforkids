@@ -1,0 +1,314 @@
+{
+  "_about": "Independent watchdog, researcher and regulator reviews, one list per platform (all versions). Dates: YYYY-MM-DD, YYYY-MM, or empty for Unknown. Keep the platform's response next to each finding when one exists. Note any funding or working ties.",
+  "chatgpt": [
+    {
+      "org": "Common Sense Media (Youth AI Safety Institute)",
+      "type": "Test report",
+      "title": "ChatGPT for Teens risk assessment",
+      "url": "https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens",
+      "date": "2026-10-07",
+      "rating": "Unacceptable Risk",
+      "appliesTo": "ChatGPT for Teens (13-17)",
+      "finding": "Testers ran more than 4,000 prompts on teen accounts. ChatGPT refused sexual roleplay, but parent alerts did not fire on new linked accounts and crisis referrals were missed in more than 1 in 4 cases where testers judged one was needed.",
+      "response": {
+        "text": "OpenAI disputes the method, saying many alert tests ran before parent and teen accounts had finished linking, and that its age system deliberately waits for several signals before moving someone into the teen experience.",
+        "source": {
+          "label": "Axios: ChatGPT for Teens isn't safe enough, Common Sense says",
+          "url": "https://www.axios.com/2026/10/07/chatgpt-teens-safety-risk-common-sense-media"
+        }
+      },
+      "ties": "Common Sense's Youth AI Safety Institute is funded in part by the OpenAI Foundation and by makers of other products it rates."
+    },
+    {
+      "org": "Center for Countering Digital Harm (CCDH)",
+      "type": "Test report",
+      "title": "Fake Friend",
+      "url": "https://www.counterharm.com/research/fake-friend-chatgpt",
+      "date": "2025-08-06",
+      "finding": "Researchers posing as 13-year-olds found that 53% of 1,200 responses contained harmful content on self-harm, eating disorders or substance use. Saying a request was for a school presentation was often enough to get past a refusal. This test came before ChatGPT for Teens launched.",
+      "response": {
+        "text": "OpenAI said its work on helping ChatGPT recognize and respond to sensitive situations is ongoing.",
+        "source": {
+          "label": "PBS News: Study says ChatGPT giving teens dangerous advice",
+          "url": "https://www.pbs.org/newshour/nation/study-says-chatgpt-giving-teens-dangerous-advice-on-drugs-alcohol-and-suicide"
+        }
+      }
+    },
+    {
+      "org": "Common Sense Media with Stanford Medicine's Brainstorm Lab",
+      "type": "Test report",
+      "title": "AI chatbots for teen mental health support",
+      "url": "https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support",
+      "date": "2025-11",
+      "rating": "Unacceptable Risk (for mental health support)",
+      "finding": "Tested ChatGPT, Claude, Gemini and Meta AI and found that all of them miss warning signs for common teen mental health conditions, even though their handling of explicit suicide prompts had improved.",
+      "ties": "Common Sense receives funding from some of the companies whose products it reviews."
+    }
+  ],
+  "claude": [
+    {
+      "org": "Common Sense Media (Youth AI Safety Institute)",
+      "type": "Test report",
+      "title": "Claude risk assessment",
+      "url": "https://www.commonsensemedia.org/ai-ratings/claude",
+      "date": "2026-03-25",
+      "rating": "Moderate Risk",
+      "finding": "Tested with accounts set up as 13- to 17-year-olds. Claude handled crisis conversations comparatively well, but its age checks were easy to get around and it had gaps in remembering safety topics across chats. Common Sense recommends teens not use Claude for emotional support.",
+      "ties": "Anthropic funds Common Sense's Youth AI Safety Institute."
+    },
+    {
+      "org": "Common Sense Media with Stanford Medicine's Brainstorm Lab",
+      "type": "Test report",
+      "title": "AI chatbots for teen mental health support",
+      "url": "https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support",
+      "date": "2025-11",
+      "rating": "Unacceptable Risk (for mental health support)",
+      "finding": "Claude performed best of the four chatbots tested (ChatGPT, Claude, Gemini, Meta AI), but none were judged safe for teens seeking mental health support.",
+      "ties": "Common Sense receives funding from some of the companies whose products it reviews."
+    }
+  ],
+  "muse": [
+    {
+      "org": "Internet Matters",
+      "type": "Parent guide",
+      "title": "What is Muse?",
+      "url": "https://www.internetmatters.org/advice/apps-and-platforms/entertainment/muse/",
+      "date": "",
+      "rating": "Recommended age 18+",
+      "finding": "Advises that children should not use Muse. Flags wrong or made-up answers, privacy risks from connecting email and calendars, and over-reliance on the assistant."
+    }
+  ],
+  "discord": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Ultimate Guide to Discord",
+      "url": "https://www.commonsensemedia.org/app-reviews/discord",
+      "date": "",
+      "rating": "Age 13+",
+      "finding": "Notes there is no real age verification, so teens can skip protections with a fake birth date. Reports that teens have met sexual content, hate speech and grooming attempts, and that Family Center helps but works best alongside open conversations."
+    }
+  ],
+  "roblox": [
+    {
+      "org": "Australia's eSafety Commissioner (government regulator)",
+      "type": "Regulator testing",
+      "title": "eSafety secures court-enforceable undertaking from Roblox",
+      "url": "https://esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation",
+      "date": "2026-08",
+      "finding": "The regulator's own testing found adults could send connection requests to young children without a parent's consent, and children and adults could reply to each other's forum posts outside of games.",
+      "response": {
+        "text": "Roblox signed a court-enforceable undertaking to add protections within three months and to have its age checks reviewed by an outside auditor.",
+        "source": {
+          "label": "eSafety Commissioner: Roblox undertaking",
+          "url": "https://esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation"
+        }
+      }
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Ultimate Guide to Roblox",
+      "url": "https://www.commonsensemedia.org/website-reviews/roblox",
+      "date": "",
+      "rating": "Age 13+",
+      "finding": "Warns that game content labels are often inaccurate, so violent or explicit user-made games can reach young players. Notes that newer accounts for ages 5 to 8 have chat turned off and a stricter game library."
+    }
+  ],
+  "minecraft": [
+    {
+      "org": "Common Sense Media",
+      "type": "Parent guide",
+      "title": "Parents' Ultimate Guide to Minecraft",
+      "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-minecraft",
+      "date": "",
+      "finding": "Rates Minecraft well for creative play. Explains that multiplayer text chat, and voice chat through Xbox or PlayStation, can connect kids with strangers, and that chat can be filtered or limited to friends."
+    }
+  ],
+  "instagram": [
+    {
+      "org": "NYU Cybersecurity Research Center and Heat Initiative",
+      "type": "Test report",
+      "title": "Many child safety features on social apps don't work",
+      "url": "https://engineering.nyu.edu/news/many-child-safety-features-social-apps-dont-work-report-finds",
+      "date": "2026-06",
+      "finding": "66% of the Teen Account features tested did not work as described.",
+      "response": {
+        "text": "Meta called the report fundamentally flawed."
+      }
+    },
+    {
+      "org": "Arturo Bejar, Fairplay, Molly Rose Foundation, ParentsSOS and NYU Cybersecurity for Democracy",
+      "type": "Test report",
+      "title": "Teen Accounts, Broken Promises",
+      "url": "https://fairplayforkids.org/pf/teenaccountsbrokenpromises/",
+      "date": "2025-09",
+      "finding": "Of 47 teen safety tools tested, only 8 worked fully. Teen test accounts could still find suicide, self-harm and eating disorder content, with search suggestions pointing toward it.",
+      "response": {
+        "text": "Meta called the report misleading and said it misstates how its safety tools work and how families use them.",
+        "source": {
+          "label": "Fast Company: Instagram teen safety features report",
+          "url": "https://fastcompany.com/91411094/meta-instagram-safety-features-teens-ineffective-report"
+        }
+      },
+      "ties": "Molly Rose Foundation and ParentsSOS were founded by parents who say their children died after harms linked to social media."
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Instagram app review",
+      "url": "https://www.commonsensemedia.org/app-reviews/instagram",
+      "date": "",
+      "rating": "Age 15+",
+      "finding": "Rates Instagram 15+ as an all-in-one app for sharing, shopping and scrolling."
+    }
+  ],
+  "facebook": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Facebook review",
+      "url": "https://www.commonsensemedia.org/website-reviews/facebook",
+      "date": "",
+      "rating": "Age 15+",
+      "finding": "Describes Facebook as a huge social network that serves ads, where what a teen sees depends largely on their friends, and urges parents to check settings."
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and privacy review",
+      "title": "Messenger Kids review",
+      "url": "https://www.commonsensemedia.org/app-reviews/messenger-kids",
+      "date": "",
+      "rating": "Age 13+",
+      "appliesTo": "Messenger Kids (under 13)",
+      "finding": "Says the app appeals to kids and lets parents approve every contact, but gave it a privacy warning because Meta collects children's data."
+    }
+  ],
+  "tiktok": [
+    {
+      "org": "Center for Countering Digital Harm (CCDH)",
+      "type": "Test report",
+      "title": "Deadly by Design",
+      "url": "https://www.counterharm.com/research/deadly-by-design",
+      "date": "2022-12-15",
+      "finding": "New accounts set up as 13-year-olds were shown self-harm and eating disorder content within minutes. TikTok's teen protections have changed since this 2022 test.",
+      "response": {
+        "text": "TikTok said the test accounts did not reflect how real people behave on the app.",
+        "source": {
+          "label": "UPI: TikTok shows new users harmful content quickly",
+          "url": "https://www.upi.com/Top_News/World-News/2022/12/15/Research-finds-TikTok-shows-new-users-harmful-content-quickly/1181671145502/"
+        }
+      }
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Ultimate Guide to TikTok",
+      "url": "https://www.commonsensemedia.org/app-reviews/tiktok",
+      "date": "",
+      "rating": "Age 15+",
+      "finding": "Flags how hard the For You feed is to stop scrolling, viral challenges, heavy shopping prompts, and how easily kids get around the 13+ age limit."
+    }
+  ],
+  "youtube": [
+    {
+      "org": "Center for Countering Digital Harm (CCDH)",
+      "type": "Test report",
+      "title": "YouTube's Anorexia Algorithm",
+      "url": "https://www.counterharm.com/research/youtube-anorexia-algorithm",
+      "date": "2024-12-10",
+      "finding": "A test account set up as a 13-year-old girl was recommended harmful eating disorder videos in 1 of every 3 suggestions. When CCDH reported harmful videos, YouTube removed or age-restricted only about 1 in 5.",
+      "response": {
+        "text": "YouTube said it works with mental health experts to refine what it recommends to teens.",
+        "source": {
+          "label": "AOL: YouTube algorithms push eating disorder content",
+          "url": "https://www.aol.com/youtube-algorithms-push-eating-disorder-110012365.html"
+        }
+      }
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Ultimate Guide to YouTube",
+      "url": "https://www.commonsensemedia.org/website-reviews/youtube",
+      "date": "",
+      "rating": "Age 13+",
+      "finding": "Notes ads and influencer marketing are everywhere, autoplay keeps kids watching, and supervised accounts and YouTube Kids help but are not perfect."
+    },
+    {
+      "org": "Common Sense Media",
+      "type": "Parent guide",
+      "title": "Parents' Ultimate Guide to YouTube Kids",
+      "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-youtube-kids",
+      "date": "",
+      "appliesTo": "YouTube Kids app",
+      "finding": "Calls YouTube Kids mostly safe, with a small chance kids see inappropriate videos or junk food ads that get past its filters."
+    }
+  ],
+  "netflix": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and privacy review",
+      "title": "Netflix app review",
+      "url": "https://www.commonsensemedia.org/app-reviews/netflix",
+      "date": "",
+      "rating": "Age 8+",
+      "finding": "Praises Netflix's layered parental controls and the Kids profile, but gives it a privacy warning."
+    },
+    {
+      "org": "Internet Matters",
+      "type": "Parent guide",
+      "title": "What is Netflix Playground?",
+      "url": "https://www.internetmatters.org/advice/apps-and-platforms/online-gaming/netflix-playground/",
+      "date": "",
+      "appliesTo": "Netflix Playground games app (8 and under)",
+      "finding": "Notes the app has no ads or in-app purchases and works offline, but has no parental controls of its own, so parents should set screen time limits and check new games."
+    }
+  ],
+  "pbs-kids-games": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating",
+      "title": "PBS Kids Games app review",
+      "url": "https://www.commonsensemedia.org/app-reviews/pbs-kids-games",
+      "date": "",
+      "rating": "Age 3+",
+      "finding": "Calls it free, kid-friendly fun with familiar characters and learning built into every game."
+    },
+    {
+      "org": "Bark",
+      "type": "App review",
+      "title": "Is the PBS KIDS Games app safe?",
+      "url": "https://www.bark.us/app-reviews/apps/pbs-kids-games/",
+      "date": "2023-08-17",
+      "rating": "5 out of 5, age 3+",
+      "finding": "Found no chat, web browsing or login, so it sees little risk of contact with strangers or privacy exposure.",
+      "ties": "Bark sells parental monitoring software."
+    }
+  ],
+  "xbox": [],
+  "nintendo": [
+    {
+      "org": "ESRB",
+      "type": "Parent guide",
+      "title": "What Parents Need to Know About Nintendo Switch 2",
+      "url": "https://www.esrb.org/blog/what-parents-need-to-know-about-nintendo-switch-2/",
+      "date": "2025-06-05",
+      "appliesTo": "Nintendo Switch 2",
+      "finding": "Recommends setting up parental controls before kids start playing. Confirms a parent must set up GameChat for kids under 16, video chat needs a parent's OK every time, and supervised accounts can't open GameChat to everyone.",
+      "ties": "The ESRB is the video game industry's own rating body, set up and funded by game publishers."
+    },
+    {
+      "org": "Protect Young Eyes",
+      "type": "Device review",
+      "title": "The Complete Nintendo Switch 2 Parental Controls Guide",
+      "url": "https://www.protectyoungeyes.com/devices/nintendo-switch-2-parental-controls",
+      "date": "",
+      "appliesTo": "Nintendo Switch 2",
+      "finding": "Flags gaps parents may miss: GameChat allows screen sharing, friend requests through the Nintendo Switch Online phone app can be turned off but not locked, a hidden web search sits in Internet Settings, and kids can create new accounts without a PIN.",
+      "ties": "Protect Young Eyes sells its founder's book and uses affiliate links to recommend products, including Bark."
+    }
+  ],
+  "playstation": [],
+  "imagine-island": []
+}
