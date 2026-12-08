@@ -6,13 +6,15 @@ interface Props {
   label?: string;
 }
 const { selected, label = 'Pick a platform' } = Astro.props;
+// Alphabetical, ignoring capital letters, so new platforms land in the right place automatically.
+const sorted = [...PLATFORMS].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 ---
 <form class="picker" action="/platforms/" method="get" data-picker>
   <label for="platform-select">{label}</label>
   <div class="row">
     <select id="platform-select" name="p">
       {!selected && <option value="" disabled selected>Choose one</option>}
-      {PLATFORMS.map((p) => (
+      {sorted.map((p) => (
         <option value={p.slug} selected={p.slug === selected}>{p.name}</option>
       ))}
     </select>
