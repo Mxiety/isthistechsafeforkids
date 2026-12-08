@@ -12,6 +12,8 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/in/mariashanley16/',
   },
   email: 'mxiety.marie@gmail.com',
+  // Google Tag Manager container ID (looks like GTM-XXXXXXX). Leave empty to turn tracking off.
+  tagManagerId: 'GTM-56WSXZZJ',
   ogImage: 'https://isthistechsafeforkids.com/og.png',
   organization: {
     '@type': 'Organization',
