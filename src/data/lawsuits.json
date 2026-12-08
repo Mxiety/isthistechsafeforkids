@@ -183,7 +183,7 @@
         "links": [
           {
             "label": "Florida AG",
-            "url": "https://www.myfloridalegal.com/print/pdf/node/28209"
+            "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo"
           },
           {
             "label": "Bloomberg Law",
@@ -286,7 +286,7 @@
         "links": [
           {
             "label": "AboutLawsuits",
-            "url": "https://www.aboutlawsuits.com/?p=113101"
+            "url": "https://www.aboutlawsuits.com/fortnite-addiction-lawsuit-epic-games-sony-microsoft-compulsive-use/"
           }
         ]
       },
@@ -631,10 +631,14 @@
         ]
       },
       {
-        "date": "2026-02-20",
+        "date": "2026-02-23",
         "who": "Kentucky court",
-        "what": "Judge denied TikTok's motion to dismiss Kentucky's suit.",
+        "what": "Attorney General announced a Scott County judge denied TikTok's motion to dismiss Kentucky's suit.",
         "links": [
+          {
+            "label": "Kentucky Attorney General",
+            "url": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1884"
+          },
           {
             "label": "Kentucky Today via West Kentucky Star",
             "url": "https://westkentuckystar.com/News/State/Judge-clears-way-for-AG-s-lawsuit-against-TikTok-t"
@@ -669,7 +673,7 @@
         "links": [
           {
             "label": "AboutLawsuits",
-            "url": "https://www.aboutlawsuits.com/?p=113101"
+            "url": "https://www.aboutlawsuits.com/fortnite-addiction-lawsuit-epic-games-sony-microsoft-compulsive-use/"
           }
         ]
       }

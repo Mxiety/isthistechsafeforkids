@@ -6,8 +6,8 @@ const refs = [
   { id: 'livingstone', text: 'Livingstone, S., Ólafsson, K., Helsper, E. J., Lupiáñez-Villanueva, F., Veltri, G. A., & Folkvord, F. (2017). Maximizing opportunities and minimizing risks for children online: The role of digital skills in emerging strategies of parental mediation. Journal of Communication, 67(1), 82-105.', url: 'https://researchonline.lse.ac.uk/id/eprint/68612' },
   { id: 'eukids', text: 'Duerager, A., & Livingstone, S. (2012). How can parents support children\'s internet safety? EU Kids Online, London School of Economics and Political Science.', url: 'https://researchonline.lse.ac.uk/id/eprint/42872' },
   { id: 'katz', text: 'Katz, V. S., Gonzalez, C., & Clark, K. (2017). Digital inequality and developmental trajectories of low-income, immigrant, and minority children. Pediatrics, 140(Supplement 2), S132-S136.', url: 'https://www.childrenandscreens.org/learn-explore/research/digital-inequality-and-developmental-trajectories-of-low-income-immigrant-and-minority-children/' },
-  { id: 'kowert', text: 'Kowert, R. (2026). Raising Good Gamers: What families need to know about video games and well-being. Games for Change.', url: 'https://www.gamedeveloper.com/press-release/the-secret-to-healthy-video-gaming-at-home-asking-better-questions' },
-  { id: 'stattin', text: 'Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. Child Development, 71(4), 1072-1085.', url: 'https://pubmed.ncbi.nlm.nih.gov/11462873/' },
+  { id: 'kowert', text: 'Kowert, R. (2026). Raising Good Gamers: What families need to know about video games and well-being. Games for Change.', url: 'https://www.raisinggoodgamers.com/white-paper' },
+  { id: 'stattin', text: 'Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. Child Development, 71(4), 1072-1085.', url: 'https://pubmed.ncbi.nlm.nih.gov/11016567/' },
   { id: 'thorn-yp', text: 'Thorn. (2025). Youth perspectives on online safety, 2025.', url: 'https://www.thorn.org/research/library/2025-youth-perspectives-on-online-safety' },
   { id: 'thorn-sx', text: 'Thorn. (2025). Sexual extortion and young people: Navigating threats in digital environments.', url: 'https://www.thorn.org/research/library/sexual-extortion-young-people/' },
   { id: 'ghosh', text: 'University of Central Florida. (2018). Apps to keep children safe online may be counterproductive [Summary of studies by A. K. Ghosh & P. Wisniewski].', url: 'https://www.ucf.edu/news/apps-keep-children-safe-online-may-counterproductive/' },
@@ -15,9 +15,9 @@ const refs = [
   { id: 'coppa', text: 'Federal Trade Commission. (2013). Children\'s Online Privacy Protection Rule, final amendments. Federal Register, 78(12).', url: 'https://www.govinfo.gov/content/pkg/FR-2013-01-17/html/2012-31341.htm' },
   { id: 'cybertip', text: 'Cybertip.ca. (2025). Kids are broadcasting their real-time location online. These are the risks.', url: 'https://cybertip.ca/en/online-harms/alerts/2025/location-sharing/' },
   { id: 'griffith', text: 'Meyer, S., & Atiénzar Prieto, M. (2025). Location-sharing apps are enabling domestic violence, but young people aren\'t aware of the danger. Griffith University.', url: 'https://news.griffith.edu.au/2025/04/23/location-sharing-apps-are-enabling-domestic-violence-but-young-people-arent-aware-of-the-danger/' },
-  { id: 'ncmec', text: 'National Center for Missing & Exploited Children. (2026). CyberTipline 2025 report.', url: 'https://www.missingkids.org/cybertiplinedata' },
+  { id: 'ncmec', text: 'National Center for Missing & Exploited Children. (2026). CyberTipline 2025 report.', url: 'https://www.missingkids.org/gethelpnow/cybertipline/cybertiplinedata' },
   { id: 'apa', text: 'American Psychological Association. (2023). Health advisory on social media use in adolescence.', url: 'https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use' },
-  { id: 'ccdh', text: 'Center for Countering Digital Hate. (2022). Deadly by design.', url: 'https://counterhate.com/research/deadly-by-design/' },
+  { id: 'ccdh', text: 'Center for Countering Digital Hate. (2022). Deadly by design.', url: 'https://www.counterharm.com/research/deadly-by-design' },
 ];
 const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
 ---
@@ -58,7 +58,7 @@ const n = (id: string) => refs.findIndex((r) => r.id === id) + 1;
       <h2 id="relationships">R: Relationships</h2>
       <p class="pull">Curiosity about a child's interests builds trust.</p>
       <p>Parents usually learn what's happening in a child's life because the child tells them, not because they watch. In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.<sup><a href={`#ref-${n('stattin')}`}>{n('stattin')}</a></sup></p>
-      <p>Online, that openness is under strain. In Thorn's 2025 survey of young people, one in five minors who had an online sexual interaction told no one, and the share who turned to a trusted adult dropped 9 points from the year before.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.<sup><a href={`#ref-${n('ghosh')}`}>{n('ghosh')}</a></sup></p>
+      <p>Online, that openness is under strain. In Thorn's 2025 survey of young people, more than one in four minors said they had an online sexual interaction.<sup><a href={`#ref-${n('thorn-yp')}`}>{n('thorn-yp')}</a></sup> Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.<sup><a href={`#ref-${n('ghosh')}`}>{n('ghosh')}</a></sup></p>
 
       <h2 id="guidelines">G: Guidelines (LAMP)</h2>
       <p>Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.</p>
