@@ -73,7 +73,7 @@ Under COPPA, apps and sites must get verifiable parental consent before collecti
 
 > Review who can speak with, message or interact with your child through the service.
 
-Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberTipline received 21.3 million reports, and online enticement reports rose 158% from 2024. NCMEC received an average of 137 financial sextortion reports a day.[^ncmec] Thorn found that one in four minors aged 9 to 17 had an online sexual interaction, including 22% with someone they believed was an adult.[^thorn] In Thorn's sextortion research, 81% of threats happened entirely online, and one in six victims was 12 or younger when it first happened.[^thornsx]
+Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberTipline received 21.3 million reports, and online enticement reports rose 158% from 2024. In 2025, NCMEC received an average of 137 financial sextortion reports a day.[^ncmec] Thorn found that one in four minors aged 9 to 17 had an online sexual interaction, including 22% with someone they believed was an adult.[^thorn] In Thorn's sextortion research, 81% of threats happened entirely online, and one in six victims was 12 or younger when it first happened.[^thornsx]
 
 **What we check:** who can message a child under default settings. Labels: Anyone Can Message You By Default, You Decide Who Messages You, Parents Review For Messaging Available, No Private Messaging, or No Messaging.
 
