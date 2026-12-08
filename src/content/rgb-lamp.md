@@ -33,11 +33,13 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
   A blank line               → a new paragraph
 -->
 
-Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Through the foundational knowledge outlined below, every parent can feel confident making decisions around technology their child encounters.
+Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Based on how technology is now impacting every single aspect of our lives, tech-related information can no longer feel like a specialized, intimidating topic. Through the foundational knowledge outlined below, every parent can feel confident making decisions around technology their child encounters.
 
-RGB LAMP is a digital literacy foundation for families and the multidisciplinary teams who keep children and youth safe both online and in person.
+RGB LAMP is a digital literacy foundation for families and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers.
 
-The name borrows from light. Red, green and blue are the primary colors of light: combined, they make white light, the full picture. LAMP is the light you shine on a specific app before your child uses it. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers.
+RGB are criteria to keep top of mind, no matter the technology.
+
+The name borrows from light. Red, green, and blue are the primary colors of light: combined, they make white. LAMP is the light you shine on a specific app before your child uses it.
 
 **RGB are criteria to keep top of mind, no matter the technology.**
 
