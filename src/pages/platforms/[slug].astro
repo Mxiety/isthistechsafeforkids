@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ListingSection from '../../components/ListingSection.astro';
 import PlatformPicker from '../../components/PlatformPicker.astro';
 import Faq from '../../components/Faq.astro';
+import LawsuitsSection from '../../components/LawsuitsSection.astro';
 import { PLATFORMS, formatDate, slugify } from '../../lib/data';
 import { platformFaqs, faqSchema } from '../../lib/faq';
 import { SITE } from '../../lib/site';
@@ -54,6 +55,7 @@ const schema = [
             <a href={`#${slugify(l.version)}`}>{l.version}</a>
           </li>
         ))}
+        <li class="jump"><a href="#lawsuits">Lawsuits (all versions)</a></li>
       </ul>
     </nav>
 
@@ -64,6 +66,8 @@ const schema = [
       <h2 id="faq-title">{platform.name}: questions parents ask</h2>
       <Faq items={faqs} />
     </section>
+
+    <LawsuitsSection slug={platform.slug} platformName={platform.name} asOf={monthYear} />
   </div>
 </Base>
 
@@ -80,4 +84,5 @@ const schema = [
   }
   .versions a { font-weight: 500; color: var(--ink); text-decoration: none; }
   .versions a:hover { text-decoration: underline; }
+  .versions li.jump { border-style: dashed; }
 </style>

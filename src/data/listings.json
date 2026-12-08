@@ -6,7 +6,7 @@
     "proofOfAge": {
       "answer": "Usually just a birth date; a face scan or ID only for age-restricted spaces.",
       "source": {
-        "label": "Discord: Building Safer Experiences for Teens",
+        "label": "Discord: A Safer Discord by Default",
         "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
       }
     },
@@ -26,7 +26,7 @@
     "proofOfAge": {
       "answer": "Usually just a birth date; a face scan or ID only for age-restricted spaces.",
       "source": {
-        "label": "Discord: Building Safer Experiences for Teens",
+        "label": "Discord: A Safer Discord by Default",
         "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
       }
     },
@@ -263,7 +263,7 @@
       "answer": "A parent creates it and confirms with a 50-cent card charge (kids 12 and under).",
       "source": {
         "label": "Nintendo: Nintendo Accounts for Kids",
-        "url": "https://play.nintendo.com/parents/crash-courses/nintendo-accounts-for-kids/"
+        "url": "https://play.nintendo.com/parents/tools-for-parents/nintendo-accounts-kids/"
       }
     },
     "whatParentsShouldKnow": "Nintendo's consoles are built with young players in mind. The free Nintendo Switch Parental Controls app lets you set play time limits, block games by age rating, restrict communication, and, on Switch 2, decide exactly which friends your child can voice or video chat with in GameChat. Independent testing of Nintendo is thin, so this rating leans on Nintendo's own documentation.",
@@ -283,7 +283,7 @@
       "answer": "Follows the parent-created Nintendo Account.",
       "source": {
         "label": "Nintendo: Nintendo Accounts for Kids",
-        "url": "https://play.nintendo.com/parents/crash-courses/nintendo-accounts-for-kids/"
+        "url": "https://play.nintendo.com/parents/tools-for-parents/nintendo-accounts-kids/"
       }
     },
     "whatParentsShouldKnow": "The Nintendo Switch App on phones handles voice chat for some original Switch games and other online features. Nintendo says its Parental Controls app does not include settings for this phone app, including its voice chat, so parents have to use the phone's own controls to limit it.",
@@ -303,7 +303,7 @@
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
       "source": {
         "label": "Roblox: About Facial Age Estimation",
-        "url": "https://corp.roblox.com/age-estimation"
+        "url": "https://about.roblox.com/age-estimation"
       }
     },
     "whatParentsShouldKnow": "Roblox made big changes in 2026: everyone must pass a face-based age check to chat, chat is limited to similar ages, and kids under 16 now get Roblox Kids or Roblox Select accounts with a curated game library. But regulators keep finding gaps: in Aug 2026 Australia found adults could still send connection requests to young children. Roblox faces 170+ federal child exploitation lawsuits and suits from at least 10 states. Link accounts, approve games, and keep chat off for young kids.",
@@ -323,7 +323,7 @@
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
       "source": {
         "label": "Roblox: About Facial Age Estimation",
-        "url": "https://corp.roblox.com/age-estimation"
+        "url": "https://about.roblox.com/age-estimation"
       }
     },
     "whatParentsShouldKnow": "Same account, age checks and parental controls as the web version. The face-based age check is done in the app using the phone's camera. Phone-level controls can add time limits and block Robux purchases through the app store.",
@@ -343,7 +343,7 @@
       "answer": "Yes, with a face scan (or ID for 13+) before chat unlocks.",
       "source": {
         "label": "Roblox: About Facial Age Estimation",
-        "url": "https://corp.roblox.com/age-estimation"
+        "url": "https://about.roblox.com/age-estimation"
       }
     },
     "whatParentsShouldKnow": "Same Roblox account rules apply on consoles and VR, so set controls in Roblox's Parental Controls, not just the console. Console-level controls (Xbox, PlayStation, Meta) add another layer for time, spending and communication.",
@@ -422,8 +422,8 @@
     "proofOfAge": {
       "answer": "Birth date and age prediction; a face check if Meta questions it.",
       "source": {
-        "label": "RTÉ: TikTok to tighten age checks",
-        "url": "https://www.rte.ie/news/2026/0116/1553416-tiktok-age-limits"
+        "label": "Meta Family Center: Meta Age Assurance",
+        "url": "https://familycenter.meta.com/resources/meta-age-assurance/"
       }
     },
     "whatParentsShouldKnow": "Teens 13-17 on Facebook get Teen Accounts: limits on who can contact them, 13+ content settings, and parent approval for looser settings under 16. Facebook is covered by the same 2026 verdicts and 52-state settlement as Instagram, so the 2-hour daily limit (shared across Facebook and Instagram) and overnight block are coming here too. Almost no independent testing has looked at Facebook's teen protections specifically.",
@@ -442,8 +442,8 @@
     "proofOfAge": {
       "answer": "Birth date and age prediction; a face check if Meta questions it.",
       "source": {
-        "label": "RTÉ: TikTok to tighten age checks",
-        "url": "https://www.rte.ie/news/2026/0116/1553416-tiktok-age-limits"
+        "label": "Meta Family Center: Meta Age Assurance",
+        "url": "https://familycenter.meta.com/resources/meta-age-assurance/"
       }
     },
     "whatParentsShouldKnow": "Teen Accounts limit messages to people teens follow or have messaged before, and adults can't start chats with teens they're not connected to. Personal chats are end-to-end encrypted by default, which protects privacy but means Meta can't scan message content for grooming; supervising parents can see who their teen messages, not what they say. Live location can be shared in chats.",
@@ -542,8 +542,8 @@
     "proofOfAge": {
       "answer": "A parent verifies through k-ID.",
       "source": {
-        "label": "k-ID: Partnership with Magic Potion Games",
-        "url": "https://www.k-id.com/news/k-id-partners-with-magic-potion-games-to-power-imagine-island-with-k-ids-global-compliance-engine-and-universal-family-portal"
+        "label": "k-ID Family Connect: Imagine Island",
+        "url": "https://family.k-id.com/play/imagineisland/1507853?locale=en"
       }
     },
     "whatParentsShouldKnow": "A virtual world built by former Club Penguin developers. Kids chat by filtered typing or approved phrases, conversations happen only in shared spaces (no private DMs), and filters are backed by human moderators. Accounts and parental consent run through k-ID. This rating rests on the company's own description: no watchdog has reviewed it yet.",
@@ -619,7 +619,7 @@
       "answer": "Not needed: no accounts or logins.",
       "source": {
         "label": "Bark: PBS KIDS Games overview",
-        "url": "https://www.bark.us/app-overview/pbs-kids-games/"
+        "url": "https://www.bark.us/app-reviews/apps/pbs-kids-games/"
       }
     },
     "whatParentsShouldKnow": "A free collection of 250+ learning games. There is no chat, no account or login, no ads and no in-app purchases, so strangers can't reach your child. After federal funding cuts in 2025, PBS KIDS removed more than 80 games and stopped offering offline games. There are no in-app time limits; use your device's screen time settings.",
@@ -639,7 +639,7 @@
       "answer": "Not needed: no accounts or logins.",
       "source": {
         "label": "Bark: PBS KIDS Games overview",
-        "url": "https://www.bark.us/app-overview/pbs-kids-games/"
+        "url": "https://www.bark.us/app-reviews/apps/pbs-kids-games/"
       }
     },
     "whatParentsShouldKnow": "Most of the same games in a browser with no account needed, plus PBS KIDS videos. No chat and no ads aimed at kids. Use your browser or device controls for time limits.",
@@ -692,6 +692,26 @@
     "reviewed": "2026-12-06"
   },
   {
+    "platform": "Netflix",
+    "version": "Netflix Playground games app (8 and under)",
+    "ages": "Built for 8 and under; app stores rate it 4+",
+    "proofOfAge": {
+      "answer": "No check: kids sign in with the parent's Netflix account.",
+      "source": {
+        "label": "Internet Matters: Netflix Playground",
+        "url": "https://www.internetmatters.org/advice/apps-and-platforms/online-gaming/netflix-playground/"
+      }
+    },
+    "whatParentsShouldKnow": "A separate games app for young kids, included with Netflix since April 2026, with characters like Peppa Pig, Sesame Street and Dr. Seuss. Games are single player, with no ads or in-app purchases, and work offline. Internet Matters says the app has no parent settings of its own, so use your phone or tablet's screen time limits. Regular Netflix Games don't appear on Kids profiles; Playground is Netflix's games option for young kids.",
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "All Settings Go Through Parent",
+      "messaging": "No Messaging",
+      "parentalControls": "Not Applicable"
+    },
+    "reviewed": "2026-12-07"
+  },
+  {
     "platform": "YouTube",
     "version": "Mobile app (teens 13-17)",
     "ages": "13+ for own account",
@@ -738,8 +758,8 @@
     "proofOfAge": {
       "answer": "A parent sets it up in Google Family Link.",
       "source": {
-        "label": "YouTube: Parent resources",
-        "url": "https://www.youtube.com/kids/parent-resources"
+        "label": "YouTube: My Family",
+        "url": "https://www.youtube.com/myfamily/"
       }
     },
     "whatParentsShouldKnow": "For kids ready to move beyond YouTube Kids, parents can set up a supervised account on regular YouTube with one of three content levels. Kids can't upload, comment or buy anything. Common Sense Media warns the filters aren't comprehensive and inappropriate videos still get through.",
@@ -752,7 +772,7 @@
     "reviewed": "2026-12-06"
   },
   {
-    "platform": "YouTube Kids",
+    "platform": "YouTube",
     "version": "YouTube Kids app",
     "ages": "Up to 12; Common Sense Media suggests 7+",
     "proofOfAge": {

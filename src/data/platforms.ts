@@ -18,5 +18,4 @@ export const PLATFORM_INFO: { name: string; slug: string; company: string }[] = 
   { name: 'PBS KIDS Games', slug: 'pbs-kids-games', company: 'PBS KIDS' },
   { name: 'Netflix', slug: 'netflix', company: 'Netflix' },
   { name: 'YouTube', slug: 'youtube', company: 'Google' },
-  { name: 'YouTube Kids', slug: 'youtube-kids', company: 'Google' },
 ];

@@ -1,0 +1,788 @@
+{
+  "discord": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "6 state cases, all ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "New Jersey (filed Apr 2025): judge denied Discord's motion to dismiss, Nov 2026",
+          "Nevada (May 2026)",
+          "Indiana, with Roblox (May 2026)",
+          "Texas (May 2026): July 2026 court order requires UK-level age checks and defaults for Texas users; trial in 2027",
+          "Arkansas, with Roblox (June 2026)",
+          "Florida (Oct 2026)"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Discord misled parents about safety, didn't enforce its 13+ minimum, and let adults reach children."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-11-13",
+        "who": "New Jersey Superior Court",
+        "what": "Judge denied Discord's motion to dismiss New Jersey's consumer fraud suit.",
+        "links": [
+          {
+            "label": "MLex",
+            "url": "https://www.mlex.com/mlex/articles/2550072"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-15",
+        "who": "Florida Attorney General",
+        "what": "Florida sued Discord over child safety.",
+        "links": [
+          {
+            "label": "FOX 35",
+            "url": "https://www.fox35orlando.com/news/florida-sues-discord-over-child-safety-violations"
+          },
+          {
+            "label": "Complaint (PDF)",
+            "url": "https://www.courthousenews.com/wp-content/uploads/2026/10/Florida-attorney-general-v-discord-complaint.pdf"
+          }
+        ]
+      },
+      {
+        "date": "2026-07-24",
+        "who": "Texas Attorney General",
+        "what": "Court order requiring UK-level age checks and defaults for Texas users.",
+        "links": [
+          {
+            "label": "Texas AG",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-secures-historic-legal-victory-forcing-discord-protect-texas-children"
+          },
+          {
+            "label": "Agreed order (PDF)",
+            "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Agreed%20TI.pdf"
+          }
+        ]
+      },
+      {
+        "date": "2026-06-22",
+        "who": "Arkansas Attorney General",
+        "what": "Arkansas sued Roblox and Discord together.",
+        "links": [
+          {
+            "label": "Arkansas AG",
+            "url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-22",
+        "who": "Texas Attorney General",
+        "what": "Texas sued Discord under its deceptive trade practices law.",
+        "links": [
+          {
+            "label": "Texas Tribune",
+            "url": "https://www.texastribune.org/2026/05/22/texas-sues-discord-child-endangerment/"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-07",
+        "who": "Indiana Attorney General",
+        "what": "Indiana sued Roblox and Discord.",
+        "links": [
+          {
+            "label": "WRTV",
+            "url": "https://www.wrtv.com/news/local-news/indiana-attorney-general-sues-roblox-and-discord-over-child-safety-concerns"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-05",
+        "who": "Nevada Attorney General",
+        "what": "Nevada sued Discord.",
+        "links": [
+          {
+            "label": "Nevada AG",
+            "url": "https://ag.nv.gov/News/PR/2026/Attorney_General_Ford%C2%A0Sues%C2%A0Online_Platform%C2%A0Discord_for_Failing_to%C2%A0Protect_Nevada_Children/"
+          }
+        ]
+      },
+      {
+        "date": "2026-04-22",
+        "who": "US District Court, New Jersey",
+        "what": "Federal judge sent New Jersey's suit back to state court.",
+        "links": [
+          {
+            "label": "Digital Policy Alert",
+            "url": "https://digitalpolicyalert.org/event/39423-new-jersey-district-court-granted-state-of-new-jerseys-motion-to-remand-consumer-protection-action-against-discord-back-to-superior-court-of-new-jersey"
+          }
+        ]
+      }
+    ]
+  },
+  "chatgpt": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "10 state cases plus private family suits, all ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Florida (June 1, 2026): sued OpenAI and CEO Sam Altman; seeks to stop collection of under-13 data without parental consent",
+          "Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska, West Virginia (Oct 14, 2026): coordinated consumer protection suits; no ruling reported yet",
+          "Oregon (Nov 17, 2026): seeks at least $2.035 billion, saying OpenAI misled the public about ChatGPT's safety for kids",
+          "California AG: investigation, with a subpoena served Oct 2026",
+          "Family lawsuits, including Raine v. OpenAI (filed Aug 2025) over a 16-year-old's suicide; current status Unknown"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "ChatGPT was marketed as safe for teens while giving harmful responses, fostering emotional dependence and collecting minors' data."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-11-17",
+        "who": "Oregon Attorney General",
+        "what": "Oregon sued OpenAI for at least $2.035 billion.",
+        "links": [
+          {
+            "label": "OPB",
+            "url": "https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/"
+          },
+          {
+            "label": "KATU",
+            "url": "https://katu.com/news/local/oregon-attorney-general-dan-rayfield-sues-openai-for-2-billion-over-child-teens-safety-on-chatgpt-lawsuit-generative-artificial-intelligence-keeping-kids-safe-initiative-internet-crimes-children"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-14",
+        "who": "Eight state attorneys general",
+        "what": "Coordinated suits from Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska and West Virginia.",
+        "links": [
+          {
+            "label": "CNBC",
+            "url": "https://www.cnbc.com/2026/10/14/openai-sued-by-8-states-over-chatgpt-safety-concerns-.html"
+          },
+          {
+            "label": "AP",
+            "url": "https://www.wtoc.com/2026/10/15/states-sue-ai-giant-openai-saying-chatgpt-is-hurting-children-deceiving-adults/"
+          }
+        ]
+      },
+      {
+        "date": "2026-06-01",
+        "who": "Florida Attorney General",
+        "what": "Florida sued OpenAI and CEO Sam Altman.",
+        "links": [
+          {
+            "label": "Florida AG",
+            "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo"
+          },
+          {
+            "label": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/litigation/florida-sues-openai-sam-altman-over-chatbot-safety-concerns"
+          }
+        ]
+      }
+    ]
+  },
+  "claude": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "No lawsuits found over Claude and minors as of Dec 2026."
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Aug 2025: Anthropic was one of the AI companies warned by 44 state attorneys general to protect children (a letter, not a lawsuit)."
+        ]
+      }
+    ],
+    "notes": [],
+    "sources": []
+  },
+  "xbox": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "No state attorney general cases found. Private suits are ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Video game addiction lawsuits naming Microsoft, filed by families (for example, Louisiana, Dec 2025; Pennsylvania, June 2026, alongside Mojang, Roblox and Epic)",
+          "Dec 10, 2025: a federal panel refused to combine these cases into one; they continue one by one, with no settlement or trial as of Dec 2026"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "games were designed to keep kids playing and spending, without warning parents."
+      },
+      {
+        "kind": "p",
+        "label": "Background",
+        "text": "a 2023 FTC settlement over children's data led to Xbox's verified parental consent for under-13s."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2025-12-10",
+        "who": "US Judicial Panel on Multidistrict Litigation",
+        "what": "Refused to combine video game addiction lawsuits into one federal case.",
+        "links": [
+          {
+            "label": "JPML order (PDF)",
+            "url": "https://www.jpml.uscourts.gov/sites/jpml/files/MDL-3168-Order_Denying_Transfer-12-25.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "minecraft": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "No state attorney general cases found. Private suits are ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Video game addiction lawsuits naming Microsoft and Mojang over Minecraft (for example, a Pennsylvania case filed June 2026 alongside Roblox and Epic)",
+          "These continue case by case after a federal panel refused to combine them (Dec 2025); no settlement or trial as of Dec 2026"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Minecraft and the Marketplace were designed to keep kids playing and spending, without warning parents."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Minecraft Education",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No lawsuits found over Minecraft Education."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "date": "2026-07",
+        "who": "Private family lawsuit (Mississippi)",
+        "what": "Suit names Epic Games, Sony and Microsoft over Fortnite, Minecraft and PlayStation.",
+        "links": [
+          {
+            "label": "AboutLawsuits",
+            "url": "https://www.aboutlawsuits.com/fortnite-addiction-lawsuit-epic-games-sony-microsoft-compulsive-use/"
+          }
+        ]
+      },
+      {
+        "date": "2026-06",
+        "who": "Private family lawsuit (Pennsylvania)",
+        "what": "Suit names Microsoft, Mojang, Roblox and Epic Games.",
+        "links": [
+          {
+            "label": "Lawsuit Information Center",
+            "url": "https://www.lawsuit-information-center.com/minecraft-addiction-lawsuit.html"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-10",
+        "who": "US Judicial Panel on Multidistrict Litigation",
+        "what": "Refused to combine video game addiction lawsuits into one federal case.",
+        "links": [
+          {
+            "label": "JPML order (PDF)",
+            "url": "https://www.jpml.uscourts.gov/sites/jpml/files/MDL-3168-Order_Denying_Transfer-12-25.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "nintendo": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "No child-safety lawsuits found against Nintendo."
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "2026 lawsuits against Nintendo concern tariff refunds and eShop pricing, not child safety."
+        ]
+      }
+    ],
+    "notes": [],
+    "sources": []
+  },
+  "roblox": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "At least 10 state attorney general suits plus a federal case of 170+ family lawsuits, all ongoing:"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "States suing: Louisiana (Aug 2025), Kentucky, Texas, Florida, Tennessee (Dec 2025), Iowa (trial set for Nov 2027, reported), Nebraska (Mar 2026), Indiana (May 2026, with Discord), Oklahoma (May 2026), Arkansas (June 2026, with Discord); New Hampshire filed Nov 2026 (reported); Los Angeles County (Feb 2026)",
+          "Settled in 2026: Nevada, Alabama, West Virginia, South Dakota, Mississippi, Kansas (reported)",
+          "Federal: MDL 3166, child sexual exploitation cases combined in Dec 2025 (170+ cases by July 2026)"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Roblox marketed itself as safe for kids while predators used it to find and groom children."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-06-22",
+        "who": "Arkansas Attorney General",
+        "what": "Arkansas sued Roblox and Discord together.",
+        "links": [
+          {
+            "label": "Arkansas AG",
+            "url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-07",
+        "who": "Indiana Attorney General",
+        "what": "Indiana sued Roblox and Discord.",
+        "links": [
+          {
+            "label": "WRTV",
+            "url": "https://www.wrtv.com/news/local-news/indiana-attorney-general-sues-roblox-and-discord-over-child-safety-concerns"
+          }
+        ]
+      },
+      {
+        "date": "2026-04-21",
+        "who": "Alabama and West Virginia Attorneys General",
+        "what": "Settlements requiring child safety changes (others reported).",
+        "links": [
+          {
+            "label": "AddictionHelp tracker",
+            "url": "https://www.addictionhelp.com/video-game-addiction/roblox/lawsuit/"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-12",
+        "who": "US Judicial Panel on Multidistrict Litigation",
+        "what": "Federal child exploitation cases combined into MDL 3166.",
+        "links": [
+          {
+            "label": "Top Class Actions",
+            "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/roblox-child-sexual-exploitation-lawsuits-consolidated-in-california-mdl"
+          }
+        ]
+      }
+    ]
+  },
+  "instagram": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Decided or settled in 2026 (Meta denies the claims and is appealing the verdicts):"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "New Mexico AG: jury verdict $375M (Mar 24, 2026); public nuisance ruling and $567M abatement (Aug 6, 2026)",
+          "K.G.M. v. Meta (Los Angeles, first personal injury trial): jury found Meta and YouTube negligent, $6M (Mar 25, 2026); Meta appealed",
+          "52 attorneys general (California, New Jersey and others): consent judgment entered Aug 26, 2026; up to about $17-18B over 10 years plus product changes; Texas settled separately (up to $1B)"
+        ]
+      },
+      {
+        "kind": "h",
+        "text": "Still ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Florida AG case (not part of the settlement)",
+          "Federal MDL 3047 (In re Social Media Adolescent Addiction): thousands of family and school district cases"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Instagram was designed to be addictive for kids (harmful by design) and Meta misled parents about safety."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-08-26",
+        "who": "52 state and territory attorneys general",
+        "what": "Settlement and consent judgment.",
+        "links": [
+          {
+            "label": "California AG",
+            "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-06",
+        "who": "New Mexico court",
+        "what": "$567M public nuisance abatement order.",
+        "links": [
+          {
+            "label": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/new-mexico-court-orders-meta-to-pay-567-million-over-mental-health-harms-to-kids-online"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-25",
+        "who": "Los Angeles County jury (K.G.M. v. Meta)",
+        "what": "Jury found Meta and YouTube negligent.",
+        "links": [
+          {
+            "label": "NPR",
+            "url": "https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-24",
+        "who": "New Mexico Attorney General",
+        "what": "$375M jury verdict.",
+        "links": [
+          {
+            "label": "NM DOJ",
+            "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      }
+    ]
+  },
+  "facebook": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "Same cases as Instagram (Meta denies the claims)"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "New Mexico AG: $375M jury verdict (Mar 24, 2026) and $567M abatement (Aug 6, 2026); Meta appealing",
+          "52 attorneys general: consent judgment Aug 26, 2026 (up to about $17-18B over 10 years plus product changes); Texas separately (up to $1B)",
+          "Still ongoing: Florida AG case; federal MDL 3047 family and school district cases"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Facebook and Instagram were designed to drive compulsive use by kids and Meta misled the public about the risks."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Messenger",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Covered by the same Meta cases listed above. No Messenger-specific case found."
+          }
+        ]
+      },
+      {
+        "label": "Messenger Kids",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No lawsuit specific to Messenger Kids found in the last 12 months. Older: in 2023 the FTC alleged Meta misled parents about Messenger Kids contact controls (current status Unknown)."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "date": "2026-08-26",
+        "who": "52 state and territory attorneys general",
+        "what": "Settlement and consent judgment.",
+        "links": [
+          {
+            "label": "California AG",
+            "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-06",
+        "who": "New Mexico court",
+        "what": "$567M public nuisance abatement order.",
+        "links": [
+          {
+            "label": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/nation/new-mexico-court-orders-meta-to-pay-567-million-over-mental-health-harms-to-kids-online"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-24",
+        "who": "New Mexico Attorney General",
+        "what": "$375M jury verdict.",
+        "links": [
+          {
+            "label": "NM DOJ",
+            "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      }
+    ]
+  },
+  "tiktok": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "Settled (TikTok admits no liability)"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "US DOJ COPPA case: $400M (Aug 21, 2026)",
+          "Alabama AG: at least $100M plus teen safety changes in Alabama (Sept 25, 2026), days before what would have been TikTok's first state trial",
+          "K.G.M. personal injury case (Jan 2026) and Breathitt County, KY school district case (May 2026), both before trial"
+        ]
+      },
+      {
+        "kind": "h",
+        "text": "Still ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "More than a dozen state AG suits, including Kentucky (dismissal denied Feb 2026), Utah (trial set June 7, 2027, reported) and Nevada (state Supreme Court cleared it for trial on Nov 6, reported)",
+          "Federal MDL 3047 family and school district cases",
+          "EU Digital Services Act proceedings (preliminary findings, no final decision)"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "TikTok was built to addict kids, its algorithm pushes harmful content, and it let under-13s on without parental consent."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Under-13 experience",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "US DOJ COPPA case: settled for $400M (Aug 21, 2026); $300M now and $100M after an earlier Musical.ly consent decree is vacated. No admission of liability."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "date": "2026-09-25",
+        "who": "Alabama Attorney General",
+        "what": "Settlement of at least $100M plus teen safety changes.",
+        "links": [
+          {
+            "label": "CBS News",
+            "url": "https://cbsnews.com/news/tiktok-alabama-youth-safety-lawsuit-settlement"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-21",
+        "who": "US Department of Justice",
+        "what": "$400M COPPA settlement.",
+        "links": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/08/21/tiktok-reaches-400m-settlement-over-childrens-privacy-lawsuit/"
+          }
+        ]
+      },
+      {
+        "date": "2026-05-15",
+        "who": "Breathitt County, KY school district",
+        "what": "Settled before trial, with Snap and YouTube.",
+        "links": [
+          {
+            "label": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/tech-and-telecom-law/snap-youtube-settle-school-social-media-suit-ahead-of-trial"
+          }
+        ]
+      },
+      {
+        "date": "2026-02-23",
+        "who": "Kentucky court",
+        "what": "Attorney General announced a Scott County judge denied TikTok's motion to dismiss Kentucky's suit.",
+        "links": [
+          {
+            "label": "Kentucky Attorney General",
+            "url": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1884"
+          },
+          {
+            "label": "Kentucky Today via West Kentucky Star",
+            "url": "https://westkentuckystar.com/News/State/Judge-clears-way-for-AG-s-lawsuit-against-TikTok-t"
+          }
+        ]
+      }
+    ]
+  },
+  "imagine-island": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "None found."
+      }
+    ],
+    "notes": [],
+    "sources": []
+  },
+  "playstation": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "No government case found. Individual video game addiction lawsuits name Sony alongside game publishers (for example, a July 2026 Mississippi suit naming Epic Games, Sony and Microsoft over Fortnite and Minecraft). Claims: consoles and games designed to drive compulsive play by minors without adequate warnings or parental controls (claims, not findings)."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-07",
+        "who": "Private family lawsuit (Mississippi)",
+        "what": "Suit names Epic Games, Sony and Microsoft.",
+        "links": [
+          {
+            "label": "AboutLawsuits",
+            "url": "https://www.aboutlawsuits.com/fortnite-addiction-lawsuit-epic-games-sony-microsoft-compulsive-use/"
+          }
+        ]
+      }
+    ]
+  },
+  "pbs-kids-games": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "None found."
+      }
+    ],
+    "notes": [],
+    "sources": []
+  },
+  "netflix": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "None found related to child safety."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Netflix Playground games app",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "None found."
+          }
+        ]
+      }
+    ],
+    "sources": []
+  },
+  "youtube": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "Decided or settled"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "K.G.M. v. Meta and YouTube (Los Angeles): jury found both negligent, $6M total (Mar 25, 2026); new-trial motions denied June 9, 2026",
+          "Breathitt County, KY school district case: settled before trial (May 2026)",
+          "Florida teen's addiction case: settled confidentially (date Unknown, reported)"
+        ]
+      },
+      {
+        "kind": "h",
+        "text": "Still ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Federal MDL 3047 family and school district cases",
+          "State AG suits including Nevada (filed against Meta, TikTok, Snapchat, YouTube and Kik)"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "YouTube's design (autoplay, Shorts, recommendations) addicts kids and it failed to warn families."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Supervised experience for pre-teens",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Covered by the same YouTube cases listed above."
+          }
+        ]
+      },
+      {
+        "label": "YouTube Kids app",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "No lawsuit specific to YouTube Kids found in the last 12 months. The YouTube-wide cases above apply to the company behind it."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "date": "2026-05-15",
+        "who": "Breathitt County, KY school district",
+        "what": "Settled before trial, with TikTok and Snap.",
+        "links": [
+          {
+            "label": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/tech-and-telecom-law/snap-youtube-settle-school-social-media-suit-ahead-of-trial"
+          }
+        ]
+      },
+      {
+        "date": "2026-03-25",
+        "who": "Los Angeles County jury (K.G.M.)",
+        "what": "Jury found YouTube and Meta negligent.",
+        "links": [
+          {
+            "label": "NPR",
+            "url": "https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict"
+          }
+        ]
+      }
+    ]
+  }
+}

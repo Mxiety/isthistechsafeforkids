@@ -72,23 +72,13 @@ const d = listing.detail;
             ))}
           </div>
         </div>
-        <div class="stack" style="--gap: 12px">
-          <h4>Lawsuits</h4>
-          <div class="table-scroll">
-            <table style="min-width: 560px">
-              <thead><tr><th scope="col">Case</th><th scope="col">Status</th><th scope="col">Date</th></tr></thead>
-              <tbody>
-                {d.lawsuits.map((k) => (
-                  <tr><td>{k.name}</td><td>{k.status}</td><td style="white-space: nowrap">{k.date}</td></tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p class="small">Lawsuit claims are allegations, not findings, unless a court or jury has ruled.</p>
-        </div>
-      </>
+        <p class="small"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
+            </>
     ) : (
-      <p class="pending">The full list of sources for and against this listing (the platform's policy, examples of it in action, watchdog tests and lawsuits) is being added. It will appear here in the next monthly update.</p>
+      <>
+        <p class="pending">The full list of sources for and against this listing (the platform's policy, examples of it in action and watchdog tests) is being added. It will appear here in the next monthly update.</p>
+        <p class="small"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
+      </>
     )}
   </div>
 </section>
