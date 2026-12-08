@@ -10,7 +10,7 @@
         "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
       }
     },
-    "whatParentsShouldKnow": "Built for older teens and adults, not kids. Since Sept 2026, teen protections switch on automatically, but they depend on Discord guessing age correctly, and parental controls only work if your teen agrees to link accounts. Six states are suing Discord over child safety. If your teen uses it, set up Family Center together and talk about who they meet in servers.",
+    "whatParentsShouldKnow": "Built for older teens and adults, not kids. Since Sept 2026, teen protections switch on automatically, but they depend on Discord guessing age correctly, and parental controls only work if your teen agrees to link accounts. Six states are suing Discord over child safety; Discord disputes the claims and says the lawsuits don't reflect the platform it has built or its safety investments. If your teen uses it, set up Family Center together and talk about who they meet in servers.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
@@ -50,7 +50,7 @@
         "url": "https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt"
       }
     },
-    "whatParentsShouldKnow": "ChatGPT is a general AI assistant for ages 13+. Teens are supposed to land in ChatGPT for Teens automatically, but independent testers found that teens who signed up as adults stayed in the adult version and were never asked to verify their age. Ten states are suing OpenAI over child safety. If your teen uses ChatGPT, make sure they sign up with their real birth date and link accounts through Parental Controls.",
+    "whatParentsShouldKnow": "ChatGPT is a general AI assistant for ages 13+. Teens are supposed to land in ChatGPT for Teens automatically. In Oct 2026, Common Sense Media testers found that accounts registered as adults stayed in the adult version, even after saying they were 13. OpenAI disputes the testing, saying much of it happened before parent and teen accounts had finished linking. Ten states are suing OpenAI over child safety; OpenAI says it has built age protections that many other AI products lack. If your teen uses ChatGPT, make sure they sign up with their real birth date and link accounts through Parental Controls.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
@@ -90,7 +90,7 @@
         "url": "https://help.openai.com/en/articles/12652064-age-prediction-in-chatgpt"
       }
     },
-    "whatParentsShouldKnow": "OpenAI's separate experience for ages 13-17, applied by stated age or age prediction. It blocks sexual and romantic roleplay, adds Study Mode, and lets linked parents set Quiet Hours and get alerts in limited high-risk situations. Parents can't read chats. Common Sense Media rated it Unacceptable Risk in Oct 2026, finding parent alerts and crisis referrals unreliable; OpenAI disputes the testing. Treat parent alerts as a backup, not a safety net.",
+    "whatParentsShouldKnow": "OpenAI's separate experience for ages 13-17, applied by stated age or age prediction. It blocks sexual and romantic roleplay, adds Study Mode, and lets linked parents set Quiet Hours and get alerts in limited high-risk situations. Parents can't read chats. Common Sense Media rated it Unacceptable Risk in Oct 2026, finding parent alerts and crisis referrals unreliable; OpenAI disputes the testing. Treat parent alerts as a backup, not guaranteed safety.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
@@ -210,7 +210,7 @@
         "url": "https://support.microsoft.com/en-US/accounts-billing/manage/about-microsoft-account-age-verification"
       }
     },
-    "whatParentsShouldKnow": "Minecraft itself is creative and gentle, but its online play is only as safe as the account settings behind it. Child accounts start with chat off, and parents control multiplayer through Microsoft Family and the console's own settings. Australia's online safety regulator found in Oct 2026 that Mojang relies on kids self-reporting their age and doesn't proactively moderate third-party servers. Stick to Realms or worlds with friends you know, and set spending limits.",
+    "whatParentsShouldKnow": "Minecraft itself is creative and gentle, but its online play is only as safe as the account settings behind it. Child accounts start with chat off, and parents control multiplayer through Microsoft Family and the console's own settings. Australia's online safety regulator found in Oct 2026 that Mojang relies on kids self-reporting their age and doesn't proactively moderate third-party servers; Mojang told the regulator it scans for high-risk servers and acts on user reports. Stick to Realms or worlds with friends you know, and set spending limits.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "All Settings Go Through Parent",
@@ -306,7 +306,7 @@
         "url": "https://about.roblox.com/age-estimation"
       }
     },
-    "whatParentsShouldKnow": "Roblox made big changes in 2026: everyone must pass a face-based age check to chat, chat is limited to similar ages, and kids under 16 now get Roblox Kids or Roblox Select accounts with a curated game library. But regulators keep finding gaps: in Aug 2026 Australia found adults could still send connection requests to young children. Roblox faces 170+ federal child exploitation lawsuits and suits from at least 10 states. Link accounts, approve games, and keep chat off for young kids.",
+    "whatParentsShouldKnow": "Roblox made big changes in 2026: everyone must pass a face-based age check to chat, chat is limited to similar ages, and kids under 16 now get Roblox Kids or Roblox Select accounts with a curated game library. But regulators keep finding gaps: in Aug 2026 Australia found adults could still send connection requests to young children. Roblox said it believes it already complies with Australian law but agreed to add protections within three months. Roblox faces 170+ federal child exploitation lawsuits and suits from at least 10 states, which it disputes, saying safety is built into its core. Link accounts, approve games, and keep chat off for young kids.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Anyone Can Find You",
@@ -366,7 +366,7 @@
         "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-instagram"
       }
     },
-    "whatParentsShouldKnow": "Every user under 18 is placed in a Teen Account: private by default, a 13+ content setting, and no messages from adults the teen doesn't follow. Under-16s need a parent to loosen settings. But independent testers keep finding gaps: a June 2026 audit rated 66% of Instagram's teen safety features as broken, buried or missing. In 2026 Meta lost a jury trial in New Mexico and settled with 52 attorneys general; the settlement adds a default 2-hour daily limit, a midnight to 6am block, hidden like counts and a non-algorithmic feed option, mostly arriving by about Feb 2027. Set up Supervision, which needs your teen's agreement.",
+    "whatParentsShouldKnow": "Every user under 18 is placed in a Teen Account: private by default, a 13+ content setting, and no messages from adults the teen doesn't follow. Under-16s need a parent to loosen settings. A June 2026 audit rated 66% of Instagram's teen safety features as broken, buried or missing; Meta called the audit fundamentally flawed and says teens in Teen Accounts see less sensitive content and less unwanted contact. In 2026 Meta lost a jury trial in New Mexico and settled with 52 attorneys general; the settlement adds a default 2-hour daily limit, a midnight to 6am block, hidden like counts and a non-algorithmic feed option, mostly arriving by about Feb 2027. Set up Supervision, which needs your teen's agreement.",
     "checks": {
       "location": "Location Sharing In Parent Settings",
       "access": "Can Make Account Without Parent",
@@ -486,7 +486,7 @@
         "url": "https://newsroom.tiktok.com/an-update-on-our-work-to-provide-teens-with-age-appropriate-experiences"
       }
     },
-    "whatParentsShouldKnow": "Under-16s are private and can't send DMs, and every teen gets a 60-minute daily screen time prompt (teens can enter a passcode to keep going). Family Pairing lets you set limits and see who your teen follows. But in 2026 the EU found teen accounts unsafe, an independent audit found half of TikTok's teen safety features failed, and TikTok paid $400M to settle a US claim that it let millions of under-13s use regular accounts. Use Family Pairing and keep younger teens private.",
+    "whatParentsShouldKnow": "Under-16s are private and can't send DMs, and every teen gets a 60-minute daily screen time prompt (teens can enter a passcode to keep going). Family Pairing lets you set limits and see who your teen follows. In 2026 the EU found teen accounts unsafe in a preliminary ruling, and an independent audit found half of TikTok's teen safety features failed; TikTok says teen accounts come with more than 50 safety settings turned on by default. TikTok also paid $400M to settle a US claim that it let millions of under-13s use regular accounts. Use Family Pairing and keep younger teens private.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Anyone Can Find You",
@@ -722,7 +722,7 @@
         "url": "https://support.google.com/youtube/answer/16422785"
       }
     },
-    "whatParentsShouldKnow": "Teens get private uploads, break and bedtime reminders on by default, search safety and no age-restricted videos; in the US, AI age estimation applies these protections even if a teen lists an adult birthday. Parents can link a supervised teen account and set a Shorts timer. But a jury found YouTube negligent in a 2026 addiction trial, an independent audit found 55% of YouTube's teen safety features failed, and anyone can watch most videos signed out.",
+    "whatParentsShouldKnow": "Teens get private uploads, break and bedtime reminders on by default, search safety and no age-restricted videos; in the US, AI age estimation applies these protections even if a teen lists an adult birthday. Parents can link a supervised teen account and set a Shorts timer. A jury found YouTube negligent in a 2026 addiction trial; YouTube is appealing and says it is a streaming platform, not social media. An independent audit found 55% of YouTube's teen safety features failed; YouTube says teens who skip its safety screens still only see age-appropriate videos. Anyone can watch most videos signed out.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Can Make Account Without Parent",
@@ -782,7 +782,7 @@
         "url": "https://support.google.com/youtubekids/answer/6172308"
       }
     },
-    "whatParentsShouldKnow": "No comments, no uploads and no messaging. Parents can pick an age level, turn off search, block channels, set a timer, or choose Approved content only (the safest setting). The main concern is the feed: in 2026 more than 200 groups asked YouTube to ban AI-generated low-quality videos from YouTube Kids. The free app shows limited ads.",
+    "whatParentsShouldKnow": "No comments, no uploads and no messaging. Parents can pick an age level, turn off search, block channels, set a timer, or choose Approved content only (the safest setting). The main concern is the feed: in 2026 more than 200 groups asked YouTube to ban AI-generated low-quality videos from YouTube Kids. YouTube says it requires creators to disclose realistic AI content and lets parents block channels. The free app shows limited ads.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "All Settings Go Through Parent",
