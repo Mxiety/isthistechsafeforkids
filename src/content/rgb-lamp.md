@@ -47,7 +47,7 @@ The name borrows from light. Red, green and blue are the primary colors of light
 
 Parents usually learn what's happening in a child's life because the child tells them, not because they watch. In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.[^stattin]
 
-Online, that openness is under strain. In Thorn's 2025 survey of young people, one in five minors who had an online sexual interaction told no one, and the share who turned to a trusted adult dropped 9 points from the year before.[^thorn] Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.[^ucf]
+Online, that openness is under strain. In Thorn's 2025 survey of young people, more than one in four minors said they had an online sexual interaction.[^thorn] Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.[^ucf]
 
 ## G: Guidelines (LAMP)
 
@@ -109,13 +109,13 @@ RGB LAMP is built for the enabling approach: understand the tech, set guidelines
 
 [^katz]: Katz, V. S., Gonzalez, C., & Clark, K. (2017). Digital inequality and developmental trajectories of low-income, immigrant, and minority children. *Pediatrics, 140*(Supplement 2), S132-S136. <https://doi.org/10.1542/peds.2016-1758R>
 
-[^stattin]: Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. *Child Development, 71*(4), 1072-1085. <https://pubmed.ncbi.nlm.nih.gov/11462873/>
+[^stattin]: Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. *Child Development, 71*(4), 1072-1085. <https://pubmed.ncbi.nlm.nih.gov/11016567/>
 
 [^thorn]: Thorn. (2025). Youth perspectives on online safety, 2025. <https://www.thorn.org/research/library/2025-youth-perspectives-on-online-safety>
 
 [^ucf]: University of Central Florida. (2018). Apps to keep children safe online may be counterproductive [Summary of studies by A. K. Ghosh & P. Wisniewski]. <https://www.ucf.edu/news/apps-keep-children-safe-online-may-counterproductive/>
 
-[^ccdh]: Center for Countering Digital Hate. (2022). Deadly by design. <https://counterhate.com/research/deadly-by-design/>
+[^ccdh]: Center for Countering Digital Hate. (2022). Deadly by design. <https://www.counterharm.com/research/deadly-by-design>
 
 [^apa]: American Psychological Association. (2023). Health advisory on social media use in adolescence. <https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use>
 
@@ -131,7 +131,7 @@ RGB LAMP is built for the enabling approach: understand the tech, set guidelines
 
 [^griffith]: Meyer, S., & Atiénzar Prieto, M. (2025). Location-sharing apps are enabling domestic violence, but young people aren't aware of the danger. Griffith University. <https://news.griffith.edu.au/2025/04/23/location-sharing-apps-are-enabling-domestic-violence-but-young-people-arent-aware-of-the-danger/>
 
-[^ncmec]: National Center for Missing & Exploited Children. (2026). CyberTipline 2025 report. <https://www.missingkids.org/cybertiplinedata>
+[^ncmec]: National Center for Missing & Exploited Children. (2026). CyberTipline 2025 report. <https://www.missingkids.org/gethelpnow/cybertipline/cybertiplinedata>
 
 [^thornsx]: Thorn. (2025). Sexual extortion and young people: Navigating threats in digital environments. <https://www.thorn.org/research/library/sexual-extortion-young-people/>
 
