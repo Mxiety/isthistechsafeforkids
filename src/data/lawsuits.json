@@ -522,7 +522,7 @@
         "what": "Settlement and consent judgment.",
         "links": [
           {
-            "label": "California AG",
+            "label": "California Attorney General",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
           },
           {
@@ -574,8 +574,23 @@
         "what": "$375M jury verdict.",
         "links": [
           {
-            "label": "NM DOJ",
+            "label": "New Mexico Department of Justice",
             "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2023-10",
+        "who": "Florida Attorney General",
+        "what": "Sued Meta over Instagram's harm to children; not part of the 2026 settlement, and in Oct 2026 asked the court for immediate limits on minors' use.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/node/26655"
+          },
+          {
+            "label": "WUSF",
+            "url": "https://www.wusf.org/courts-law/2026-10-11/florida-taking-next-step-against-instagram-after-rejecting-nationwide-settlement"
           }
         ]
       }
@@ -628,7 +643,7 @@
         "what": "Settlement and consent judgment.",
         "links": [
           {
-            "label": "California AG",
+            "label": "California Attorney General",
             "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-transformative-17-billion-settlement-meta"
           },
           {
@@ -669,8 +684,23 @@
         "what": "$375M jury verdict.",
         "links": [
           {
-            "label": "NM DOJ",
+            "label": "New Mexico Department of Justice",
             "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-wins-landmark-verdict-against-meta/"
+          }
+        ]
+      },
+      {
+        "date": "2023-10",
+        "who": "Florida Attorney General",
+        "what": "Sued Meta over Instagram's harm to children; not part of the 2026 settlement, and in Oct 2026 asked the court for immediate limits on minors' use.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/node/26655"
+          },
+          {
+            "label": "WUSF",
+            "url": "https://www.wusf.org/courts-law/2026-10-11/florida-taking-next-step-against-instagram-after-rejecting-nationwide-settlement"
           }
         ]
       }
