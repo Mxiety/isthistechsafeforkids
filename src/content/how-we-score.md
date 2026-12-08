@@ -17,10 +17,10 @@ description: "How every platform is rated on the four LAMP checks (Location, Acc
 eyebrow: "Method"
 
 # Big headline at the top of the page
-heading: "How we score"
+heading: "How We Score"
 
 # Sentence under the headline
-lead: "Every version of every platform is rated on the four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
+lead: "Every version of every tech we've tested so far is rated on the four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
 
 # Heading and intro for the LAMP section. The label tables are built
 # from the tracker automatically (set showLabels to false to hide them)
