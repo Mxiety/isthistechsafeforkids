@@ -47,7 +47,7 @@ for (const key of ['title', 'description', 'heading']) {
         {fm.labelsIntro && <p>{fm.labelsIntro}</p>}
         {CHECK_KEYS.map((k) => (
           <div class="stack" style="--gap: 8px">
-            <h3 class="check-head"><LampLetter letter={CHECK_INFO[k].letter} /> <span>{CHECK_INFO[k].name}</span></h3>
+            <h3 class="check-head"><span class={`lead-letter ll-${CHECK_INFO[k].letter.toLowerCase()}`}>{CHECK_INFO[k].letter}</span>{CHECK_INFO[k].name.slice(1)}</h3>
             <p class="q">{fm.checks?.[k]?.question ?? CHECK_INFO[k].question}</p>
             {fm.checks?.[k]?.weLookAt && <p><strong>What we look at:</strong> {fm.checks[k].weLookAt}</p>}
             <div class="table-scroll">
@@ -77,7 +77,7 @@ for (const key of ['title', 'description', 'heading']) {
   header .lead { max-width: 760px; color: var(--ink-2); }
   .q { font: 500 1.0625rem/1.5 var(--font-head); color: var(--ink); background: var(--ground); padding: 12px 16px; border-radius: 10px; }
   .body :global(h2:first-child) { margin-top: 0; }
-  .check-head { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+  .check-head { font-weight: 400; margin-top: 12px; }
   .lamp-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
   .lamp-strip li { background: var(--ground); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
   .lamp-strip p { margin: 0; }
