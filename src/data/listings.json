@@ -167,7 +167,7 @@
     "links": {
       "product": "https://claude.com/download",
       "privacy": "https://www.anthropic.com/legal/privacy",
-      "noControls": "Claude is for adults 18 and up, so Anthropic offers no parental controls."
+      "noControls": "Claude is for adults 18 and up."
     }
   },
   {
@@ -192,7 +192,7 @@
     "links": {
       "product": "https://claude.com/download",
       "privacy": "https://www.anthropic.com/legal/privacy",
-      "noControls": "Claude is for adults 18 and up, so Anthropic offers no parental controls."
+      "noControls": "Claude is for adults 18 and up."
     }
   },
   {
@@ -223,7 +223,7 @@
     "reviewed": "2026-12-08",
     "links": {
       "privacy": "https://muse.ai/privacy",
-      "noControls": "Muse is for adults 18 and up, so Meta offers no parental controls for it."
+      "noControls": "Muse is for adults 18 and up."
     }
   },
   {
@@ -253,7 +253,7 @@
     },
     "reviewed": "2026-12-08",
     "links": {
-      "noControls": "Muse is for adults 18 and up, so Meta offers no parental controls for it."
+      "noControls": "Muse is for adults 18 and up."
     }
   },
   {
@@ -395,7 +395,7 @@
     "reviewed": "2026-12-06",
     "links": {
       "product": "https://education.minecraft.net/en-us/get-started/parents",
-      "noControls": "Minecraft Education is managed by your child's school, so settings are set by teachers, not parents."
+      "noControls": "Run by your child's school."
     }
   },
   {
@@ -853,7 +853,7 @@
     "links": {
       "product": "https://pbskids.org/apps/pbs-kids-games",
       "privacy": "https://pbskids.org/privacy",
-      "noControls": "No accounts, chat or purchases, so there are no parental controls to set up. Use your phone or tablet's controls for time limits."
+      "noControls": "Use your phone or tablet's controls for time limits."
     }
   },
   {
@@ -877,7 +877,7 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://pbskids.org/privacy",
-      "noControls": "No accounts, chat or purchases, so there are no parental controls to set up. Use your browser or device controls for time limits."
+      "noControls": "Use your browser or device controls for time limits."
     }
   },
   {
