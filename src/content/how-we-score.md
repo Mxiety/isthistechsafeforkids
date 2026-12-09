@@ -60,9 +60,9 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 Data and research were collated by humans prior to building the site. The site is a direct result of having too many Excel sheets tracking all kinds of resources, research and references.
 
-Claude is the AI foundation used to build repeatable workflows, automated updates and the website itself.
+Claude is the AI foundation used to build repeatable workflows, automated updates and the website itself. The site was then reviewed again by humans.
 
-Which was then again, reviewed by humans. Both, humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
+Both humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
 
 **Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works.
 
@@ -70,12 +70,12 @@ Which was then again, reviewed by humans. Both, humans and AI can make mistakes.
 
 **Company-funded research is labeled.** When a platform pays for a study of its own features, we note it.
 
-We note cases where watchdogs take funding or have a working relationship with a platform they review. Please note, that does not automatically disqualify that watchdog report as double blind reviews, even with funding, occur across the industry.
+We note cases where watchdogs take funding or have a working relationship with a platform they review. Please note that this does not automatically disqualify that watchdog report as double blind reviews, even with funding, occur across the industry.
 
 **Lawsuits are allegations.** Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.
 
 **Updated monthly.** Each listing shows its review date.
 
-**Who runs this site.** This website is a self-funded project of a Child Advocacy and Policy Master's grad student with over nine years of experience in educational communications, translating research and policy for educator, social worker, health care professional and public audiences. [LinkedIn](https://www.linkedin.com/in/mariashanley16/)
+**Who runs this site.** This website is a self-funded project of a Child Advocacy and Policy Master's grad student with over a decade of experience in educational communications, translating research and policy for educator, social worker, health care professional and public audiences. [LinkedIn](https://www.linkedin.com/in/mariashanley16/)
 
 **Corrections.** Spot something wrong or out of date, including a platform disputing a rating? Email mxiety[dot]marie@gmail[dot]com with the info and I will do my best to update the page within the month.
