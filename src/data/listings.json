@@ -68,7 +68,7 @@
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "aiSendsMessages": {
-      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "note": "Through connectors ChatGPT can write messages as the account holder.",
       "source": {
         "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
         "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
@@ -125,7 +125,7 @@
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "aiSendsMessages": {
-      "note": "With Gmail or Outlook connected (paid plans, on the web), ChatGPT can write and send email as the account holder. Its default setting lets it take \"low-risk\" actions without asking. To require approval before anything is sent, set the Gmail plugin to \"Allow read actions\" or \"Always ask\" under Settings > Plugins.",
+      "note": "Through connectors ChatGPT can write messages as the account holder.",
       "source": {
         "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
         "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
