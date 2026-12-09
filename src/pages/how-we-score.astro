@@ -8,6 +8,17 @@ import { CHECK_INFO, LAST_UPDATED, formatDate } from '../lib/data';
 import { CHECK_KEYS } from '../lib/types';
 import { CHECK_LABELS } from '../lib/labels';
 import { Content, frontmatter as fm } from '../content/how-we-score.md';
+import LampLetter from '../components/LampLetter.astro';
+import VerdictChip from '../components/VerdictChip.astro';
+
+const LEGEND = [
+  { tone: 'good', text: 'Safer by default' },
+  { tone: 'mid', text: 'Safer with the right settings' },
+  { tone: 'warn', text: 'Use caution' },
+  { tone: 'bad', text: 'Higher risk' },
+  { tone: 'info', text: "Doesn't apply" },
+  { tone: 'unknown', text: 'Unknown' },
+];
 
 for (const key of ['title', 'description', 'heading']) {
   if (typeof fm[key] !== 'string' || fm[key].trim() === '') {
@@ -23,13 +34,33 @@ for (const key of ['title', 'description', 'heading']) {
       {fm.lead && <p class="lead">{fm.lead}</p>}
     </header>
 
+    <section class="card stack" style="--gap: 20px" aria-labelledby="glance">
+      <h2 id="glance">LAMP at a glance</h2>
+      <ol class="lamp-strip">
+        {CHECK_KEYS.map((k) => (
+          <li>
+            <LampLetter letter={CHECK_INFO[k].letter} size="lg" />
+            <p class="strip-name">{CHECK_INFO[k].name}</p>
+            <p class="strip-q">{CHECK_INFO[k].question}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="legend stack" style="--gap: 10px">
+        <h3>How to read the labels</h3>
+        <p class="small">Every label below gets the same colored tag you'll see on each platform page.</p>
+        <ul>
+          {LEGEND.map((l) => <li><VerdictChip tone={l.tone} text={l.text} size="sm" /></li>)}
+        </ul>
+      </div>
+    </section>
+
     {fm.showLabels !== false && (
       <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
         <h2 id="checks">{fm.labelsHeading ?? 'The four LAMP checks and their labels'}</h2>
         {fm.labelsIntro && <p>{fm.labelsIntro}</p>}
         {CHECK_KEYS.map((k) => (
           <div class="stack" style="--gap: 8px">
-            <h3>{CHECK_INFO[k].letter}: {CHECK_INFO[k].name}</h3>
+            <h3 class="check-head"><LampLetter letter={CHECK_INFO[k].letter} /> <span>{CHECK_INFO[k].name}</span></h3>
             <p class="q">{fm.checks?.[k]?.question ?? CHECK_INFO[k].question}</p>
             {fm.checks?.[k]?.weLookAt && <p><strong>What we look at:</strong> {fm.checks[k].weLookAt}</p>}
             <div class="table-scroll">
@@ -37,7 +68,7 @@ for (const key of ['title', 'description', 'heading']) {
                 <thead><tr><th scope="col">Label</th><th scope="col">What it means</th></tr></thead>
                 <tbody>
                   {CHECK_LABELS[k].map((l) => (
-                    <tr><td><strong>{l.label}</strong></td><td>{l.meaning}</td></tr>
+                    <tr><td class="tag-cell"><VerdictChip tone={l.tone} text={l.label} size="sm" /></td><td>{l.meaning}</td></tr>
                   ))}
                 </tbody>
               </table>
@@ -59,4 +90,13 @@ for (const key of ['title', 'description', 'heading']) {
   header .lead { max-width: 760px; color: var(--ink-2); }
   .q { font: 500 1.0625rem/1.5 var(--font-head); color: var(--ink); background: var(--ground); padding: 12px 16px; border-radius: 10px; }
   .body :global(h2:first-child) { margin-top: 0; }
+  .check-head { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+  .lamp-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+  .lamp-strip li { background: var(--ground); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .lamp-strip p { margin: 0; }
+  .strip-name { font: 700 1.25rem/1.2 var(--font-head); }
+  .strip-q { font-size: 0.9375rem; line-height: 1.5; color: var(--ink-3); }
+  .legend ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .legend h3 { margin: 0; }
+  .tag-cell { width: 1%; white-space: nowrap; }
 </style>

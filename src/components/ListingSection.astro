@@ -11,8 +11,13 @@ interface Props {
 const { listing, platformName } = Astro.props;
 const id = slugify(listing.version);
 ---
-<section id={id} class="listing" aria-labelledby={`${id}-title`}>
-  <div class="card summary">
+<section id={id} class="listing card" aria-labelledby={`${id}-title`}>
+  <div class="summary">
+    <div class="main stack" style="--gap: 10px">
+      <h2 id={`${id}-title`}>{platformName}: {listing.version}</h2>
+      <p class="eyebrow" style="margin-top: 6px">What parents should know</p>
+      <p class="know">{listing.whatParentsShouldKnow}</p>
+    </div>
     <div class="side stack" style="--gap: 16px">
       <div class="stack" style="--gap: 4px">
         <p class="eyebrow">Ages</p>
@@ -25,11 +30,6 @@ const id = slugify(listing.version);
       </div>
       <p class="small">Reviewed {formatDate(listing.reviewed)}. <a href="/how-we-score/">How We Score</a></p>
     </div>
-    <div class="main stack" style="--gap: 10px">
-      <h2 id={`${id}-title`}>{platformName}: {listing.version}</h2>
-      <p class="eyebrow" style="margin-top: 6px">What parents should know</p>
-      <p class="know">{listing.whatParentsShouldKnow}</p>
-    </div>
   </div>
 
   <div class="stack" style="--gap: 16px">
@@ -41,18 +41,15 @@ const id = slugify(listing.version);
       {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} />)}
     </div>
   </div>
-
-  <p class="lawsuits-link"><a href="#lawsuits">Lawsuits covering every version are listed at the bottom of this page.</a></p>
 </section>
 
 <style>
-  .listing { display: flex; flex-direction: column; gap: 32px; scroll-margin-top: 16px; }
-  .summary { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; box-shadow: 0 1px 2px rgba(16,18,22,.06), 0 8px 24px rgba(16,18,22,.08); }
-  .side { flex: 1 1 260px; max-width: 340px; }
+  .listing { display: flex; flex-direction: column; gap: 28px; scroll-margin-top: 16px; border: 1.5px solid #d9d6ce; box-shadow: 0 1px 2px rgba(16,18,22,.06), 0 10px 28px rgba(16,18,22,.09); }
+  .summary { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .side { flex: 1 1 260px; max-width: 340px; background: var(--ground); border-radius: 12px; padding: 18px 20px; }
   .main { flex: 999 1 420px; min-width: 0; }
   .fact { font-weight: 500; }
   .know { font-size: 1.0625rem; line-height: 1.65; color: var(--ink-2); }
   .checks-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
   .checks-head a { font-weight: 600; padding: 12px 0; }
-  .lawsuits-link { font-weight: 600; }
 </style>

@@ -41,9 +41,10 @@ const sorted = [...PLATFORMS].sort((a, b) => a.name.localeCompare(b.name, 'en', 
   .picker { display: flex; flex-direction: column; gap: 8px; max-width: 460px; width: 100%; }
   label { font: 600 0.875rem/1 var(--font-body); color: #fff; }
   .row { display: flex; gap: 8px; }
+  /* Sized to the longest platform name, with at least 6px of room around it. */
   select {
-    flex: 1; font: 500 1.125rem/1.2 var(--font-body); color: var(--ink); background: #fff;
-    border: 0; border-radius: 10px; padding: 14px 16px; min-height: 52px;
+    flex: 0 1 auto; width: auto; max-width: 100%; font: 500 1.125rem/1.2 var(--font-body); color: var(--ink); background: #fff;
+    border: 0; border-radius: 10px; padding: 12px 8px 12px 12px; min-height: 52px;
   }
   button {
     font: 600 1rem/1 var(--font-body); color: var(--ink); background: #ffc266; border: 0;

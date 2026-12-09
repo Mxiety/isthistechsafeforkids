@@ -1,0 +1,6 @@
+---
+/** A colored letter circle for the RGB LAMP framework (L, A, M, P, R, G, B). */
+interface Props { letter: string; size?: 'md' | 'lg' }
+const { letter, size = 'md' } = Astro.props;
+---
+<span class:list={['lamp-letter', `lamp-${letter.toLowerCase()}`, size === 'lg' && 'lg']} aria-hidden="true">{letter}</span>
