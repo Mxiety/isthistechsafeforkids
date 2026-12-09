@@ -85,8 +85,9 @@ const nav = [
     </main>
     <footer class="site-footer">
       <div class="wrap footer-row">
-        <div class="footer-text">
+        <div class="stack" style="--gap: 12px">
           <p class="footer-name">{SITE.name}</p>
+          <div class="footer-text">
           <p>Helping parents and policymakers track the safety of kids' tech: from lawsuits, to policy, with a review framework and independent watchdogs cited.</p>
           <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled.</p>
           <p>Corrections, notes or want to get in touch? Email mxiety[dot]marie@gmail[dot]com</p>
@@ -95,6 +96,7 @@ const nav = [
           <p class="footer-disclaimer"><strong>Human-in-the-loop Workflow Overview</strong>: Data and research have been vetted by humans. Claude is the AI foundation used to check for spelling and grammar, build repeatable workflows, automated updates, design and develop the website itself, which was then reviewed again by humans.</p>
           <p class="footer-disclaimer">Both humans and AI can make mistakes. All information, no matter how well cited, is meant to be...well, informative. A reflection of the exact time a reader does their search. This website does not endorse or oppose any specific platform. We are all capable of change.</p>
           <p>Last updated {formatDate(LAST_UPDATED)}.</p>
+          </div>
         </div>
         <nav aria-label="Footer" class="footer-nav">
           <a href="/rgb-lamp/">Our Framework</a>
@@ -156,7 +158,6 @@ const nav = [
   }
   .footer-text { columns: 2 320px; column-gap: 48px; }
   .footer-text > p { margin: 0 0 12px; break-inside: avoid; }
-  .footer-text > .footer-name { column-span: all; margin-bottom: 12px; }
   .footer-disclaimer strong { color: #fff; }
   .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
   .site-footer p :global(a) { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
