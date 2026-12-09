@@ -17,7 +17,7 @@ const { items } = Astro.props;
       <summary>{item.q}</summary>
       <div>
         <p>{item.a}</p>
-        {item.link && <p style="margin-top: 8px">Source: <ExtLink href={item.link.url}>{item.link.label}</ExtLink></p>}
+        {item.link && <p style="margin-top: 6px">Source: <ExtLink href={item.link.url}>{item.link.label}</ExtLink></p>}
       </div>
     </details>
   ))}

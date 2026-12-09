@@ -60,9 +60,7 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 Data and research were collated by humans prior to building the site. The site is a direct result of having too many Excel sheets tracking all kinds of resources, research and references.
 
-Claude is the AI foundation used to check for spelling and grammar, build repeatable workflows, automated updates and the website itself.
-
-Which was then again, reviewed by humans. Both humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
+Claude is the AI foundation used to check for spelling and grammar, build repeatable workflows, automated updates and the website itself. Which was then again, reviewed by humans. Both humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
 
 **Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works.
 

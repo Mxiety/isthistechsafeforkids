@@ -9,7 +9,7 @@ interface Props {
   description: string;
   /** JSON-LD objects to add to the page */
   schema?: object[];
-  current?: 'platforms' | 'rgb-lamp' | 'how-we-score';
+  current?: 'platforms' | 'rgb-lamp' | 'how-we-score' | 'about';
 }
 
 const { title, description, schema = [], current } = Astro.props;
@@ -85,8 +85,9 @@ const nav = [
     </main>
     <footer class="site-footer">
       <div class="wrap footer-row">
-        <div class="stack" style="--gap: 8px; max-width: 600px">
+        <div class="stack" style="--gap: 12px">
           <p class="footer-name">{SITE.name}</p>
+          <div class="footer-text">
           <p>Helping parents and policymakers track the safety of kids' tech: from lawsuits, to policy, with a review framework and independent watchdogs cited.</p>
           <p>Ratings reflect each platform's published policies and independent testing as of the review date, updated monthly. Lawsuit claims are allegations unless a court or jury has ruled.</p>
           <p>Corrections, notes or want to get in touch? Email mxiety[dot]marie@gmail[dot]com</p>
@@ -95,10 +96,12 @@ const nav = [
           <p class="footer-disclaimer"><strong>Human-in-the-loop Workflow Overview</strong>: Data and research have been vetted by humans. Claude is the AI foundation used to check for spelling and grammar, build repeatable workflows, automated updates, design and develop the website itself, which was then reviewed again by humans.</p>
           <p class="footer-disclaimer">Both humans and AI can make mistakes. All information, no matter how well cited, is meant to be...well, informative. A reflection of the exact time a reader does their search. This website does not endorse or oppose any specific platform. We are all capable of change.</p>
           <p>Last updated {formatDate(LAST_UPDATED)}.</p>
+          </div>
         </div>
         <nav aria-label="Footer" class="footer-nav">
           <a href="/rgb-lamp/">Our Framework</a>
           <a href="/how-we-score/">How We Score</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </footer>
@@ -120,16 +123,16 @@ const nav = [
 <style>
   /* Header stays pinned at the top so Platforms, Our Framework and How We Score are always one tap away. */
   .site-header { background: var(--night); position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 rgba(255,255,255,0.06); }
-  :global(html) { scroll-padding-top: 88px; }
+  :global(html) { scroll-padding-top: 84px; }
   @media (max-width: 640px) {
-    .header-row { padding-top: 8px; padding-bottom: 8px; gap: 4px 12px; }
+    .header-row { padding-top: 6px; padding-bottom: 6px; gap: 6px 12px; }
     .brand-name { font-size: 1.0625rem; }
-    header nav a { padding: 12px 10px; }
-    :global(html) { scroll-padding-top: 124px; }
+    header nav a { padding: 12px 12px; }
+    :global(html) { scroll-padding-top: 120px; }
   }
   .header-row {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-    gap: 12px 16px; padding-top: 14px; padding-bottom: 14px;
+    gap: 12px 18px; padding-top: 12px; padding-bottom: 12px;
   }
   .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
   .brand-name { font: 700 1.25rem/1.1 var(--font-head); color: #fff; }
@@ -143,19 +146,22 @@ const nav = [
   header nav { display: flex; flex-wrap: wrap; gap: 6px; }
   header nav a {
     font: 500 0.9375rem/1 var(--font-body); color: #d7dae0; text-decoration: none;
-    padding: 14px; border-radius: 8px;
+    padding: 12px; border-radius: var(--radius);
   }
   header nav a:hover { color: #fff; background: var(--night-2); }
   header nav a[aria-current='page'] { color: #fff; background: var(--night-2); }
-  .site-footer { background: var(--night); color: #c9cdd4; margin-top: 64px; font-size: 0.875rem; }
+  .site-footer { background: var(--night); color: #c9cdd4; margin-top: 60px; font-size: 0.875rem; }
+  /* Framework and How We Score links sit on top; the text below runs in two columns on wide screens. */
   .footer-row {
-    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px;
-    padding-top: 40px; padding-bottom: 40px;
+    display: flex; flex-direction: column-reverse; gap: 24px;
+    padding-top: 36px; padding-bottom: 36px;
   }
+  .footer-text { columns: 2 320px; column-gap: 48px; }
+  .footer-text > p { margin: 0 0 12px; break-inside: avoid; }
   .footer-disclaimer strong { color: #fff; }
   .footer-name { font: 700 1.125rem/1.2 var(--font-head); color: #fff; }
   .site-footer p :global(a) { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .site-footer :global(a:hover) { color: #ffd479; }
-  .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: flex-start; }
+  .footer-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: flex-start; }
   .footer-nav :global(a) { color: #fff; padding: 12px 0; }
 </style>

@@ -1,6 +1,8 @@
 ---
 import CheckTile from './CheckTile.astro';
 import Source from './Source.astro';
+import CopyLink from './CopyLink.astro';
+import ExtLink from './ExtLink.astro';
 import { CHECK_KEYS, type Listing } from '../lib/types';
 import { formatDate, slugify } from '../lib/data';
 
@@ -10,20 +12,24 @@ interface Props {
 }
 const { listing, platformName } = Astro.props;
 const id = slugify(listing.version);
+const links = listing.links;
 ---
 <section id={id} class="listing card" aria-labelledby={`${id}-title`}>
   <div class="summary">
-    <div class="main stack" style="--gap: 10px">
-      <h2 id={`${id}-title`}>{platformName}: {listing.version}</h2>
+    <div class="main stack" style="--gap: 12px">
+      <div class="title-row">
+        <h2 id={`${id}-title`}>{platformName}: {listing.version}</h2>
+        <CopyLink anchor={id} label={`${platformName}: ${listing.version}`} />
+      </div>
       <p class="eyebrow" style="margin-top: 6px">What parents should know</p>
       <p class="know">{listing.whatParentsShouldKnow}</p>
     </div>
-    <div class="side stack" style="--gap: 16px">
-      <div class="stack" style="--gap: 4px">
+    <div class="side stack" style="--gap: 18px">
+      <div class="stack" style="--gap: 6px">
         <p class="eyebrow">Ages</p>
         <p class="fact">{listing.ages}</p>
       </div>
-      <div class="stack" style="--gap: 4px">
+      <div class="stack" style="--gap: 6px">
         <p class="eyebrow">How do you prove age?</p>
         <p class="fact">{listing.proofOfAge.answer}</p>
         <Source source={listing.proofOfAge.source} />
@@ -32,23 +38,33 @@ const id = slugify(listing.version);
     </div>
   </div>
 
-  <div class="stack" style="--gap: 16px">
+  <div class="stack" style="--gap: 18px">
     <div class="checks-head">
       <a href="/rgb-lamp/">Why these four? The research behind RGB LAMP</a>
     </div>
     <div class="grid-auto" style="--min: 240px">
-      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} />)}
+      {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} controls={key === 'parentalControls' ? links : undefined} />)}
     </div>
   </div>
+
+  {links && (links.privacy || links.product) && (
+    <ul class="official" aria-label={`Official ${platformName} links`}>
+      {links.privacy && <li><ExtLink href={links.privacy}>Privacy policy</ExtLink></li>}
+      {links.product && <li><ExtLink href={links.product}>Product page</ExtLink></li>}
+    </ul>
+  )}
 </section>
 
 <style>
-  .listing { display: flex; flex-direction: column; gap: 28px; scroll-margin-top: 16px; border: 1.5px solid #d9d6ce; box-shadow: 0 1px 2px rgba(16,18,22,.06), 0 10px 28px rgba(16,18,22,.09); }
-  .summary { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
-  .side { flex: 1 1 260px; max-width: 340px; background: var(--ground); border-radius: 12px; padding: 18px 20px; }
+  .listing { display: flex; flex-direction: column; gap: 30px; scroll-margin-top: 18px; border: 1.5px solid #d9d6ce; box-shadow: 0 1px 2px rgba(16,18,22,.06), 0 10px 28px rgba(16,18,22,.09); }
+  .title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+  .summary { display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .side { flex: 1 1 260px; max-width: 340px; background: var(--ground); border-radius: var(--radius); padding: 18px 18px; }
   .main { flex: 999 1 420px; min-width: 0; }
   .fact { font-weight: 500; }
   .know { font-size: 1.0625rem; line-height: 1.65; color: var(--ink-2); }
-  .checks-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; }
+  .checks-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 18px; }
   .checks-head a { font-weight: 600; padding: 12px 0; }
+  .official { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 24px; }
+  .official :global(a) { display: inline-block; padding: 12px 0; font-weight: 600; }
 </style>

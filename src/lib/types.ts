@@ -42,6 +42,18 @@ export interface Detail {
   lawsuits: Case[];
 }
 
+export interface ListingLinks {
+  /** Download or product page for this version. */
+  product?: string;
+  privacy?: string;
+  /** Official page for setting up parental controls. */
+  parentalControls?: string;
+  /** Short note shown under the parental controls button. */
+  controlsNote?: string;
+  /** Shown instead of the button when there are no parental controls. */
+  noControls?: string;
+}
+
 export interface Listing {
   platform: string;
   version: string;
@@ -53,6 +65,8 @@ export interface Listing {
   aiSendsMessages?: { note: string; source?: SourceLink };
   /** Extra line under the Messaging check, e.g. whether video comments are visible. */
   messagingNote?: { text: string; source?: SourceLink };
+  /** Official links for this version. */
+  links?: ListingLinks;
   /** ISO date (YYYY-MM-DD) of the last review */
   reviewed: string;
   detail?: Detail;
@@ -62,5 +76,6 @@ export interface Platform {
   slug: string;
   name: string;
   company: string;
+  website: string;
   listings: Listing[];
 }

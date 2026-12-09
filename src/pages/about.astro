@@ -1,0 +1,30 @@
+---
+/**
+ * The words on this page live in src/content/about.md, so they can be
+ * edited on GitHub without touching code. This file only lays them out.
+ */
+import Base from '../layouts/Base.astro';
+import { Content, frontmatter as fm } from '../content/about.md';
+
+for (const key of ['title', 'description', 'heading']) {
+  if (typeof fm[key] !== 'string' || fm[key].trim() === '') {
+    throw new Error(`src/content/about.md: the "${key}" setting at the top is missing or empty`);
+  }
+}
+---
+<Base title={fm.title} description={fm.description} current="about">
+  <div class="wrap page">
+    <header class="stack" style="--gap: 12px">
+      {fm.eyebrow && <p class="eyebrow">{fm.eyebrow}</p>}
+      <h1>{fm.heading}</h1>
+    </header>
+    <section class="card prose body">
+      <Content />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page { display: flex; flex-direction: column; gap: 30px; padding-top: 36px; }
+  .body :global(h2:first-child) { margin-top: 0; }
+</style>
