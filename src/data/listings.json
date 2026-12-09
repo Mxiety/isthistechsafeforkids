@@ -17,7 +17,12 @@
       "messaging": "Anyone Can Message You By Default",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://discord.com/download",
+      "privacy": "https://discord.com/privacy",
+      "parentalControls": "https://support.discord.com/hc/en-us/articles/14155043715735-Family-Center-for-Parents-and-Guardians"
+    }
   },
   {
     "platform": "Discord",
@@ -37,7 +42,12 @@
       "messaging": "Anyone Can Message You By Default",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://discord.com/download",
+      "privacy": "https://discord.com/privacy",
+      "parentalControls": "https://support.discord.com/hc/en-us/articles/14155043715735-Family-Center-for-Parents-and-Guardians"
+    }
   },
   {
     "platform": "ChatGPT",
@@ -64,7 +74,12 @@
         "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
       }
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://chatgpt.com/download",
+      "privacy": "https://openai.com/policies/us-privacy-policy/",
+      "parentalControls": "https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt"
+    }
   },
   {
     "platform": "ChatGPT",
@@ -84,7 +99,12 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://chatgpt.com/download",
+      "privacy": "https://openai.com/policies/us-privacy-policy/",
+      "parentalControls": "https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt"
+    }
   },
   {
     "platform": "ChatGPT",
@@ -111,7 +131,12 @@
         "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
       }
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://help.openai.com/en/articles/20001421-chatgpt-for-teens",
+      "privacy": "https://openai.com/policies/us-privacy-policy/",
+      "parentalControls": "https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt"
+    }
   },
   {
     "platform": "Claude",
@@ -138,7 +163,12 @@
         "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
       }
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://claude.com/download",
+      "privacy": "https://www.anthropic.com/legal/privacy",
+      "noControls": "Claude is for adults 18 and up, so Anthropic offers no parental controls."
+    }
   },
   {
     "platform": "Claude",
@@ -158,7 +188,12 @@
       "messaging": "No Messaging",
       "parentalControls": "No Parent Controls"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://claude.com/download",
+      "privacy": "https://www.anthropic.com/legal/privacy",
+      "noControls": "Claude is for adults 18 and up, so Anthropic offers no parental controls."
+    }
   },
   {
     "platform": "Muse",
@@ -185,7 +220,11 @@
         "url": "https://about.fb.com/news/2026/09/introducing-muse"
       }
     },
-    "reviewed": "2026-12-08"
+    "reviewed": "2026-12-08",
+    "links": {
+      "privacy": "https://muse.ai/privacy",
+      "noControls": "Muse is for adults 18 and up, so Meta offers no parental controls for it."
+    }
   },
   {
     "platform": "Muse",
@@ -212,7 +251,10 @@
         "url": "https://about.fb.com/news/2026/09/introducing-muse"
       }
     },
-    "reviewed": "2026-12-08"
+    "reviewed": "2026-12-08",
+    "links": {
+      "noControls": "Muse is for adults 18 and up, so Meta offers no parental controls for it."
+    }
   },
   {
     "platform": "Xbox",
@@ -232,7 +274,11 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "parentalControls": "https://www.xbox.com/en-US/family-hub"
+    }
   },
   {
     "platform": "Xbox",
@@ -252,7 +298,11 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "parentalControls": "https://support.xbox.com/en-US/help/games-apps/cloud-gaming/cloud-gaming-parental-controls"
+    }
   },
   {
     "platform": "Xbox",
@@ -272,7 +322,11 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "parentalControls": "https://www.xbox.com/en-US/apps/family-settings-app"
+    }
   },
   {
     "platform": "Minecraft",
@@ -292,7 +346,12 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
+      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "parentalControls": "https://www.minecraft.net/en-us/article/parental-controls"
+    }
   },
   {
     "platform": "Minecraft",
@@ -312,7 +371,12 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
+      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "parentalControls": "https://www.minecraft.net/en-us/article/parental-controls"
+    }
   },
   {
     "platform": "Minecraft",
@@ -328,7 +392,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Adult Controlled"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://education.minecraft.net/en-us/get-started/parents",
+      "noControls": "Minecraft Education is managed by your child's school, so settings are set by teachers, not parents."
+    }
   },
   {
     "platform": "Nintendo",
@@ -348,7 +416,11 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.nintendo.com/us/privacy-policy/",
+      "parentalControls": "https://www.nintendo.com/us/mobile-apps/parental-controls/"
+    }
   },
   {
     "platform": "Nintendo",
@@ -368,7 +440,12 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "No Parent Controls"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://en-americas-support.nintendo.com/app/answers/detail/p/989/c/973/a_id/26938",
+      "privacy": "https://www.nintendo.com/us/privacy-policy/",
+      "parentalControls": "https://www.nintendo.com/us/mobile-apps/parental-controls/"
+    }
   },
   {
     "platform": "Roblox",
@@ -388,7 +465,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+    }
   },
   {
     "platform": "Roblox",
@@ -408,7 +489,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+    }
   },
   {
     "platform": "Roblox",
@@ -428,7 +513,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+    }
   },
   {
     "platform": "Instagram",
@@ -448,7 +537,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacycenter.instagram.com/policy",
+      "parentalControls": "https://familycenter.meta.com/supervision/"
+    }
   },
   {
     "platform": "Instagram",
@@ -468,7 +561,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacycenter.instagram.com/policy",
+      "parentalControls": "https://familycenter.meta.com/supervision/"
+    }
   },
   {
     "platform": "Instagram",
@@ -488,7 +585,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://privacycenter.instagram.com/policy",
+      "parentalControls": "https://familycenter.meta.com/supervision/"
+    }
   },
   {
     "platform": "Facebook",
@@ -508,7 +609,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.facebook.com/privacy/policy/",
+      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/"
+    }
   },
   {
     "platform": "Facebook",
@@ -528,7 +633,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.facebook.com/privacy/policy/",
+      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/"
+    }
   },
   {
     "platform": "Facebook",
@@ -548,7 +657,12 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://messengerkids.com/",
+      "privacy": "https://www.facebook.com/legal/messengerkids/privacypolicy",
+      "parentalControls": "https://www.messenger.com/help/290834031507763"
+    }
   },
   {
     "platform": "TikTok",
@@ -568,7 +682,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing"
+    }
   },
   {
     "platform": "TikTok",
@@ -588,7 +706,11 @@
       "messaging": "You Decide Who Messages You",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing"
+    }
   },
   {
     "platform": "TikTok",
@@ -608,7 +730,11 @@
       "messaging": "No Messaging",
       "parentalControls": "No Parent Controls"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en",
+      "parentalControls": "https://www.tiktok.com/safety/en/tools-and-guides/guardians-guide"
+    }
   },
   {
     "platform": "Imagine Island",
@@ -628,7 +754,11 @@
       "messaging": "No Private Messaging",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://imagineisland.game/privacy-policy/",
+      "parentalControls": "https://imagineisland.game/grownups/"
+    }
   },
   {
     "platform": "Imagine Island",
@@ -644,7 +774,12 @@
       "messaging": "No Private Messaging",
       "parentalControls": "Unknown"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://imagineisland.game/privacy-policy/",
+      "parentalControls": "https://imagineisland.game/grownups/",
+      "product": "https://www.crazygames.com/game/imagine-island"
+    }
   },
   {
     "platform": "PlayStation",
@@ -664,7 +799,12 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://www.playstation.com/en-us/ps5/",
+      "privacy": "https://www.playstation.com/en-us/legal/",
+      "parentalControls": "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
+    }
   },
   {
     "platform": "PlayStation",
@@ -684,7 +824,12 @@
       "messaging": "Parents Review For Messaging Available",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://www.playstation.com/en-us/playstation-app/",
+      "privacy": "https://www.playstation.com/en-us/legal/",
+      "parentalControls": "https://www.playstation.com/en-us/ps-family-app/"
+    }
   },
   {
     "platform": "PBS KIDS Games",
@@ -704,7 +849,12 @@
       "messaging": "No Messaging",
       "parentalControls": "Not Applicable"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://pbskids.org/apps/pbs-kids-games",
+      "privacy": "https://pbskids.org/privacy",
+      "noControls": "No accounts, chat or purchases, so there are no parental controls to set up. Use your phone or tablet's controls for time limits."
+    }
   },
   {
     "platform": "PBS KIDS Games",
@@ -724,7 +874,11 @@
       "messaging": "No Messaging",
       "parentalControls": "Not Applicable"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://pbskids.org/privacy",
+      "noControls": "No accounts, chat or purchases, so there are no parental controls to set up. Use your browser or device controls for time limits."
+    }
   },
   {
     "platform": "Netflix",
@@ -744,7 +898,11 @@
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "privacy": "https://help.netflix.com/legal/privacy",
+      "parentalControls": "https://help.netflix.com/en/node/264"
+    }
   },
   {
     "platform": "Netflix",
@@ -764,7 +922,12 @@
       "messaging": "No Messaging",
       "parentalControls": "Parents Control All LAM Settings"
     },
-    "reviewed": "2026-12-06"
+    "reviewed": "2026-12-06",
+    "links": {
+      "product": "https://www.netflix.com/tudum/games",
+      "privacy": "https://help.netflix.com/legal/privacy",
+      "parentalControls": "https://help.netflix.com/en/node/264"
+    }
   },
   {
     "platform": "Netflix",
@@ -784,7 +947,12 @@
       "messaging": "No Messaging",
       "parentalControls": "Not Applicable"
     },
-    "reviewed": "2026-12-07"
+    "reviewed": "2026-12-07",
+    "links": {
+      "product": "https://www.netflix.com/tudum/articles/playground-kids-game-hub-news",
+      "privacy": "https://help.netflix.com/legal/privacy",
+      "parentalControls": "https://help.netflix.com/en/node/264"
+    }
   },
   {
     "platform": "YouTube",
@@ -811,6 +979,10 @@
         "label": "YouTube Help: Supervised teen account",
         "url": "https://support.google.com/youtube/answer/15253498"
       }
+    },
+    "links": {
+      "privacy": "https://policies.google.com/privacy",
+      "parentalControls": "https://support.google.com/youtube/answer/15253498"
     }
   },
   {
@@ -838,6 +1010,10 @@
         "label": "YouTube Help: Supervised teen account",
         "url": "https://support.google.com/youtube/answer/15253498"
       }
+    },
+    "links": {
+      "privacy": "https://policies.google.com/privacy",
+      "parentalControls": "https://support.google.com/youtube/answer/15253498"
     }
   },
   {
@@ -865,6 +1041,10 @@
         "label": "YouTube Help: Video comments for supervised kid accounts",
         "url": "https://support.google.com/youtube/answer/14323217"
       }
+    },
+    "links": {
+      "privacy": "https://policies.google.com/privacy",
+      "parentalControls": "https://support.google.com/youtube/answer/10314940"
     }
   },
   {
@@ -892,6 +1072,11 @@
         "label": "YouTube: My Family",
         "url": "https://www.youtube.com/myfamily/"
       }
+    },
+    "links": {
+      "product": "https://support.google.com/youtubekids/answer/6172313",
+      "privacy": "https://kids.youtube.com/t/privacynotice",
+      "parentalControls": "https://support.google.com/youtubekids/answer/6172308"
     }
   }
 ]

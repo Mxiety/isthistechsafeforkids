@@ -2,6 +2,7 @@
 import CheckTile from './CheckTile.astro';
 import Source from './Source.astro';
 import CopyLink from './CopyLink.astro';
+import ExtLink from './ExtLink.astro';
 import { CHECK_KEYS, type Listing } from '../lib/types';
 import { formatDate, slugify } from '../lib/data';
 
@@ -11,6 +12,7 @@ interface Props {
 }
 const { listing, platformName } = Astro.props;
 const id = slugify(listing.version);
+const links = listing.links;
 ---
 <section id={id} class="listing card" aria-labelledby={`${id}-title`}>
   <div class="summary">
@@ -44,6 +46,27 @@ const id = slugify(listing.version);
       {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} />)}
     </div>
   </div>
+
+  {links && (
+    <div class="setup">
+      <div class="setup-main stack" style="--gap: 6px">
+        {links.parentalControls ? (
+          <>
+            <ExtLink href={links.parentalControls} class="btn">Set up parental controls now</ExtLink>
+            {links.controlsNote && <p class="small">{links.controlsNote}</p>}
+          </>
+        ) : links.noControls && (
+          <p class="no-controls"><strong>No parental controls.</strong> {links.noControls}</p>
+        )}
+      </div>
+      {(links.privacy || links.product) && (
+        <ul class="official" aria-label={`Official ${platformName} links`}>
+          {links.privacy && <li><ExtLink href={links.privacy}>Privacy policy</ExtLink></li>}
+          {links.product && <li><ExtLink href={links.product}>Product page</ExtLink></li>}
+        </ul>
+      )}
+    </div>
+  )}
 </section>
 
 <style>
@@ -56,4 +79,11 @@ const id = slugify(listing.version);
   .know { font-size: 1.0625rem; line-height: 1.65; color: var(--ink-2); }
   .checks-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 18px; }
   .checks-head a { font-weight: 600; padding: 12px 0; }
+  .setup { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .setup-main { flex: 1 1 280px; align-items: flex-start; }
+  .setup :global(.btn) { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 24px; border-radius: var(--radius); background: var(--night); color: #fff; font-weight: 600; text-decoration: none; }
+  .setup :global(.btn:hover) { background: #2a2f38; }
+  .no-controls { background: var(--ground); border-radius: var(--radius); padding: 12px 18px; }
+  .official { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 24px; }
+  .official :global(a) { display: inline-block; padding: 12px 0; font-weight: 600; }
 </style>

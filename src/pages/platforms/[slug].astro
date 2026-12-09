@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ListingSection from '../../components/ListingSection.astro';
 import PlatformPicker from '../../components/PlatformPicker.astro';
 import Faq from '../../components/Faq.astro';
+import ExtLink from '../../components/ExtLink.astro';
 import LawsuitsSection from '../../components/LawsuitsSection.astro';
 import WatchdogSection from '../../components/WatchdogSection.astro';
 import { PLATFORMS, formatDate, slugify } from '../../lib/data';
@@ -43,6 +44,7 @@ const schema = [
       <p class="kicker">Reviewed {formatDate(reviewed)} · Updated monthly</p>
       <h1>Is {platform.name} safe for kids?</h1>
       <p class="lead hero-lead">Made by {platform.company}. Each version is rated on its own against the same LAMP settings, with sources for and against.</p>
+      <p class="official-site"><ExtLink href={platform.website}>Official {platform.name} website</ExtLink></p>
       <PlatformPicker selected={platform.slug} label="Switch platform" />
     </div>
   </section>
@@ -59,7 +61,7 @@ const schema = [
       </ul>
       <p class="eyebrow all-versions">All versions</p>
       <ul>
-        <li><a href="#watchdogs">Platform vs. reviewers</a></li>
+        <li><a href="#watchdogs">Platform Policy &amp; Reviews</a></li>
         <li><a href="#lawsuits">Lawsuits</a></li>
       </ul>
     </nav>
@@ -79,6 +81,7 @@ const schema = [
 </Base>
 
 <style>
+  .official-site :global(a) { display: inline-block; padding: 6px 0; font-weight: 600; color: inherit; }
   .hero { background: var(--night); color: #fff; padding: 36px 0 84px; }
   .hero h1 { color: #fff; }
   .kicker { font: 600 0.8125rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #ffc266; }
