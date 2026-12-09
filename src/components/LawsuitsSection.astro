@@ -23,7 +23,7 @@ const fmt = (d: string) => {
     <p class="eyebrow">Lawsuits · all versions</p>
     <h2 id="lawsuits-title">Lawsuits involving {platformName}</h2>
     <p class="note">These cases cover every version of {platformName} on this page. As of {asOf}.</p>
-    <p class="allegations"><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.</p>
+    <p class="allegations"><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled.</p>
 
     {entry.blocks.map((b) =>
       b.kind === 'h' ? <h3>{b.text}</h3>
