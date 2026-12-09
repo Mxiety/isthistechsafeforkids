@@ -46,7 +46,7 @@ for (const key of ['title', 'description', 'heading']) {
         <h2 id="checks">{fm.labelsHeading ?? 'The four LAMP checks and their labels'}</h2>
         {fm.labelsIntro && <p>{fm.labelsIntro}</p>}
         {CHECK_KEYS.map((k) => (
-          <div class="stack" style="--gap: 8px">
+          <div class={`lamp-card lc-${CHECK_INFO[k].letter.toLowerCase()} stack`} style="--gap: 10px">
             <h3 class="check-head"><span class={`lead-letter ll-${CHECK_INFO[k].letter.toLowerCase()}`}>{CHECK_INFO[k].letter}</span>{CHECK_INFO[k].name.slice(1)}</h3>
             <p class="q">{fm.checks?.[k]?.question ?? CHECK_INFO[k].question}</p>
             {fm.checks?.[k]?.weLookAt && <p><strong>What we look at:</strong> {fm.checks[k].weLookAt}</p>}
@@ -77,7 +77,16 @@ for (const key of ['title', 'description', 'heading']) {
   header .lead { max-width: 760px; color: var(--ink-2); }
   .q { font: 500 1.0625rem/1.5 var(--font-head); color: var(--ink); background: var(--ground); padding: 12px 16px; border-radius: 10px; }
   .body :global(h2:first-child) { margin-top: 0; }
-  .check-head { font-weight: 400; margin-top: 12px; }
+  .check-head { font: 400 clamp(1.5rem, 3vw, 1.875rem)/1.2 var(--font-head); margin: 8px 0 4px; }
+  /* Each LAMP check is a tinted card with a top stripe in its letter color, like the RGB cards on Our Framework. */
+  .lamp-card { border-radius: 16px; padding: 8px 24px 20px; margin-top: 12px; border-top: 6px solid; }
+  .lc-l { background: #fff7dc; border-color: var(--lamp-l); }
+  .lc-a { background: #fdeef9; border-color: var(--lamp-a); }
+  .lc-m { background: #e6f9fd; border-color: var(--lamp-m); }
+  .lc-p { background: #efefef; border-color: var(--lamp-p); }
+  .lamp-card .q { background: #fff; }
+  .lamp-card th, .lamp-card td { border-bottom-color: rgba(16,18,22,.12); }
+  @media (max-width: 600px) { .lamp-card { padding: 6px 16px 16px; margin-inline: -8px; } }
   .lamp-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
   .lamp-strip li { background: var(--ground); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
   .lamp-strip p { margin: 0; }
