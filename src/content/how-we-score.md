@@ -11,7 +11,7 @@
 title: "How We Score Kids' Tech | Is This Tech Safe For Kids"
 
 # Gray text under the Google headline (keep under 155 characters)
-description: "How every platform is rated on the four LAMP checks (Location, Access, Messaging, Parental controls), with additional independent sources for and against."
+description: "How every platform is rated on LAMP settings (Location, Access, Messaging, Parental controls), with additional independent sources for and against."
 
 # Small label above the headline
 eyebrow: "Method"
@@ -20,7 +20,7 @@ eyebrow: "Method"
 heading: "How We Score"
 
 # Sentence under the headline
-lead: "Every version of every tech we've tested so far is rated on the four LAMP checks: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
+lead: "Every version of every tech we've tested so far is rated on LAMP settings: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
 
 # Heading and intro for the LAMP section. The label tables are built
 # from the tracker automatically (set showLabels to false to hide them)
@@ -28,7 +28,7 @@ showLabels: true
 labelsHeading: "The four LAMP checks and their labels"
 labelsIntro: "LAMP is a quick checklist for reviewing any app, game, device or AI tool. Apps, devices and games that let a parent adjust these settings are safer than those that don't. Every version of a platform gets one label for each check."
 
-# The four LAMP checks. "question" is the question parents ask;
+# The LAMP settings. "question" is the question parents ask;
 # "weLookAt" says what we check in each platform's settings.
 checks:
   location:
