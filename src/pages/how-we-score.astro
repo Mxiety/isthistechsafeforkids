@@ -32,8 +32,10 @@ for (const key of ['title', 'description', 'heading']) {
         {CHECK_KEYS.map((k) => (
           <li>
             <LampLetter letter={CHECK_INFO[k].letter} size="lg" />
-            <p class="strip-name">{CHECK_INFO[k].name}</p>
-            <p class="strip-q">{CHECK_INFO[k].question}</p>
+            <div>
+              <p class="strip-name">{CHECK_INFO[k].name}</p>
+              <p class="strip-q">{CHECK_INFO[k].question}</p>
+            </div>
           </li>
         ))}
       </ol>
@@ -79,7 +81,19 @@ for (const key of ['title', 'description', 'heading']) {
   .lamp-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
   .lamp-strip li { background: var(--ground); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
   .lamp-strip p { margin: 0; }
+  .lamp-strip li > div { display: flex; flex-direction: column; gap: 6px; }
   .strip-name { font: 700 1.25rem/1.2 var(--font-head); }
   .strip-q { font-size: 0.9375rem; line-height: 1.5; color: var(--ink-3); }
   .tag-cell { width: 1%; white-space: nowrap; }
+  /* Phones: one letter per row, and each label shows its tag with the description underneath. */
+  @media (max-width: 600px) {
+    .lamp-strip { grid-template-columns: 1fr; }
+    .lamp-strip li { flex-direction: row; align-items: center; gap: 14px; }
+    .table-scroll { overflow: visible; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    thead { display: none; }
+    tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    td { padding: 0; border: 0; }
+    .tag-cell { width: auto; white-space: normal; margin-bottom: 8px; }
+  }
 </style>
