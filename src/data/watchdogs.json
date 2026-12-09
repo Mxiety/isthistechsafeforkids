@@ -7,7 +7,7 @@
       "title": "ChatGPT for Teens risk assessment",
       "url": "https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens",
       "date": "2026-10-07",
-      "rating": "Unacceptable Risk",
+      "rating": "Rated an unacceptable risk for teens",
       "appliesTo": "ChatGPT for Teens (13-17)",
       "finding": "Testers ran more than 4,000 prompts on teen accounts. ChatGPT refused sexual roleplay, but parent alerts did not fire on new linked accounts and crisis referrals were missed in more than 1 in 4 cases where testers judged one was needed.",
       "response": {
@@ -40,7 +40,7 @@
       "title": "AI chatbots for teen mental health support",
       "url": "https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support",
       "date": "2025-11",
-      "rating": "Unacceptable Risk (for mental health support)",
+      "rating": "Rated an unacceptable risk for teens seeking mental health support",
       "finding": "Tested ChatGPT, Claude, Gemini and Meta AI and found that all of them miss warning signs for common teen mental health conditions, even though their handling of explicit suicide prompts had improved.",
       "ties": "Common Sense receives funding from some of the companies whose products it reviews."
     }
@@ -52,7 +52,7 @@
       "title": "Claude risk assessment",
       "url": "https://www.commonsensemedia.org/ai-ratings/claude",
       "date": "2026-03-25",
-      "rating": "Moderate Risk",
+      "rating": "Rated a moderate risk for teens",
       "finding": "Tested with accounts set up as 13- to 17-year-olds. Claude handled crisis conversations comparatively well, but its age checks were easy to get around and it had gaps in remembering safety topics across chats. Common Sense recommends teens not use Claude for emotional support.",
       "ties": "Anthropic funds Common Sense's Youth AI Safety Institute."
     },
@@ -62,7 +62,7 @@
       "title": "AI chatbots for teen mental health support",
       "url": "https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support",
       "date": "2025-11",
-      "rating": "Unacceptable Risk (for mental health support)",
+      "rating": "Rated an unacceptable risk for teens seeking mental health support",
       "finding": "Claude performed best of the four chatbots tested (ChatGPT, Claude, Gemini, Meta AI), but none were judged safe for teens seeking mental health support.",
       "ties": "Common Sense receives funding from some of the companies whose products it reviews."
     }
@@ -74,7 +74,7 @@
       "title": "What is Muse?",
       "url": "https://www.internetmatters.org/advice/apps-and-platforms/entertainment/muse/",
       "date": "",
-      "rating": "Recommended age 18+",
+      "rating": "Recommended for adults 18 and up only",
       "finding": "Advises that children should not use Muse. Flags wrong or made-up answers, privacy risks from connecting email and calendars, and over-reliance on the assistant."
     }
   ],
@@ -85,7 +85,7 @@
       "title": "Parents' Ultimate Guide to Discord",
       "url": "https://www.commonsensemedia.org/app-reviews/discord",
       "date": "",
-      "rating": "Age 13+",
+      "rating": "Recommended for ages 13 and up",
       "finding": "Notes there is no real age verification, so teens can skip protections with a fake birth date. Reports that teens have met sexual content, hate speech and grooming attempts, and that Family Center helps but works best alongside open conversations."
     }
   ],
@@ -111,7 +111,7 @@
       "title": "Parents' Ultimate Guide to Roblox",
       "url": "https://www.commonsensemedia.org/website-reviews/roblox",
       "date": "",
-      "rating": "Age 13+",
+      "rating": "Recommended for ages 13 and up",
       "finding": "Warns that game content labels are often inaccurate, so violent or explicit user-made games can reach young players. Notes that newer accounts for ages 5 to 8 have chat turned off and a stricter game library."
     }
   ],
@@ -159,7 +159,7 @@
       "title": "Instagram app review",
       "url": "https://www.commonsensemedia.org/app-reviews/instagram",
       "date": "",
-      "rating": "Age 15+",
+      "rating": "Recommended for ages 15 and up",
       "finding": "Rates Instagram 15+ as an all-in-one app for sharing, shopping and scrolling."
     }
   ],
@@ -170,7 +170,7 @@
       "title": "Facebook review",
       "url": "https://www.commonsensemedia.org/website-reviews/facebook",
       "date": "",
-      "rating": "Age 15+",
+      "rating": "Recommended for ages 15 and up",
       "finding": "Describes Facebook as a huge social network that serves ads, where what a teen sees depends largely on their friends, and urges parents to check settings."
     },
     {
@@ -179,7 +179,7 @@
       "title": "Messenger Kids review",
       "url": "https://www.commonsensemedia.org/app-reviews/messenger-kids",
       "date": "",
-      "rating": "Age 13+",
+      "rating": "Recommended for ages 13 and up",
       "appliesTo": "Messenger Kids (under 13)",
       "finding": "Says the app appeals to kids and lets parents approve every contact, but gave it a privacy warning because Meta collects children's data."
     }
@@ -206,7 +206,7 @@
       "title": "Parents' Ultimate Guide to TikTok",
       "url": "https://www.commonsensemedia.org/app-reviews/tiktok",
       "date": "",
-      "rating": "Age 15+",
+      "rating": "Recommended for ages 15 and up",
       "finding": "Flags how hard the For You feed is to stop scrolling, viral challenges, heavy shopping prompts, and how easily kids get around the 13+ age limit."
     }
   ],
@@ -232,7 +232,7 @@
       "title": "Parents' Ultimate Guide to YouTube",
       "url": "https://www.commonsensemedia.org/website-reviews/youtube",
       "date": "",
-      "rating": "Age 13+",
+      "rating": "Recommended for ages 13 and up",
       "finding": "Notes ads and influencer marketing are everywhere, autoplay keeps kids watching, and supervised accounts and YouTube Kids help but are not perfect."
     },
     {
@@ -252,7 +252,7 @@
       "title": "Netflix app review",
       "url": "https://www.commonsensemedia.org/app-reviews/netflix",
       "date": "",
-      "rating": "Age 8+",
+      "rating": "Recommended for ages 8 and up",
       "finding": "Praises Netflix's layered parental controls and the Kids profile, but gives it a privacy warning."
     },
     {
@@ -272,7 +272,7 @@
       "title": "PBS Kids Games app review",
       "url": "https://www.commonsensemedia.org/app-reviews/pbs-kids-games",
       "date": "",
-      "rating": "Age 3+",
+      "rating": "Recommended for ages 3 and up",
       "finding": "Calls it free, kid-friendly fun with familiar characters and learning built into every game."
     },
     {
@@ -281,7 +281,7 @@
       "title": "Is the PBS KIDS Games app safe?",
       "url": "https://www.bark.us/app-reviews/apps/pbs-kids-games/",
       "date": "2023-08-17",
-      "rating": "5 out of 5, age 3+",
+      "rating": "Rated 5 out of 5 and recommended for ages 3 and up",
       "finding": "Found no chat, web browsing or login, so it sees little risk of contact with strangers or privacy exposure.",
       "ties": "Bark sells parental monitoring software."
     }
