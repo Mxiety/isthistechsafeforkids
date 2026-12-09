@@ -68,10 +68,10 @@
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "aiSendsMessages": {
-      "note": "Through connectors ChatGPT can write messages as the account holder.",
+      "note": "Through connectors ChatGPT can send messages as the account holder.",
       "source": {
-        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
-        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+        "label": "OpenAI Help: Connected apps in ChatGPT",
+        "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
       }
     },
     "reviewed": "2026-12-06",
@@ -125,10 +125,10 @@
       "parentalControls": "Parents Control Some LAM Settings"
     },
     "aiSendsMessages": {
-      "note": "Through connectors ChatGPT can write messages as the account holder.",
+      "note": "Through connectors ChatGPT can send messages as the account holder.",
       "source": {
-        "label": "PCWorld: Worried about letting AI loose in your Gmail? You should be",
-        "url": "https://www.pcworld.com/article/3256352/worried-about-letting-ai-loose-in-your-gmail-you-should-be.html"
+        "label": "OpenAI Help: Connected apps in ChatGPT",
+        "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
       }
     },
     "reviewed": "2026-12-06",
