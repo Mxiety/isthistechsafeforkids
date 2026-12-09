@@ -62,12 +62,8 @@ const fmt = (d: string) => {
         <div class="item stack" style="--gap: 6px">
           <p class="meta"><strong>{r.org}</strong> · {r.type} · {fmt(r.date)}</p>
           <p class="item-title"><ExtLink href={r.url}>{r.title}</ExtLink></p>
-          {(r.rating || r.appliesTo) && (
-            <p class="tags">
-              {r.rating && <span class="chip">{r.rating}</span>}
-              {r.appliesTo && <span class="covers">Covers: {r.appliesTo}</span>}
-            </p>
-          )}
+          {r.rating && <p class="covers"><strong>Rating:</strong> {r.rating}</p>}
+          {r.appliesTo && <p class="covers">Covers: {r.appliesTo}</p>}
           <p class="item-text">{r.finding}</p>
           {r.response && (
             <div class="response stack" style="--gap: 2px">
@@ -95,8 +91,6 @@ const fmt = (d: string) => {
   .item-text { color: var(--ink-3); font-size: 0.9375rem; }
   .meta { font-size: 0.8125rem; color: var(--muted); }
   .meta strong { color: var(--ink); }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
-  .chip { background: var(--ground); border: 1.5px solid #d6d3cb; border-radius: 999px; padding: 2px 10px; font-weight: 600; font-size: 0.8125rem; }
   .covers { font-size: 0.8125rem; color: var(--muted); }
   .response { border-left: 3px solid var(--link); padding-left: 12px; }
   .ties { font-size: 0.8125rem; color: var(--muted); }

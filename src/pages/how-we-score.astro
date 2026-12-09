@@ -11,14 +11,6 @@ import { Content, frontmatter as fm } from '../content/how-we-score.md';
 import LampLetter from '../components/LampLetter.astro';
 import VerdictChip from '../components/VerdictChip.astro';
 
-const LEGEND = [
-  { tone: 'good', text: 'Safer by default' },
-  { tone: 'mid', text: 'Safer with the right settings' },
-  { tone: 'warn', text: 'Use caution' },
-  { tone: 'bad', text: 'Higher risk' },
-  { tone: 'info', text: "Doesn't apply" },
-  { tone: 'unknown', text: 'Unknown' },
-];
 
 for (const key of ['title', 'description', 'heading']) {
   if (typeof fm[key] !== 'string' || fm[key].trim() === '') {
@@ -45,13 +37,6 @@ for (const key of ['title', 'description', 'heading']) {
           </li>
         ))}
       </ol>
-      <div class="legend stack" style="--gap: 10px">
-        <h3>How to read the labels</h3>
-        <p class="small">Every label below gets the same colored tag you'll see on each platform page.</p>
-        <ul>
-          {LEGEND.map((l) => <li><VerdictChip tone={l.tone} text={l.text} size="sm" /></li>)}
-        </ul>
-      </div>
     </section>
 
     {fm.showLabels !== false && (
@@ -96,7 +81,5 @@ for (const key of ['title', 'description', 'heading']) {
   .lamp-strip p { margin: 0; }
   .strip-name { font: 700 1.25rem/1.2 var(--font-head); }
   .strip-q { font-size: 0.9375rem; line-height: 1.5; color: var(--ink-3); }
-  .legend ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .legend h3 { margin: 0; }
   .tag-cell { width: 1%; white-space: nowrap; }
 </style>
