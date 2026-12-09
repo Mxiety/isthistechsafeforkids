@@ -69,15 +69,15 @@ const schema = [
 
     {platform.listings.map((l) => <ListingSection listing={l} platformName={platform.name} />)}
 
+    <WatchdogSection slug={platform.slug} platformName={platform.name} />
+
+    <LawsuitsSection slug={platform.slug} platformName={platform.name} asOf={monthYear} />
+
     <section class="card stack" style="--gap: 12px" aria-labelledby="faq-title">
       <p class="eyebrow">Common questions</p>
       <h2 id="faq-title">{platform.name}: questions parents ask</h2>
       <Faq items={faqs} />
     </section>
-
-    <WatchdogSection slug={platform.slug} platformName={platform.name} />
-
-    <LawsuitsSection slug={platform.slug} platformName={platform.name} asOf={monthYear} />
   </div>
 </Base>
 
