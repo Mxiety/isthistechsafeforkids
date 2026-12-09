@@ -56,15 +56,21 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 ## Sources and independence
 
-**Is This Tech Safe For Kids** is an independent project which uses research, policy trackers, and a decade of industry knowledge to build a parent and policy maker focused dashboard. All links have been reviewed. Data and research has been vetted by humans, with a Claude used as the AI foundation to build review workflows, automated updates and the website itself. Which was then again, reviewed by humans. Both, humans and AI can make mistakes. All information is meant to be...well, informative and not final, not reccomendation for or against any specific platform.
+**Is This Tech Safe For Kids** is an independent project which uses research, policy trackers, and a decade of industry knowledge to build a parent- and policymaker-focused dashboard.
 
-**Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works. Watchdogs include include the Family Online Safety Institute (FOSI), Common Sense Media, Thorn, government regulators such as Australia's eSafety Commissioner and the European Commission, academic audits, and court records.
+Data and research were collated by humans prior to building the site. The site is a direct result of having too many Excel sheets tracking all kinds of resources, research and references.
 
-**"No Implementation Independent Review Yet."** When a platform announces a policy that no independent group has tested, we say so. Ratings that rest mainly on company documentation say that too.
+Claude is the AI foundation used to build repeatable workflows, automated updates and the website itself.
+
+Which was then again, reviewed by humans. Both, humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
+
+**Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works.
+
+**"No Implementation Independent Review Yet."** We call out cases when there are no independent reviews to count on, yet.
 
 **Company-funded research is labeled.** When a platform pays for a study of its own features, we note it.
 
-**Watchdogs have ties too.** Where a watchdog has a funding or working relationship with a platform it reviews, we note it on that listing. For example, FOSI's members include Discord and Anthropic; Thorn helped Discord build teen protections; Anthropic and the OpenAI Foundation fund Common Sense Media's Youth AI Safety Institute.
+We note cases where watchdogs take funding or have a working relationship with a platform they review. Please note, that does not automatically disqualify that watchdog report as double blind reviews, even with funding, occur across the industry.
 
 **Lawsuits are allegations.** Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.
 
@@ -72,4 +78,4 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 **Who runs this site.** This website is a self-funded project of a Child Advocacy and Policy Master's grad student with over nine years of experience in educational communications, translating research and policy for educator, social worker, health care professional and public audiences. [LinkedIn](https://www.linkedin.com/in/mariashanley16/)
 
-**Corrections.** Spot something wrong or out of date, including a platform disputing a rating? Email [mxiety[dot]marie@gmail[dot]com] with the info and I will do my best to update the page within the month.
+**Corrections.** Spot something wrong or out of date, including a platform disputing a rating? Email mxiety[dot]marie@gmail[dot]com with the info and I will do my best to update the page within the month.
