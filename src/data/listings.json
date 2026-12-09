@@ -214,7 +214,7 @@
       "parentalControls": "No Parent Controls"
     },
     "aiSendsMessages": {
-      "note": "Users choose whether Muse can only read their email or also send it. Meta says Muse asks for approval before sending an email or making a purchase, but it can complete \"low-risk\" tasks without sign-off.",
+      "note": "With email access, Muse can send messages on a user's behalf.",
       "source": {
         "label": "Meta: Introducing Muse",
         "url": "https://about.fb.com/news/2026/09/introducing-muse"
@@ -245,7 +245,7 @@
       "parentalControls": "No Parent Controls"
     },
     "aiSendsMessages": {
-      "note": "Users choose whether Muse can only read their email or also send it. Meta says Muse asks for approval before sending an email or making a purchase, but it can complete \"low-risk\" tasks without sign-off.",
+      "note": "With email access, Muse can send messages on a user's behalf.",
       "source": {
         "label": "Meta: Introducing Muse",
         "url": "https://about.fb.com/news/2026/09/introducing-muse"
