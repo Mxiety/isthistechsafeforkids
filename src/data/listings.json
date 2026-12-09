@@ -276,7 +276,7 @@
     },
     "reviewed": "2026-12-06",
     "links": {
-      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
       "parentalControls": "https://www.xbox.com/en-US/family-hub"
     }
   },
@@ -300,7 +300,7 @@
     },
     "reviewed": "2026-12-06",
     "links": {
-      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
       "parentalControls": "https://support.xbox.com/en-US/help/games-apps/cloud-gaming/cloud-gaming-parental-controls"
     }
   },
@@ -324,7 +324,7 @@
     },
     "reviewed": "2026-12-06",
     "links": {
-      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
       "parentalControls": "https://www.xbox.com/en-US/apps/family-settings-app"
     }
   },
@@ -349,7 +349,7 @@
     "reviewed": "2026-12-06",
     "links": {
       "product": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
-      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
       "parentalControls": "https://www.minecraft.net/en-us/article/parental-controls"
     }
   },
@@ -374,7 +374,7 @@
     "reviewed": "2026-12-06",
     "links": {
       "product": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
-      "privacy": "https://privacy.microsoft.com/en-us/privacystatement",
+      "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
       "parentalControls": "https://www.minecraft.net/en-us/article/parental-controls"
     }
   },
@@ -732,7 +732,7 @@
     },
     "reviewed": "2026-12-06",
     "links": {
-      "privacy": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en",
+      "privacy": "https://www.tiktok.com/legal/page/global/childrens-privacy-policy/en",
       "parentalControls": "https://www.tiktok.com/safety/en/tools-and-guides/guardians-guide"
     }
   },
@@ -851,7 +851,7 @@
     },
     "reviewed": "2026-12-06",
     "links": {
-      "product": "https://pbskids.org/apps/pbs-kids-games",
+      "product": "https://pbskids.org/apps/play-pbs-kids-games",
       "privacy": "https://pbskids.org/privacy",
       "noControls": "Use your phone or tablet's controls for time limits."
     }
@@ -1074,7 +1074,7 @@
       }
     },
     "links": {
-      "product": "https://support.google.com/youtubekids/answer/6172313",
+      "product": "https://support.google.com/youtubekids/answer/6130561",
       "privacy": "https://kids.youtube.com/t/privacynotice",
       "parentalControls": "https://support.google.com/youtubekids/answer/6172308"
     }
