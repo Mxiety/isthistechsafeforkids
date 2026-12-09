@@ -25,7 +25,7 @@ lead: "Every version of every tech we've tested so far is rated on LAMP settings
 # Heading and intro for the LAMP section. The label tables are built
 # from the tracker automatically (set showLabels to false to hide them)
 showLabels: true
-labelsHeading: "How We Review LAMP Settings"
+labelsHeading: "The four LAMP checks and their labels"
 labelsIntro: "LAMP is a quick checklist for reviewing any app, game, device or AI tool. Apps, devices and games that let a parent adjust these settings are safer than those that don't. Every version of a platform gets one label for each check."
 
 # The LAMP settings. "question" is the question parents ask;

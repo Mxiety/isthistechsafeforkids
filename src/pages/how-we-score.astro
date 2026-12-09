@@ -43,7 +43,7 @@ for (const key of ['title', 'description', 'heading']) {
 
     {fm.showLabels !== false && (
       <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
-        <h2 id="checks">{fm.labelsHeading ?? 'How We Review LAMP Settings'}</h2>
+        <h2 id="checks">{fm.labelsHeading ?? 'The four LAMP checks and their labels'}</h2>
         {fm.labelsIntro && <p>{fm.labelsIntro}</p>}
         {CHECK_KEYS.map((k) => (
           <div class={`lamp-card lc-${CHECK_INFO[k].letter.toLowerCase()} stack`} style="--gap: 10px">
