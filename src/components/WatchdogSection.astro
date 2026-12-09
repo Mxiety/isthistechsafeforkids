@@ -62,7 +62,7 @@ const fmt = (d: string) => {
         <div class="item stack" style="--gap: 6px">
           <p class="meta"><strong>{r.org}</strong> · {r.type} · {fmt(r.date)}</p>
           <p class="item-title"><ExtLink href={r.url}>{r.title}</ExtLink></p>
-          {r.rating && <p class="covers"><strong>Rating:</strong> {r.rating}</p>}
+          {r.rating && <p class="covers"><strong>Summary:</strong> {r.rating}</p>}
           {r.appliesTo && <p class="covers">Covers: {r.appliesTo}</p>}
           <p class="item-text">{r.finding}</p>
           {r.response && (
