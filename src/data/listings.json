@@ -157,7 +157,7 @@
       "parentalControls": "No Parent Controls"
     },
     "aiSendsMessages": {
-      "note": "Through connectors and explicit permission, Claude can send messages as an account holder. This can be disabled.",
+      "note": "Through connectors and explicit permission, Claude can send messages on a user's behalf.",
       "source": {
         "label": "Claude Help Center: Use Google Workspace connectors",
         "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
