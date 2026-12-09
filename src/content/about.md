@@ -30,8 +30,6 @@ Data and research were collated by humans prior to building the site. The site i
 
 Data and research have been vetted by humans. Claude is the AI foundation used to check for spelling and grammar, build repeatable workflows, automated updates, design and develop the website itself, which was then reviewed again by humans.
 
-The site's code is open source, so anyone can see how it works.
-
 ## Find out more
 
 - About the Developer: [LinkedIn](https://www.linkedin.com/in/mariashanley16/)
