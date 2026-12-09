@@ -11,10 +11,7 @@ for (const key of ['title', 'description', 'heading']) {
     throw new Error(`src/content/rgb-lamp.md: the "${key}" setting at the top is missing or empty`);
   }
 }
-// Section headings start with a letter circle (R, G, B); show them as "R: Relationships" in the list.
-const toc = getHeadings()
-  .filter((h) => h.depth === 2 && h.slug !== 'footnote-label')
-  .map((h) => ({ ...h, text: h.text.replace(/^([RGB])\s+/, '$1: ') }));
+const toc = getHeadings().filter((h) => h.depth === 2 && h.slug !== 'footnote-label');
 ---
 <Base title={fm.title} description={fm.description} current="rgb-lamp">
   <section class="hero">
@@ -50,7 +47,7 @@ const toc = getHeadings()
   .toc li { padding: 6px 0; }
   article { flex: 999 1 560px; min-width: 0; max-width: none; }
   article :global(h2) { scroll-margin-top: 16px; }
-  article :global(h2:has(.lamp-letter)), article :global(h3:has(.lamp-letter)) { display: flex; align-items: center; gap: 12px; }
+  article :global(h2:has(.lead-letter)), article :global(h3:has(.lead-letter)) { font-weight: 400; }
   article :global(.rgb-card) { border-radius: 16px; padding: 4px 24px 20px; margin: 28px 0; border-top: 6px solid; }
   article :global(.rgb-card > h2:first-child) { margin-top: 20px; }
   article :global(.rgb-r) { background: var(--rgb-r-bg); border-color: var(--rgb-r); }

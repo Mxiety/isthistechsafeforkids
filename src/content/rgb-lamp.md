@@ -43,7 +43,7 @@ LAMP is the light you shine on a specific app before your child uses it.
 
 <div class="rgb-card rgb-r">
 
-## <span class="lamp-letter lamp-r">R</span> Relationships
+## <span class="lead-letter ll-r">R</span>elationships
 
 > Curiosity about a child's interests builds trust.
 
@@ -55,11 +55,11 @@ Online, that openness is under strain. In Thorn's 2025 survey of young people, m
 
 <div class="rgb-card rgb-g">
 
-## <span class="lamp-letter lamp-g">G</span> Guidelines (LAMP)
+## <span class="lead-letter ll-g">G</span>uidelines (LAMP)
 
 Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.
 
-### <span class="lamp-letter lamp-l">L</span> Location
+### <span class="lead-letter ll-l">L</span>ocation
 
 > If the app requests location services, are they necessary? Who else will be able to see where your kid is?
 
@@ -67,7 +67,7 @@ US law has treated a child's geolocation as protected personal information since
 
 **What we check:** whether other people can see where a child is. Labels: Shares Where You Are by Default, Not Shared by Default, or Location Sharing In Parent Settings.
 
-### <span class="lamp-letter lamp-a">A</span> Access
+### <span class="lead-letter ll-a">A</span>ccess
 
 > Who will have access to your child through the tech? Will your account connect to theirs, use a shared email, share passwords?
 
@@ -75,7 +75,7 @@ Under COPPA, apps and sites must get verifiable parental consent before collecti
 
 **What we check:** who can find a child and whether accounts and settings go through a parent. Labels: Anyone Can Find You, Can Make Account Without Parent, Can Change Settings Without Parent, All Settings Go Through Parent, Adult Controlled, or No Account Needed.
 
-### <span class="lamp-letter lamp-m">M</span> Messaging
+### <span class="lead-letter ll-m">M</span>essaging
 
 > Review who can speak with, message or interact with your child through the service.
 
@@ -83,7 +83,7 @@ Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberT
 
 **What we check:** who can message a child under default settings. Labels: Anyone Can Message You By Default, You Decide Who Messages You, Parents Review For Messaging Available, No Private Messaging, or No Messaging.
 
-### <span class="lamp-letter lamp-p">P</span> Parental controls
+### <span class="lead-letter ll-p">P</span>arental controls
 
 > Safe apps will always let a parent change settings for a child's safety.
 
@@ -95,7 +95,7 @@ Controls matter, but they are tools, not a substitute for involvement. The Ameri
 
 <div class="rgb-card rgb-b">
 
-## <span class="lamp-letter lamp-b">B</span> Biases
+## <span class="lead-letter ll-b">B</span>iases
 
 > Knowing what a child (and your family) is drawn to is knowing where you are vulnerable.
 

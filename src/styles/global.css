@@ -118,3 +118,8 @@ details.faq > div { padding-top: 8px; color: var(--ink-3); max-width: 72ch; }
 .lamp-r { background: var(--rgb-r); }
 .lamp-g { background: var(--rgb-g); }
 .lamp-b { background: var(--rgb-b); color: #fff; }
+
+/* Section headings on the Our Framework page: a bold colored first letter, the rest regular. */
+.lead-letter { font-weight: 700; }
+.ll-r { color: #d42a2a; } .ll-g { color: #178a42; } .ll-b { color: #2a5fd6; }
+.ll-l { color: #946e00; } .ll-a { color: #c2189a; } .ll-m { color: #047f99; } .ll-p { color: #101216; }
