@@ -41,7 +41,9 @@ RGB serves as a reminder of what to focus on when it comes to tech, no matter th
 
 LAMP is the light you shine on a specific app before your child uses it.
 
-## R: Relationships
+<div class="rgb-card rgb-r">
+
+## <span class="lead-letter ll-r">R</span>elationships
 
 > Curiosity about a child's interests builds trust.
 
@@ -49,11 +51,15 @@ Parents usually learn what's happening in a child's life because the child tells
 
 Online, that openness is under strain. In Thorn's 2025 survey of young people, more than one in four minors said they had an online sexual interaction.[^thorn] Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.[^ucf]
 
-## G: Guidelines (LAMP)
+</div>
+
+<div class="rgb-card rgb-g">
+
+## <span class="lead-letter ll-g">G</span>uidelines (LAMP)
 
 Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.
 
-### L: Location
+### <span class="lead-letter ll-l">L</span>ocation
 
 > If the app requests location services, are they necessary? Who else will be able to see where your kid is?
 
@@ -61,7 +67,7 @@ US law has treated a child's geolocation as protected personal information since
 
 **What we check:** whether other people can see where a child is. Labels: Shares Where You Are by Default, Not Shared by Default, or Location Sharing In Parent Settings.
 
-### A: Access
+### <span class="lead-letter ll-a">A</span>ccess
 
 > Who will have access to your child through the tech? Will your account connect to theirs, use a shared email, share passwords?
 
@@ -69,7 +75,7 @@ Under COPPA, apps and sites must get verifiable parental consent before collecti
 
 **What we check:** who can find a child and whether accounts and settings go through a parent. Labels: Anyone Can Find You, Can Make Account Without Parent, Can Change Settings Without Parent, All Settings Go Through Parent, Adult Controlled, or No Account Needed.
 
-### M: Messaging
+### <span class="lead-letter ll-m">M</span>essaging
 
 > Review who can speak with, message or interact with your child through the service.
 
@@ -77,7 +83,7 @@ Messaging is where many of the most serious harms start. In 2025, NCMEC's CyberT
 
 **What we check:** who can message a child under default settings. Labels: Anyone Can Message You By Default, You Decide Who Messages You, Parents Review For Messaging Available, No Private Messaging, or No Messaging.
 
-### P: Parental controls
+### <span class="lead-letter ll-p">P</span>arental controls
 
 > Safe apps will always let a parent change settings for a child's safety.
 
@@ -85,11 +91,17 @@ Controls matter, but they are tools, not a substitute for involvement. The Ameri
 
 **What we check:** how many of the Location, Access and Messaging settings a parent controls. Labels: Parents Control All LAM Settings, Parents Control Some LAM Settings, No Parent Controls, Adult Controlled, or Not Applicable.
 
-## B: Biases
+</div>
+
+<div class="rgb-card rgb-b">
+
+## <span class="lead-letter ll-b">B</span>iases
 
 > Knowing what a child (and your family) is drawn to is knowing where you are vulnerable.
 
 Platforms learn what holds a child's attention, and so do people who want to exploit it. When the Center for Countering Digital Hate set up TikTok accounts as 13-year-olds who paused on body image and mental health videos, the app recommended suicide content within 2.6 minutes and eating disorder content within 8 minutes. Accounts with "loseweight" in the username were shown three times as many harmful videos and 12 times as many self-harm videos.[^ccdh] The APA's health advisory also calls out algorithms that push young people toward harmful content.[^apa] The same holds for a child's favorite show: a search for a popular children's character can surface videos no one has reviewed.
+
+</div>
 
 ## C: Content
 

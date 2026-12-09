@@ -47,6 +47,14 @@ const toc = getHeadings().filter((h) => h.depth === 2 && h.slug !== 'footnote-la
   .toc li { padding: 6px 0; }
   article { flex: 999 1 560px; min-width: 0; max-width: none; }
   article :global(h2) { scroll-margin-top: 16px; }
+  article :global(h2:has(.lead-letter)), article :global(h3:has(.lead-letter)) { font-weight: 400; }
+  article :global(.rgb-card) { border-radius: 16px; padding: 4px 24px 20px; margin: 28px 0; border-top: 6px solid; }
+  article :global(.rgb-card > h2:first-child) { margin-top: 20px; }
+  article :global(.rgb-r) { background: var(--rgb-r-bg); border-color: var(--rgb-r); }
+  article :global(.rgb-g) { background: var(--rgb-g-bg); border-color: var(--rgb-g); }
+  article :global(.rgb-b) { background: var(--rgb-b-bg); border-color: var(--rgb-b); }
+  article :global(.rgb-card blockquote) { background: #fff; }
+  @media (max-width: 600px) { article :global(.rgb-card) { padding: 4px 16px 16px; margin-inline: -8px; } }
   article :global(blockquote) {
     font: 500 1.125rem/1.5 var(--font-head); color: var(--ink); border-left: 0; background: var(--ground);
     padding: 14px 18px; border-radius: 10px; margin: 0 0 16px;

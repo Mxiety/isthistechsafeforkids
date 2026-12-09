@@ -14,6 +14,16 @@
   --red-letter: #c62f2f;
   --blue-letter: #2f5fd0;
 
+  /* LAMP letters use the in-between colors of the RGB logo (where its circles overlap). */
+  --lamp-l: #e0a800;   /* dark yellow (red + green) */
+  --lamp-a: #f03fc6;   /* magenta (red + blue) */
+  --lamp-m: #1ec8e8;   /* cyan (green + blue) */
+  --lamp-p: #101216;   /* black circle, white letter */
+  /* RGB colors, matching the logo */
+  --rgb-r: #ff3b3b; --rgb-r-bg: #fff0f0;
+  --rgb-g: #2bd96b; --rgb-g-bg: #ecfbf2;
+  --rgb-b: #3b7bff; --rgb-b-bg: #eef3ff;
+
   --safe-fg: #14603a; --safe-bg: #e3f2e8;
   --caution-fg: #7a4100; --caution-bg: #fdefd8;
   --notrec-fg: #a3241c; --notrec-bg: #fbe6e4;
@@ -85,7 +95,7 @@ p { margin: 0; }
 table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
 th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { border-bottom: 2px solid var(--ink); font-weight: 600; }
-.table-scroll { overflow-x: auto; }
+.table-scroll { overflow-x: auto; position: relative; } /* relative keeps hidden "opens in a new tab" text inside the scroll box */
 
 details.faq { border-top: 1px solid var(--line); padding: 14px 0; }
 details.faq summary {
@@ -93,3 +103,23 @@ details.faq summary {
   min-height: 44px; display: list-item; padding-top: 10px;
 }
 details.faq > div { padding-top: 8px; color: var(--ink-3); max-width: 72ch; }
+
+/* Letter circles for the LAMP and RGB framework, used on every page. */
+.lamp-letter {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 40px; height: 40px; border-radius: 50%; color: #101216;
+  font: 700 1.25rem/1 var(--font-head); border: 2px solid transparent;
+}
+.lamp-letter.lg { width: 64px; height: 64px; font-size: 2rem; }
+.lamp-l { background: var(--lamp-l); }
+.lamp-a { background: var(--lamp-a); }
+.lamp-m { background: var(--lamp-m); }
+.lamp-p { background: var(--lamp-p); color: #fff; }
+.lamp-r { background: var(--rgb-r); }
+.lamp-g { background: var(--rgb-g); }
+.lamp-b { background: var(--rgb-b); color: #fff; }
+
+/* Section headings on the Our Framework page: a bold colored first letter, the rest regular. */
+.lead-letter { font-weight: 700; }
+.ll-r { color: #d42a2a; } .ll-g { color: #178a42; } .ll-b { color: #2a5fd6; }
+.ll-l { color: #946e00; } .ll-a { color: #c2189a; } .ll-m { color: #047f99; } .ll-p { color: #101216; }
