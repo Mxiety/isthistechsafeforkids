@@ -15,10 +15,10 @@
   --blue-letter: #2f5fd0;
 
   /* LAMP letters use the in-between colors of the RGB logo (where its circles overlap). */
-  --lamp-l: #ffffff;   /* white (all three) */
+  --lamp-l: #e0a800;   /* dark yellow (red + green) */
   --lamp-a: #f03fc6;   /* magenta (red + blue) */
   --lamp-m: #1ec8e8;   /* cyan (green + blue) */
-  --lamp-p: #e0a800;   /* dark yellow (red + green) */
+  --lamp-p: #101216;   /* black circle, white letter */
   /* RGB colors, matching the logo */
   --rgb-r: #ff3b3b; --rgb-r-bg: #fff0f0;
   --rgb-g: #2bd96b; --rgb-g-bg: #ecfbf2;
@@ -111,10 +111,10 @@ details.faq > div { padding-top: 8px; color: var(--ink-3); max-width: 72ch; }
   font: 700 1.25rem/1 var(--font-head); border: 2px solid transparent;
 }
 .lamp-letter.lg { width: 64px; height: 64px; font-size: 2rem; }
-.lamp-l { background: var(--lamp-l); border-color: #101216; }
+.lamp-l { background: var(--lamp-l); }
 .lamp-a { background: var(--lamp-a); }
 .lamp-m { background: var(--lamp-m); }
-.lamp-p { background: var(--lamp-p); }
+.lamp-p { background: var(--lamp-p); color: #fff; }
 .lamp-r { background: var(--rgb-r); }
 .lamp-g { background: var(--rgb-g); }
 .lamp-b { background: var(--rgb-b); color: #fff; }
