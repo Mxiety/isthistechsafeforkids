@@ -30,7 +30,7 @@ const tone = label?.tone ?? 'unknown';
   {label && <p class="meaning">{label.meaning}</p>}
   {controls?.parentalControls ? (
     <div class="controls">
-      <p><ExtLink href={controls.parentalControls}>Set up parental controls now</ExtLink></p>
+      <p><ExtLink href={controls.parentalControls}>Review Parental Controls Now</ExtLink></p>
       {controls.controlsNote && <p class="controls-note">{controls.controlsNote}</p>}
     </div>
   ) : controls?.noControls && (
