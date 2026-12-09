@@ -157,7 +157,7 @@
       "parentalControls": "No Parent Controls"
     },
     "aiSendsMessages": {
-      "note": "With Gmail, Slack or other connectors added, Claude can send emails and messages as the account holder. By default it asks for approval before each action, but users can turn that off.",
+      "note": "Through connectors and explicit permission, Claude can send messages as an account holder. This can be disabled.",
       "source": {
         "label": "Claude Help Center: Use Google Workspace connectors",
         "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
