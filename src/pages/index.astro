@@ -73,6 +73,10 @@ const description = `Independent safety ratings for the apps, games and AI tools
         <p class="eyebrow">How it works</p>
         <h2 id="how-title">LAMP settings, both sides, every source linked</h2>
         <p>Every listing is rated on the same LAMP settings from the RGB LAMP framework. Next to each platform's own policy, you'll find what independent testers, regulators and courts found, with a link to every source.</p>
+        <div class="how-links">
+          <a class="btn" href="/rgb-lamp/">The research behind RGB LAMP</a>
+          <a class="btn btn-quiet" href="/how-we-score/">How We Score</a>
+        </div>
       </div>
       <ul class="how-lamp" aria-label="LAMP settings">
         <li><LampLetter letter="L" size="lg" /><span>Location</span></li>
@@ -80,10 +84,6 @@ const description = `Independent safety ratings for the apps, games and AI tools
         <li><LampLetter letter="M" size="lg" /><span>Messaging</span></li>
         <li><LampLetter letter="P" size="lg" /><span>Parental controls</span></li>
       </ul>
-      <div class="how-links">
-        <a class="btn" href="/rgb-lamp/">The research behind RGB LAMP</a>
-        <a class="btn btn-quiet" href="/how-we-score/">How We Score</a>
-      </div>
     </section>
 
     <section class="card stack" style="--gap: 12px" aria-labelledby="faq-title">
@@ -106,10 +106,9 @@ const description = `Independent safety ratings for the apps, games and AI tools
   .count { font-size: 0.875rem; color: #aeb3bc; flex: 1 1 260px; max-width: 460px; }
   .content { margin-top: 48px; display: flex; flex-direction: column; gap: 48px; }
   .how { display: flex; flex-direction: column; gap: 24px; }
-  .how > div { max-width: 720px; }
   .how-lamp { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
   .how-lamp li { display: flex; align-items: center; gap: 12px; background: var(--ground); border-radius: var(--radius); padding: 12px; font: 600 1.0625rem/1.2 var(--font-head); }
-  .how-links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .how-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
   .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 24px; border-radius: var(--radius); background: var(--night); color: #fff; font-weight: 600; text-decoration: none; }
   .btn:hover { background: #2a2f38; }
   .btn-quiet { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
