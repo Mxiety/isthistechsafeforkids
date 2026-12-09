@@ -20,10 +20,12 @@ const fmt = (d: string) => {
 ---
 {entry && (
   <section id="lawsuits" class="card stack lawsuits" style="--gap: 18px" aria-labelledby="lawsuits-title">
-    <p class="eyebrow">Lawsuits · all versions</p>
+    <div class="top-row">
+      <p class="eyebrow">Lawsuits</p>
+      <p class="allegations"><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled.</p>
+    </div>
     <h2 id="lawsuits-title">Lawsuits involving {platformName}</h2>
     <p class="note">These cases cover every version of {platformName} on this page. As of {asOf}.</p>
-    <p class="allegations"><strong>Lawsuits are allegations.</strong> Claims in a lawsuit are not findings unless a court or jury has ruled.</p>
 
     {entry.blocks.map((b) =>
       b.kind === 'h' ? <h3>{b.text}</h3>
@@ -67,7 +69,9 @@ const fmt = (d: string) => {
   .lawsuits ul { margin: 0; padding-left: 24px; }
   .lawsuits li { margin-bottom: 6px; }
   .lawsuits p { margin: 0; }
-  .allegations { background: var(--ground); border-radius: var(--radius); padding: 12px 18px; }
+  .top-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+  .allegations { color: var(--ink-3); font-size: 0.875rem; }
+  .allegations strong { font-weight: 600; }
   .note { color: var(--ink-3); font-size: 0.9375rem; }
   .version-note { border-left: 3px solid #d6d3cb; padding-left: 12px; display: flex; flex-direction: column; gap: 6px; }
 </style>
