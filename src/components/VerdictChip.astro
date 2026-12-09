@@ -25,9 +25,9 @@ const { tone, text, size = 'md' } = Astro.props;
 <style>
   .chip {
     display: inline-flex; align-items: center; gap: 6px;
-    font: 600 0.875rem/1.25 var(--font-body); padding: 8px 12px; border-radius: 999px;
+    font: 600 0.875rem/1.25 var(--font-body); padding: 6px 12px; border-radius: var(--radius-pill);
   }
-  .chip.sm { font-size: 0.8125rem; padding: 6px 10px; }
+  .chip.sm { font-size: 0.8125rem; padding: 6px 12px; }
   .chip svg { flex: none; }
   .good { color: var(--safe-fg); background: var(--safe-bg); }
   .mid { color: var(--partial-fg); background: var(--partial-bg); }

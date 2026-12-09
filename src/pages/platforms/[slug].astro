@@ -39,7 +39,7 @@ const schema = [
 ---
 <Base title={title} description={description} schema={schema} current="platforms">
   <section class="hero">
-    <div class="wrap stack" style="--gap: 20px">
+    <div class="wrap stack" style="--gap: 18px">
       <p class="kicker">Reviewed {formatDate(reviewed)} · Updated monthly</p>
       <h1>Is {platform.name} safe for kids?</h1>
       <p class="lead hero-lead">Made by {platform.company}. Each version is rated on its own against the same LAMP settings, with sources for and against.</p>
@@ -56,8 +56,11 @@ const schema = [
             <a href={`#${slugify(l.version)}`}>{l.version}</a>
           </li>
         ))}
-        <li class="jump"><a href="#watchdogs">Platform vs. reviewers (all versions)</a></li>
-        <li class="jump"><a href="#lawsuits">Lawsuits (all versions)</a></li>
+      </ul>
+      <p class="eyebrow all-versions">All versions</p>
+      <ul>
+        <li><a href="#watchdogs">Platform vs. reviewers</a></li>
+        <li><a href="#lawsuits">Lawsuits</a></li>
       </ul>
     </nav>
 
@@ -76,17 +79,17 @@ const schema = [
 </Base>
 
 <style>
-  .hero { background: var(--night); color: #fff; padding: 40px 0 88px; }
+  .hero { background: var(--night); color: #fff; padding: 36px 0 84px; }
   .hero h1 { color: #fff; }
   .kicker { font: 600 0.8125rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #ffc266; }
   .hero-lead { color: #c9cdd4; max-width: 720px; }
-  .content { margin-top: -56px; display: flex; flex-direction: column; gap: 48px; }
-  .versions ul { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .content { margin-top: -60px; display: flex; flex-direction: column; gap: 48px; }
+  .versions ul { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
   .versions li {
-    display: flex; align-items: center; gap: 10px; border: 1.5px solid #d6d3cb; border-radius: 999px;
-    padding: 6px 8px 6px 16px; min-height: 44px;
+    display: flex; align-items: center; gap: 12px; border: 1.5px solid #d6d3cb; border-radius: var(--radius-pill);
+    padding: 6px 18px; min-height: 44px;
   }
   .versions a { font-weight: 500; color: var(--ink); text-decoration: none; }
   .versions a:hover { text-decoration: underline; }
-  .versions li.jump { border-style: dashed; }
+  .all-versions { margin-top: 18px; }
 </style>

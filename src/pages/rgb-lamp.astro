@@ -15,7 +15,7 @@ const toc = getHeadings().filter((h) => h.depth === 2 && h.slug !== 'footnote-la
 ---
 <Base title={fm.title} description={fm.description} current="rgb-lamp">
   <section class="hero">
-    <div class="wrap stack" style="--gap: 14px">
+    <div class="wrap stack" style="--gap: 12px">
       {fm.eyebrow && <p class="kicker">{fm.eyebrow}</p>}
       <h1>{fm.heading}</h1>
       {fm.subheading && <p class="sub">{fm.subheading}</p>}
@@ -37,33 +37,33 @@ const toc = getHeadings().filter((h) => h.depth === 2 && h.slug !== 'footnote-la
 </Base>
 
 <style>
-  .hero { background: var(--night); color: #fff; padding: 40px 0 88px; }
+  .hero { background: var(--night); color: #fff; padding: 36px 0 84px; }
   .hero h1 { color: #fff; max-width: 860px; }
   .kicker { font: 600 0.8125rem/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #ffc266; }
   .sub { font: 600 clamp(1.25rem, 2.6vw, 1.75rem)/1.25 var(--font-head); color: #c9cdd4; max-width: 860px; }
-  .layout { margin-top: -56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+  .layout { margin-top: -60px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
   .toc { flex: 1 1 220px; max-width: 280px; }
-  .toc ol { margin: 10px 0 0; padding-left: 20px; }
+  .toc ol { margin: 12px 0 0; padding-left: 18px; }
   .toc li { padding: 6px 0; }
   article { flex: 999 1 560px; min-width: 0; max-width: none; }
-  article :global(h2) { scroll-margin-top: 16px; }
+  article :global(h2) { scroll-margin-top: 18px; }
   article :global(h2:has(.lead-letter)), article :global(h3:has(.lead-letter)) { font-weight: 400; }
-  article :global(.rgb-card) { border-radius: 16px; padding: 4px 24px 20px; margin: 28px 0; border-top: 6px solid; }
-  article :global(.rgb-card > h2:first-child) { margin-top: 20px; }
+  article :global(.rgb-card) { border-radius: var(--radius); padding: 6px 24px 18px; margin: 30px 0; border-top: 6px solid; }
+  article :global(.rgb-card > h2:first-child) { margin-top: 18px; }
   article :global(.rgb-r) { background: var(--rgb-r-bg); border-color: var(--rgb-r); }
   article :global(.rgb-g) { background: var(--rgb-g-bg); border-color: var(--rgb-g); }
   article :global(.rgb-b) { background: var(--rgb-b-bg); border-color: var(--rgb-b); }
   article :global(.rgb-card blockquote) { background: #fff; }
-  @media (max-width: 600px) { article :global(.rgb-card) { padding: 4px 16px 16px; margin-inline: -8px; } }
+  @media (max-width: 600px) { article :global(.rgb-card) { padding: 6px 18px 18px; margin-inline: -6px; } }
   article :global(blockquote) {
     font: 500 1.125rem/1.5 var(--font-head); color: var(--ink); border-left: 0; background: var(--ground);
-    padding: 14px 18px; border-radius: 10px; margin: 0 0 16px;
+    padding: 12px 18px; border-radius: var(--radius); margin: 0 0 18px;
   }
   article :global(blockquote p) { margin: 0; }
   article :global(sup) { font-size: 0.7em; line-height: 0; }
-  article :global(sup a) { text-decoration: none; padding: 0 2px; }
+  article :global(sup a) { text-decoration: none; padding: 0 6px; }
   article :global(.footnotes) { font-size: 0.875rem; color: var(--ink-3); margin-top: 0; }
-  article :global(.footnotes ol) { padding-left: 22px; }
-  article :global(.footnotes li) { margin-bottom: 10px; scroll-margin-top: 16px; word-break: break-word; }
+  article :global(.footnotes ol) { padding-left: 24px; }
+  article :global(.footnotes li) { margin-bottom: 12px; scroll-margin-top: 18px; word-break: break-word; }
   article :global(.footnotes li p) { margin: 0; }
 </style>

@@ -20,13 +20,13 @@ for (const key of ['title', 'description', 'heading']) {
 ---
 <Base title={fm.title} description={fm.description} current="how-we-score">
   <div class="wrap page">
-    <header class="stack" style="--gap: 16px">
+    <header class="stack" style="--gap: 18px">
       {fm.eyebrow && <p class="eyebrow">{fm.eyebrow}</p>}
       <h1>{fm.heading}</h1>
       {fm.lead && <p class="lead">{fm.lead}</p>}
     </header>
 
-    <section class="card stack" style="--gap: 20px" aria-labelledby="glance">
+    <section class="card stack" style="--gap: 18px" aria-labelledby="glance">
       <h2 id="glance">LAMP at a glance</h2>
       <ol class="lamp-strip">
         {CHECK_KEYS.map((k) => (
@@ -42,11 +42,11 @@ for (const key of ['title', 'description', 'heading']) {
     </section>
 
     {fm.showLabels !== false && (
-      <section class="card stack" style="--gap: 16px" aria-labelledby="checks">
+      <section class="card stack" style="--gap: 18px" aria-labelledby="checks">
         <h2 id="checks">{fm.labelsHeading ?? 'The four LAMP checks and their labels'}</h2>
         {fm.labelsIntro && <p>{fm.labelsIntro}</p>}
         {CHECK_KEYS.map((k) => (
-          <div class={`lamp-card lc-${CHECK_INFO[k].letter.toLowerCase()} stack`} style="--gap: 10px">
+          <div class={`lamp-card lc-${CHECK_INFO[k].letter.toLowerCase()} stack`} style="--gap: 12px">
             <h3 class="check-head"><span class={`lead-letter ll-${CHECK_INFO[k].letter.toLowerCase()}`}>{CHECK_INFO[k].letter}</span>{CHECK_INFO[k].name.slice(1)}</h3>
             <p class="q">{fm.checks?.[k]?.question ?? CHECK_INFO[k].question}</p>
             {fm.checks?.[k]?.weLookAt && <p><strong>What we look at:</strong> {fm.checks[k].weLookAt}</p>}
@@ -73,22 +73,24 @@ for (const key of ['title', 'description', 'heading']) {
 </Base>
 
 <style>
-  .page { display: flex; flex-direction: column; gap: 32px; padding-top: 40px; }
+  .page { display: flex; flex-direction: column; gap: 30px; padding-top: 36px; }
   header .lead { max-width: 760px; color: var(--ink-2); }
-  .q { font: 500 1.0625rem/1.5 var(--font-head); color: var(--ink); background: var(--ground); padding: 12px 16px; border-radius: 10px; }
+  .q { font: 500 1.0625rem/1.5 var(--font-head); color: var(--ink); background: var(--ground); padding: 12px 18px; border-radius: var(--radius); }
+  /* Card matches the width of the cards above; text inside keeps a readable line length. */
+  .body { max-width: none; }
   .body :global(h2:first-child) { margin-top: 0; }
-  .check-head { font: 400 clamp(1.5rem, 3vw, 1.875rem)/1.2 var(--font-head); margin: 8px 0 4px; }
+  .check-head { font: 400 clamp(1.5rem, 3vw, 1.875rem)/1.2 var(--font-head); margin: 6px 0 6px; }
   /* Each LAMP check is a tinted card with a top stripe in its letter color, like the RGB cards on Our Framework. */
-  .lamp-card { border-radius: 16px; padding: 8px 24px 20px; margin-top: 12px; border-top: 6px solid; }
+  .lamp-card { border-radius: var(--radius); padding: 6px 24px 18px; margin-top: 12px; border-top: 6px solid; }
   .lc-l { background: #fffcf0; border-color: var(--lamp-l); }
   .lc-a { background: #fdeef9; border-color: var(--lamp-a); }
   .lc-m { background: #e6f9fd; border-color: var(--lamp-m); }
   .lc-p { background: #efefef; border-color: var(--lamp-p); }
   .lamp-card .q { background: #fff; }
   .lamp-card th, .lamp-card td { border-bottom-color: rgba(16,18,22,.12); }
-  @media (max-width: 600px) { .lamp-card { padding: 6px 16px 16px; margin-inline: -8px; } }
+  @media (max-width: 600px) { .lamp-card { padding: 6px 18px 18px; margin-inline: -6px; } }
   .lamp-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
-  .lamp-strip li { background: var(--ground); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .lamp-strip li { background: var(--ground); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
   .lamp-strip p { margin: 0; }
   .lamp-strip li > div { display: flex; flex-direction: column; gap: 6px; }
   .strip-name { font: 700 1.25rem/1.2 var(--font-head); }
@@ -97,12 +99,12 @@ for (const key of ['title', 'description', 'heading']) {
   /* Phones: one letter per row, and each label shows its tag with the description underneath. */
   @media (max-width: 600px) {
     .lamp-strip { grid-template-columns: 1fr; }
-    .lamp-strip li { flex-direction: row; align-items: center; gap: 14px; }
+    .lamp-strip li { flex-direction: row; align-items: center; gap: 12px; }
     .table-scroll { overflow: visible; }
     table, tbody, tr, td { display: block; width: 100%; }
     thead { display: none; }
-    tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
     td { padding: 0; border: 0; }
-    .tag-cell { width: auto; white-space: normal; margin-bottom: 8px; }
+    .tag-cell { width: auto; white-space: normal; margin-bottom: 6px; }
   }
 </style>

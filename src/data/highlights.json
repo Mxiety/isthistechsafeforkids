@@ -198,7 +198,7 @@
   "instagram": [
     {
       "title": "Teen Accounts by default",
-      "text": "Under-18s get private accounts, sleep mode and time reminders; under-16s need a parent to loosen settings.",
+      "text": "Teens under 18 get private accounts, sleep mode and time reminders; children under 16 need a parent to loosen settings.",
       "source": {
         "label": "Meta: Instagram Teen Accounts and 13+ content",
         "url": "https://about.fb.com/news/2026/04/instagram-expands-teen-accounts-inspired-by-13-content-ratings/"
@@ -322,7 +322,7 @@
   ],
   "youtube": [
     {
-      "title": "Protections for estimated under-18s",
+      "title": "Protections for users estimated to be under 18",
       "text": "Users YouTube estimates are under 18 can't see age-restricted videos, get break and bedtime reminders and see only non-personalized ads.",
       "source": {
         "label": "YouTube Help: Age assurance",

@@ -279,7 +279,7 @@
     "version": "Bedrock Edition",
     "ages": "8+ per Common Sense Media; rated E10+",
     "proofOfAge": {
-      "answer": "Birth date; a parent consents for under-18s.",
+      "answer": "Birth date; a parent consents for children under 18.",
       "source": {
         "label": "Microsoft Support: What is age verification?",
         "url": "https://support.microsoft.com/en-US/accounts-billing/manage/about-microsoft-account-age-verification"
@@ -299,7 +299,7 @@
     "version": "Java Edition",
     "ages": "8+ per Common Sense Media; rated E10+",
     "proofOfAge": {
-      "answer": "Birth date; a parent consents for under-18s.",
+      "answer": "Birth date; a parent consents for children under 18.",
       "source": {
         "label": "Microsoft Support: What is age verification?",
         "url": "https://support.microsoft.com/en-US/accounts-billing/manage/about-microsoft-account-age-verification"
@@ -333,7 +333,7 @@
   {
     "platform": "Nintendo",
     "version": "Console (Switch 2 & Switch)",
-    "ages": "All ages; GameChat needs a parent's setup for under-16s",
+    "ages": "All ages; GameChat needs a parent's setup for children under 16",
     "proofOfAge": {
       "answer": "A parent creates it and confirms with a 50-cent card charge (kids 12 and under).",
       "source": {
@@ -441,7 +441,7 @@
         "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-instagram"
       }
     },
-    "whatParentsShouldKnow": "Every user under 18 is placed in a Teen Account: private by default, a 13+ content setting, and no messages from adults the teen doesn't follow. Under-16s need a parent to loosen settings. A June 2026 audit rated 66% of Instagram's teen safety features as broken, buried or missing; Meta called the audit fundamentally flawed and says teens in Teen Accounts see less sensitive content and less unwanted contact. In 2026 Meta lost a jury trial in New Mexico and settled with 52 attorneys general; the settlement adds a default 2-hour daily limit, a midnight to 6am block, hidden like counts and a non-algorithmic feed option, mostly arriving by about Feb 2027. Set up Supervision, which needs your teen's agreement.",
+    "whatParentsShouldKnow": "Every user under 18 is placed in a Teen Account: private by default, a 13+ content setting, and no messages from adults the teen doesn't follow. Children under 16 need a parent to loosen settings. A June 2026 audit rated 66% of Instagram's teen safety features as broken, buried or missing; Meta called the audit fundamentally flawed and says teens in Teen Accounts see less sensitive content and less unwanted contact. In 2026 Meta lost a jury trial in New Mexico and settled with 52 attorneys general; the settlement adds a default 2-hour daily limit, a midnight to 6am block, hidden like counts and a non-algorithmic feed option, mostly arriving by about Feb 2027. Set up Supervision, which needs your teen's agreement.",
     "checks": {
       "location": "Location Sharing In Parent Settings",
       "access": "Can Make Account Without Parent",
@@ -561,7 +561,7 @@
         "url": "https://newsroom.tiktok.com/an-update-on-our-work-to-provide-teens-with-age-appropriate-experiences"
       }
     },
-    "whatParentsShouldKnow": "Under-16s are private and can't send DMs, and every teen gets a 60-minute daily screen time prompt (teens can enter a passcode to keep going). Family Pairing lets you set limits and see who your teen follows. In 2026 the EU found teen accounts unsafe in a preliminary ruling, and an independent audit found half of TikTok's teen safety features failed; TikTok says teen accounts come with more than 50 safety settings turned on by default. TikTok also paid $400M to settle a US claim that it let millions of under-13s use regular accounts. Use Family Pairing and keep younger teens private.",
+    "whatParentsShouldKnow": "Accounts for children under 16 are private and can't send DMs, and every teen gets a 60-minute daily screen time prompt (teens can enter a passcode to keep going). Family Pairing lets you set limits and see who your teen follows. In 2026 the EU found teen accounts unsafe in a preliminary ruling, and an independent audit found half of TikTok's teen safety features failed; TikTok says teen accounts come with more than 50 safety settings turned on by default. TikTok also paid $400M to settle a US claim that it let millions of children under 13 use regular accounts. Use Family Pairing and keep younger teens private.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "Anyone Can Find You",

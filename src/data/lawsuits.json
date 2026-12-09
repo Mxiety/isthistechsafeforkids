@@ -303,7 +303,7 @@
       {
         "kind": "p",
         "label": "Background",
-        "text": "a 2023 FTC settlement over children's data led to Xbox's verified parental consent for under-13s."
+        "text": "a 2023 FTC settlement over children's data led to Xbox's verified parental consent for children under 13."
       }
     ],
     "notes": [],
@@ -729,7 +729,7 @@
         "items": [
           "Texas: a judge ruled on Sept 10, 2026 that TikTok misled parents about its safety controls, the first state finding of liability; the penalty trial is on hold while TikTok appeals (Nov 2026)",
           "New state suits in late 2026: Arizona (Oct), West Virginia (Oct 29), Wisconsin (Nov 18), South Dakota and North Dakota (Nov 19), Rhode Island (Nov 23) and Idaho (Dec 2)",
-          "Florida (June 15, 2026): says TikTok breaks HB3, the state law barring accounts for under-14s and requiring parent consent at 14-15, and misleads parents about content; TikTok has asked the court to dismiss it",
+          "Florida (June 15, 2026): says TikTok breaks HB3, the state law barring accounts for children under 14 and requiring parent consent at ages 14 and 15, and misleads parents about content; TikTok has asked the court to dismiss it",
           "More than a dozen state AG suits, including Kentucky (dismissal denied Feb 2026), Utah (trial set June 7, 2027, reported) and Nevada (state Supreme Court cleared it for trial on Nov 6, reported)",
           "Federal MDL 3047 family and school district cases",
           "EU Digital Services Act proceedings (preliminary findings, no final decision)"
@@ -738,7 +738,7 @@
       {
         "kind": "p",
         "label": "Common claims",
-        "text": "TikTok was built to addict kids, its algorithm pushes harmful content, and it let under-13s on without parental consent."
+        "text": "TikTok was built to addict kids, its algorithm pushes harmful content, and it let children under 13 on without parental consent."
       }
     ],
     "notes": [

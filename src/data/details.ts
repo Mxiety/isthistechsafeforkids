@@ -9,7 +9,7 @@ export const DETAILS: Record<string, Detail> = {
     platformSays: [
       {
         title: 'Teen Accounts by default',
-        text: 'Under-18s get private accounts, sleep mode and time reminders; under-16s need a parent to loosen settings.',
+        text: 'Teens under 18 get private accounts, sleep mode and time reminders; children under 16 need a parent to loosen settings.',
         source: { label: 'Meta: Instagram Teen Accounts and 13+ content', url: 'https://about.fb.com/news/2026/04/instagram-expands-teen-accounts-inspired-by-13-content-ratings/' },
       },
       {

@@ -45,17 +45,17 @@ const tone = label?.tone ?? 'unknown';
 
 <style>
   .tile {
-    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px;
     display: flex; flex-direction: column; gap: 12px;
   }
   .head { display: flex; align-items: center; gap: 12px; }
   h4 { font: 600 1.0625rem/1.2 var(--font-head); margin: 0; }
-  .verdict { margin-top: -2px; }
+  .verdict { margin-top: -6px; }
   .q { font-size: 0.875rem; line-height: 1.5; color: var(--ink-3); }
   .meaning { font-size: 0.8125rem; line-height: 1.45; color: var(--muted); margin: 0; }
-  .extra-note { border-left: 3px solid var(--line); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
+  .extra-note { border-left: 3px solid var(--line); padding-left: 12px; display: flex; flex-direction: column; gap: 6px; }
   .extra-note p { margin: 0; font-size: 0.875rem; line-height: 1.45; color: var(--ink-2); font-weight: 600; }
-  .ai-alert { border: 2px solid var(--notrec-fg); background: var(--notrec-bg); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
-  .ai-title { display: flex; align-items: center; gap: 8px; margin: 0; font: 700 0.9375rem/1.25 var(--font-body); color: var(--notrec-fg); }
+  .ai-alert { border: 2px solid var(--notrec-fg); background: var(--notrec-bg); border-radius: var(--radius); padding: 12px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .ai-title { display: flex; align-items: center; gap: 6px; margin: 0; font: 700 0.9375rem/1.25 var(--font-body); color: var(--notrec-fg); }
   .ai-note { margin: 0; font-size: 0.8125rem; line-height: 1.45; color: var(--ink-2); }
 </style>
