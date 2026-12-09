@@ -60,9 +60,9 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 Data and research were collated by humans prior to building the site. The site is a direct result of having too many Excel sheets tracking all kinds of resources, research and references.
 
-Claude is the AI foundation used to build repeatable workflows, automated updates and the website itself. The site was then reviewed again by humans.
+Claude is the AI foundation used to build repeatable workflows, automated updates and the website itself.
 
-Both humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
+Which was then again, reviewed by humans. Both, humans and AI can make mistakes. Information provided is just that... Not intended to approve or oppose any platform.
 
 **Both sides, every time.** Each listing shows the platform's official policy, examples of it in action, and whether a watchdog has checked that it works.
 
@@ -70,7 +70,7 @@ Both humans and AI can make mistakes. Information provided is just that... Not i
 
 **Company-funded research is labeled.** When a platform pays for a study of its own features, we note it.
 
-We note cases where watchdogs take funding or have a working relationship with a platform they review. Please note that this does not automatically disqualify that watchdog report as double blind reviews, even with funding, occur across the industry.
+We note cases where watchdogs take funding or have a working relationship with a platform they review. Please note, that does not automatically disqualify that watchdog report as double blind reviews, even with funding, occur across the industry.
 
 **Lawsuits are allegations.** Claims in a lawsuit are not findings unless a court or jury has ruled, and listings say which is which.
 
