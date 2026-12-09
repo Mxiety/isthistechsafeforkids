@@ -9,7 +9,7 @@
 title: "About Is This Tech Safe For Kids"
 
 # Gray text under the Google headline (keep under 155 characters)
-description: "Who builds Is This Tech Safe For Kids, how the site is made, and where to find the developer and the project's open source code."
+description: "Who builds Is This Tech Safe For Kids, how the site is made, and where to find the developer and the project's code."
 
 # Small label above the headline
 eyebrow: "About"
