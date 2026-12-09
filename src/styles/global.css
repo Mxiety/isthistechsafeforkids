@@ -108,7 +108,7 @@ details.faq > div { padding-top: 8px; color: var(--ink-3); max-width: 72ch; }
 .lamp-letter {
   display: inline-flex; align-items: center; justify-content: center; flex: none;
   width: 40px; height: 40px; border-radius: 50%; color: #101216;
-  font: 700 1.25rem/1 var(--font-head); border: 2px solid transparent;
+  font: 700 1.25rem/1 var(--font-head); border: 1.5px solid #101216; /* thin dark outline so light circles stand out on white */
 }
 .lamp-letter.lg { width: 64px; height: 64px; font-size: 2rem; }
 .lamp-l { background: var(--lamp-l); }
