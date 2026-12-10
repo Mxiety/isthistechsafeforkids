@@ -33,13 +33,13 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
   A blank line               → a new paragraph
 -->
 
-Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Based on how technology is now impacting every single aspect of our lives, tech-related information should no longer feel like a specialized, intimidating topic. Through the foundational knowledge outlined below, every parent can feel confident making decisions when their child encounters technology.
+**RGB LAMP** is the acronym for a digital literacy foundation for families, policymakers and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers. The name borrows from light: Red, green, and blue are its primary colors. Combined, they provide full illumination.
 
-RGB LAMP is a digital literacy foundation for families and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers. The name borrows from light. Red, green, and blue are the primary colors of light. Combined, they provide full illumination.
+**RGB** serves as a reminder of protective factors child advocates focus on to counter potential harms which apply to both digital and physical worlds. Relationships are especially potent in helping children build resilience, awareness and trust-related skills. The [CDC offers](https://www.cdc.gov/aces/risk-factors/index.html) more on risk and protective factors.
 
-RGB serves as a reminder of what to focus on when it comes to tech, no matter the technology.
+**LAMP** are the settings to review before your child uses any piece of tech.
 
-LAMP is the light you shine on a specific app before your child uses it.
+Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Based on how technology is now impacting every single aspect of our lives, tech-related information should no longer feel like a specialized, intimidating topic. Through the foundational knowledge of RGB-LAMP below, every parent has a solid starting point of what to review in order to make informed decisions about new technology in their child's life.
 
 <div class="rgb-card rgb-r">
 
@@ -57,7 +57,7 @@ Online, that openness is under strain. In Thorn's 2025 survey of young people, m
 
 ## <span class="lead-letter ll-g">G</span>uidelines (LAMP)
 
-Guidelines are the rules your family sets, based on your values. LAMP is a four-part checklist for building them. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.
+Guidelines are a reminder of which settings to review. LAMP is G's four-part overview checklist. Any app, device or game that lets a parent adjust these settings is safer than one that doesn't.
 
 ### <span class="lead-letter ll-l">L</span>ocation
 
@@ -73,7 +73,7 @@ US law has treated a child's geolocation as protected personal information since
 
 Under COPPA, apps and sites must get verifiable parental consent before collecting personal information from children under 13.[^coppa] In practice, age limits leak: in Thorn's 2025 survey, 47% of minors said they had used an app, website or platform before they met its minimum age.[^thorn] That's why every listing on this site answers "How do you prove age?"
 
-**What we check:** who can find a child and whether accounts and settings go through a parent. Labels: Anyone Can Find You, Can Make Account Without Parent, Can Change Settings Without Parent, All Settings Go Through Parent, Adult Controlled, or No Account Needed.
+**What we check:** who can "access" your child's information and whether accounts and settings go through a parent. Labels: Anyone Can Find You, Can Make Account Without Parent, Can Change Settings Without Parent, All Settings Go Through Parent, Adult Controlled, or No Account Needed.
 
 ### <span class="lead-letter ll-m">M</span>essaging
 
@@ -105,7 +105,7 @@ Platforms learn what holds a child's attention, and so do people who want to exp
 
 ## C: Content
 
-The full version of the framework, CLAMP, adds Content: is it educational, does it fit your family's values, does it include harmful depictions? Content isn't scored on this site yet, because it depends so much on each family.
+The full version of the framework, CLAMP, adds Content as a criteria to review. But this criteria is so subjective, it is not part of the main scoring. Don't forget to review content based on your family values and look for ratings whenever provided.
 
 ## Why not just block it?
 
