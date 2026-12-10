@@ -40,11 +40,17 @@ const links = listing.links;
 
   <div class="stack" style="--gap: 18px">
     <div class="checks-head">
+      <h3 class="checks-title">Four Settings To Check Before Using {platformName}: {listing.version}</h3>
       <a href="/rgb-lamp/">Why these four? The research behind RGB LAMP</a>
     </div>
     <div class="grid-auto" style="--min: 240px">
       {CHECK_KEYS.map((key) => <CheckTile check={key} verdict={listing.checks[key]} aiAlert={key === 'messaging' ? listing.aiSendsMessages : undefined} note={key === 'messaging' ? listing.messagingNote : undefined} controls={key === 'parentalControls' ? links : undefined} />)}
     </div>
+    {listing.notes && listing.notes.length > 0 && (
+      <div class="listing-notes stack" style="--gap: 12px">
+        {listing.notes.map((n) => <p><strong>{n.label}:</strong> {n.text}</p>)}
+      </div>
+    )}
   </div>
 
   {links && (links.privacy || links.product) && (
@@ -67,4 +73,7 @@ const links = listing.links;
   .checks-head a { font-weight: 600; padding: 12px 0; }
   .official { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 24px; }
   .official :global(a) { display: inline-block; padding: 12px 0; font-weight: 600; }
+  .checks-title { margin: 0; font-size: 1.125rem; }
+  .listing-notes { border-left: 3px solid var(--line); padding-left: 12px; }
+  .listing-notes p { margin: 0; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-2); }
 </style>

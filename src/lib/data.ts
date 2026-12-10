@@ -48,6 +48,7 @@ function validate(rows: unknown[]): Listing[] {
     if (detail) listing.detail = detail;
     if (r.aiSendsMessages) listing.aiSendsMessages = r.aiSendsMessages;
     if (r.messagingNote) listing.messagingNote = r.messagingNote;
+    if (r.notes) listing.notes = r.notes;
     if (r.links) {
       for (const [k, v] of Object.entries(r.links)) {
         if (k !== 'controlsNote' && k !== 'noControls' && !/^https:\/\//.test(String(v))) {
