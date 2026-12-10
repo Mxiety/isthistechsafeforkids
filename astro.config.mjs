@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /** After the build, outside links that lack a target (from Markdown copy) open in a new tab. */
+/** @type {import('astro').AstroIntegration} */
 const externalLinksNewTab = {
   name: 'external-links-new-tab',
   hooks: {

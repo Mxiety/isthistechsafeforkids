@@ -35,7 +35,7 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 **RGB LAMP** is the acronym for a digital literacy foundation for families, policymakers and child safety professionals alike. The framework started as a digital literacy training for parents and social workers at New Jersey Children's Advocacy Centers. The name borrows from light: Red, green, and blue are its primary colors. Combined, they provide full illumination.
 
-**RGB** serves as a reminder of protective factors child advocates focus on to counter potential harms which apply to both digital and physical worlds. Relationships are especially potent in helping children build resilience, awareness and trust-related skills. The [CDC offers](https://www.cdc.gov/aces/risk-factors/index.html) more on risk and protective factors.
+**RGB** serves as a reminder of protective factors child advocates focus on to counter potential harms which apply to both digital and physical worlds. Relationships are especially potent in helping children build resilience, awareness and trust-related skills. The [CDC offers](https://www.cdc.gov/aces/risk-factors/index.html) more on risk and protective factors.[^cdc]
 
 **LAMP** are the settings to review before your child uses any piece of tech.
 
@@ -120,6 +120,8 @@ RGB LAMP is built for the enabling approach: understand the tech, set guidelines
 <!-- References. Each line starts with [^name]: and matches a [^name] in the text above. -->
 
 [^katz]: Katz, V. S., Gonzalez, C., & Clark, K. (2017). Digital inequality and developmental trajectories of low-income, immigrant, and minority children. *Pediatrics, 140*(Supplement 2), S132-S136. <https://doi.org/10.1542/peds.2016-1758R>
+
+[^cdc]: Centers for Disease Control and Prevention. (2024, May 15). Risk and protective factors. Adverse Childhood Experiences (ACEs). <https://www.cdc.gov/aces/risk-factors/index.html>
 
 [^stattin]: Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. *Child Development, 71*(4), 1072-1085. <https://pubmed.ncbi.nlm.nih.gov/11016567/>
 
