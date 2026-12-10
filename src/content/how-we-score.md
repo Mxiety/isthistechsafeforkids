@@ -26,9 +26,9 @@ lead: ""
 # Wrap words in **double stars** to make them bold.
 checklistHeading: "The LAMP Checklist"
 checklistBody:
-  - "Ever look at a new app, know there's settings you WANT to tweak, but just have no idea what they might be? LAMP is the checklist to start."
-  - "**Parental Controls may be buried.** Videos on how to update them across the web may be out of date. But you can always Google: \"How do I change my Location settings in [Platform]\" or \"How can I change Messaging settings on my teen's [Platform] account?\" and get step-by-step, specific instructions on where to go."
-  - "Every version of every tech we've overviewed so far is rated on LAMP settings: Location, Access, Messaging and Parental controls. You will then find the platform's own policy with what independent testers, regulators and courts found, and links every source."
+  - "Ever look at a new app, know there are settings you WANT to tweak, but just have no idea what they might be? LAMP is the checklist to start."
+  - "**Parental controls may be buried.** Videos on how to update them across the web may be out of date. But you can always Google: \"How do I change my **Location** settings in [Platform]\" or \"How can I change **Messaging** settings on my teen's [Platform] account?\" and get step-by-step, specific instructions on where to go."
+  - "Every version of every tech we've overviewed so far is rated on LAMP settings: Location, Access, Messaging and Parental controls. You will then find the platform's own policy with what independent testers, regulators and courts found, and links to every source."
   - "These are not prescriptive (although we do aim to be thorough), but are meant as a checklist."
 
 # Heading and intro for the LAMP section. The label tables are built
