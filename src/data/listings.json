@@ -235,7 +235,8 @@
     "reviewed": "2026-12-08",
     "links": {
       "privacy": "https://muse.ai/privacy",
-      "noControls": "Muse is for adults 18 and up."
+      "noControls": "Muse is for adults 18 and up.",
+      "product": "https://muse.ai/"
     }
   },
   {
@@ -265,7 +266,8 @@
     },
     "reviewed": "2026-12-08",
     "links": {
-      "noControls": "Muse is for adults 18 and up."
+      "noControls": "Muse is for adults 18 and up.",
+      "product": "https://www.whatsapp.com/download"
     }
   },
   {
@@ -289,7 +291,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
-      "parentalControls": "https://www.xbox.com/en-US/family-hub"
+      "parentalControls": "https://www.xbox.com/en-US/family-hub",
+      "product": "https://www.xbox.com/en-US/consoles"
     }
   },
   {
@@ -313,7 +316,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
-      "parentalControls": "https://support.xbox.com/en-US/help/games-apps/cloud-gaming/cloud-gaming-parental-controls"
+      "parentalControls": "https://support.xbox.com/en-US/help/games-apps/cloud-gaming/cloud-gaming-parental-controls",
+      "product": "https://www.xbox.com/en-US/play"
     }
   },
   {
@@ -337,7 +341,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.microsoft.com/en-us/privacy/privacystatement",
-      "parentalControls": "https://www.xbox.com/en-US/apps/family-settings-app"
+      "parentalControls": "https://www.xbox.com/en-US/apps/family-settings-app",
+      "product": "https://www.xbox.com/en-US/apps/xbox-app-on-mobile"
     }
   },
   {
@@ -443,7 +448,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.nintendo.com/us/privacy-policy/",
-      "parentalControls": "https://www.nintendo.com/us/mobile-apps/parental-controls/"
+      "parentalControls": "https://www.nintendo.com/us/mobile-apps/parental-controls/",
+      "product": "https://www.nintendo.com/us/gaming-systems/switch-2/"
     }
   },
   {
@@ -492,7 +498,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
-      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview",
+      "product": "https://www.roblox.com/download"
     },
     "notes": [
       {
@@ -522,7 +529,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
-      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview",
+      "product": "https://www.roblox.com/download"
     },
     "notes": [
       {
@@ -552,7 +560,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
-      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview"
+      "parentalControls": "https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview",
+      "product": "https://www.roblox.com/download"
     },
     "notes": [
       {
@@ -582,7 +591,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://privacycenter.instagram.com/policy",
-      "parentalControls": "https://familycenter.meta.com/supervision/"
+      "parentalControls": "https://familycenter.meta.com/supervision/",
+      "product": "https://about.instagram.com/community/teen-accounts"
     }
   },
   {
@@ -606,7 +616,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://privacycenter.instagram.com/policy",
-      "parentalControls": "https://familycenter.meta.com/supervision/"
+      "parentalControls": "https://familycenter.meta.com/supervision/",
+      "product": "https://about.instagram.com/"
     }
   },
   {
@@ -630,7 +641,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://privacycenter.instagram.com/policy",
-      "parentalControls": "https://familycenter.meta.com/supervision/"
+      "parentalControls": "https://familycenter.meta.com/supervision/",
+      "product": "https://www.instagram.com/"
     }
   },
   {
@@ -654,7 +666,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.facebook.com/privacy/policy/",
-      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/"
+      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/",
+      "product": "https://www.facebook.com/"
     }
   },
   {
@@ -678,7 +691,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.facebook.com/privacy/policy/",
-      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/"
+      "parentalControls": "https://familycenter.meta.com/our-products/facebook-messenger/",
+      "product": "https://www.messenger.com/"
     }
   },
   {
@@ -727,7 +741,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
-      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing"
+      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing",
+      "product": "https://www.tiktok.com/download"
     }
   },
   {
@@ -751,7 +766,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
-      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing"
+      "parentalControls": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/family-pairing",
+      "product": "https://www.tiktok.com/"
     }
   },
   {
@@ -799,7 +815,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://imagineisland.game/privacy-policy/",
-      "parentalControls": "https://imagineisland.game/grownups/"
+      "parentalControls": "https://imagineisland.game/grownups/",
+      "product": "https://imagineisland.game/"
     }
   },
   {
@@ -919,7 +936,8 @@
     "reviewed": "2026-12-06",
     "links": {
       "privacy": "https://pbskids.org/privacy",
-      "noControls": "Use your browser or device controls for time limits."
+      "noControls": "Use your browser or device controls for time limits.",
+      "product": "https://pbskids.org/games"
     }
   },
   {
@@ -1024,7 +1042,8 @@
     },
     "links": {
       "privacy": "https://policies.google.com/privacy",
-      "parentalControls": "https://support.google.com/youtube/answer/15253498"
+      "parentalControls": "https://support.google.com/youtube/answer/15253498",
+      "product": "https://www.youtube.com/myfamily/"
     },
     "notes": [
       {
@@ -1065,7 +1084,8 @@
     },
     "links": {
       "privacy": "https://policies.google.com/privacy",
-      "parentalControls": "https://support.google.com/youtube/answer/15253498"
+      "parentalControls": "https://support.google.com/youtube/answer/15253498",
+      "product": "https://www.youtube.com/"
     },
     "notes": [
       {
@@ -1106,7 +1126,8 @@
     },
     "links": {
       "privacy": "https://policies.google.com/privacy",
-      "parentalControls": "https://support.google.com/youtube/answer/10314940"
+      "parentalControls": "https://support.google.com/youtube/answer/10314940",
+      "product": "https://www.youtube.com/myfamily/"
     },
     "notes": [
       {
