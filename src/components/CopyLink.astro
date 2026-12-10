@@ -1,34 +1,38 @@
 ---
-/** Small button that copies a link to one section of the page (e.g. a single version). */
+/** Small link icon that copies a link to one section of the page (e.g. a single version). */
 interface Props { anchor: string; label: string }
 const { anchor, label } = Astro.props;
 ---
-<button type="button" class="copy-link" data-copy-anchor={anchor} aria-label={`Copy link to ${label}`}>
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
-  <span class="copy-text">Copy link</span>
+<button type="button" class="copy-link" data-copy-anchor={anchor} aria-label={`Copy link to ${label}`} title="Copy link">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
+  <span class="copied" aria-live="polite"></span>
 </button>
 
 <script>
   document.querySelectorAll<HTMLButtonElement>('[data-copy-anchor]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const url = `${location.origin}${location.pathname}#${btn.dataset.copyAnchor}`;
-      const text = btn.querySelector('.copy-text');
+      const note = btn.querySelector('.copied');
       try {
         await navigator.clipboard.writeText(url);
-        if (text) text.textContent = 'Copied!';
+        if (note) note.textContent = 'Copied!';
       } catch {
         window.prompt('Copy this link:', url);
       }
-      setTimeout(() => { if (text) text.textContent = 'Copy link'; }, 2000);
+      setTimeout(() => { if (note) note.textContent = ''; }, 2000);
     });
   });
 </script>
 
 <style>
+  /* Icon only, with a 44px tap area; "Copied!" appears beside it for 2 seconds. */
   .copy-link {
     display: inline-flex; align-items: center; gap: 6px; flex: none;
-    font: 600 0.8125rem/1 var(--font-body); color: var(--link); background: var(--card);
-    border: 1.5px solid #d6d3cb; border-radius: var(--radius-pill); padding: 6px 12px; min-height: 36px; cursor: pointer;
+    min-width: 44px; min-height: 44px; padding: 0 12px 0 13px; justify-content: center;
+    font: 600 0.8125rem/1 var(--font-body); color: var(--ink-3); background: none;
+    border: 0; border-radius: var(--radius); cursor: pointer;
   }
-  .copy-link:hover { border-color: var(--link); }
+  .copy-link:hover { color: var(--link); background: var(--ground); }
+  .copied:empty { display: none; }
+  .copied { color: var(--link); }
 </style>
