@@ -65,6 +65,8 @@ export interface Listing {
   aiSendsMessages?: { note: string; source?: SourceLink };
   /** Extra line under the Messaging check, e.g. whether video comments are visible. */
   messagingNote?: { text: string; source?: SourceLink };
+  /** Bold-labelled notes shown under the LAMP cards. */
+  notes?: { label: string; text: string }[];
   /** Official links for this version. */
   links?: ListingLinks;
   /** ISO date (YYYY-MM-DD) of the last review */

@@ -54,7 +54,7 @@ const description = `Independent safety ratings for the apps, games and AI tools
       </div>
       <div class="pick-row">
         <PlatformPicker />
-        <p class="count">Pick a platform to see what its rules promise and what testers and courts found. {LISTINGS.length} listings across {PLATFORMS.length} platforms.</p>
+        <p class="count">Pick a platform and get an overview of its practices, which settings to review right away, and what independent testers and courts found.</p>
       </div>
     </div>
   </section>
@@ -62,7 +62,7 @@ const description = `Independent safety ratings for the apps, games and AI tools
   <div class="wrap content">
     <section id="platforms" class="stack" style="--gap: 18px" aria-labelledby="browse-title">
       <div class="stack" style="--gap: 6px">
-        <h2 id="browse-title" class="eyebrow">All platforms</h2>
+        <h2 id="browse-title" class="eyebrow">All platforms: {LISTINGS.length} listings across {PLATFORMS.length} platforms</h2>
       </div>
       <PlatformGrid />
     </section>
