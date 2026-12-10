@@ -17,16 +17,25 @@ description: "How every platform is rated on LAMP settings (Location, Access, Me
 eyebrow: "Method"
 
 # Big headline at the top of the page
-heading: "How We Score"
+heading: "What's LAMP?"
 
-# Sentence under the headline
-lead: "Every version of every tech we've tested so far is rated on LAMP settings: Location, Access, Messaging and Parental controls. Each rating pairs the platform's own policy with what independent testers, regulators and courts found, and links every source."
+# Sentence under the headline (leave empty for none)
+lead: ""
+
+# The first box on the page. Each line starting with "- " is a paragraph.
+# Wrap words in **double stars** to make them bold.
+checklistHeading: "The LAMP Checklist"
+checklistBody:
+  - "Ever look at a new app, know there's settings you WANT to tweak, but just have no idea what they might be? LAMP is the checklist to start."
+  - "**Parental Controls may be buried.** Videos on how to update them across the web may be out of date. But you can always Google: \"How do I change my Location settings in [Platform]\" or \"How can I change Messaging settings on my teen's [Platform] account?\" and get step-by-step, specific instructions on where to go."
+  - "Every version of every tech we've overviewed so far is rated on LAMP settings: Location, Access, Messaging and Parental controls. You will then find the platform's own policy with what independent testers, regulators and courts found, and links every source."
+  - "These are not prescriptive (although we do aim to be thorough), but are meant as a checklist."
 
 # Heading and intro for the LAMP section. The label tables are built
 # from the tracker automatically (set showLabels to false to hide them)
 showLabels: true
 labelsHeading: "The four LAMP checks and their labels"
-labelsIntro: "LAMP is a quick checklist for reviewing any app, game, device or AI tool. Apps, devices and games that let a parent adjust these settings are safer than those that don't. Every version of a platform gets one label for each check."
+labelsIntro: "LAMP is a quick checklist for reviewing any app, game, device or AI tool. Apps, devices and games that let caregivers adjust these settings are safer than those that don't."
 
 # The LAMP settings. "question" is the question parents ask;
 # "weLookAt" says what we check in each platform's settings.

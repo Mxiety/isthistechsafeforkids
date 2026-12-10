@@ -17,6 +17,11 @@ for (const key of ['title', 'description', 'heading']) {
     throw new Error(`src/content/how-we-score.md: the "${key}" setting at the top is missing or empty`);
   }
 }
+/** Escape a paragraph and turn **words** into bold. */
+function boldify(t: string) {
+  const esc = t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return esc.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
 ---
 <Base title={fm.title} description={fm.description} current="how-we-score">
   <div class="wrap page">
@@ -27,7 +32,8 @@ for (const key of ['title', 'description', 'heading']) {
     </header>
 
     <section class="card stack" style="--gap: 18px" aria-labelledby="glance">
-      <h2 id="glance">LAMP at a glance</h2>
+      <h2 id="glance">{fm.checklistHeading ?? 'LAMP at a glance'}</h2>
+      {(fm.checklistBody ?? []).map((para: string) => <p set:html={boldify(para)} />)}
       <ol class="lamp-strip">
         {CHECK_KEYS.map((k) => (
           <li>

@@ -39,7 +39,7 @@ PAGE TEXT STARTS HERE. Quick formatting guide:
 
 **LAMP** are the settings to review before your child uses any piece of tech.
 
-Digital literacy looks different depending on generation, education, and how connected a family is.[^katz] Based on how technology is now impacting every single aspect of our lives, tech-related information should no longer feel like a specialized, intimidating topic. Through the foundational knowledge of RGB LAMP below, every parent has a solid starting point of what to review in order to make informed decisions about new technology in their child's life.
+Digital literacy inside families depends on generations living in the household, education, and how connected a family is.[^katz] Based on how technology is now impacting every single aspect of our lives, tech-related information should no longer feel like a specialized, intimidating topic. Through the foundational knowledge of RGB LAMP below, every parent has a solid starting point of what to review in order to make informed decisions about new technology in their child's life.
 
 <div class="rgb-card rgb-r">
 
