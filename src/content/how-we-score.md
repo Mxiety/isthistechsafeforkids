@@ -8,7 +8,7 @@
 # ─────────────────────────────────────────────────────────────
 
 # Browser tab and Google headline (keep under 60 characters)
-title: "How We Score Kids' Tech | Is This Tech Safe For Kids"
+title: "What's LAMP? A Kids' Tech Safety Checklist"
 
 # Gray text under the Google headline (keep under 155 characters)
 description: "How every platform is rated on LAMP settings (Location, Access, Messaging, Parental controls), with additional independent sources for and against."

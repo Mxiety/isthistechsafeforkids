@@ -25,7 +25,7 @@ const siteSchema = {
 const nav = [
   { href: '/#platforms', label: 'Platforms', key: 'platforms' },
   { href: '/rgb-lamp/', label: 'Our Framework', key: 'rgb-lamp' },
-  { href: '/how-we-score/', label: 'How We Score', key: 'how-we-score' },
+  { href: '/how-we-score/', label: "What's LAMP?", key: 'how-we-score' },
 ];
 ---
 <!doctype html>
@@ -100,7 +100,7 @@ const nav = [
         </div>
         <nav aria-label="Footer" class="footer-nav">
           <a href="/rgb-lamp/">Our Framework</a>
-          <a href="/how-we-score/">How We Score</a>
+          <a href="/how-we-score/">What's LAMP?</a>
           <a href="/about/">About</a>
         </nav>
       </div>
@@ -121,7 +121,7 @@ const nav = [
 </html>
 
 <style>
-  /* Header stays pinned at the top so Platforms, Our Framework and How We Score are always one tap away. */
+  /* Header stays pinned at the top so Platforms, Our Framework and What's LAMP are always one tap away. */
   .site-header { background: var(--night); position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 rgba(255,255,255,0.06); }
   :global(html) { scroll-padding-top: 84px; }
   @media (max-width: 640px) {
@@ -151,7 +151,7 @@ const nav = [
   header nav a:hover { color: #fff; background: var(--night-2); }
   header nav a[aria-current='page'] { color: #fff; background: var(--night-2); }
   .site-footer { background: var(--night); color: #c9cdd4; margin-top: 60px; font-size: 0.875rem; }
-  /* Framework and How We Score links sit on top; the text below runs in two columns on wide screens. */
+  /* Framework and What's LAMP links sit on top; the text below runs in two columns on wide screens. */
   .footer-row {
     display: flex; flex-direction: column-reverse; gap: 24px;
     padding-top: 36px; padding-bottom: 36px;
