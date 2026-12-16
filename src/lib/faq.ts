@@ -25,7 +25,7 @@ export function platformFaqs(p: Platform): FaqItem[] {
   const items: FaqItem[] = [
     {
       q: `Is ${p.name} safe for kids?`,
-      a: `${first.whatParentsShouldKnow.split('. ')[0].replace(/\.$/, '')}. Each version of ${p.name} is rated on LAMP settings (Location, Access, Messaging, Parental controls); see the ratings below.`,
+      a: `${first.whatParentsShouldKnow.split('. ')[0].replace(/\.$/, '')}. Each version of ${p.name} is reviewed on this page for LAMP settings (Location, Access, Messaging, Parental controls).`,
     },
     {
       q: `What age is ${p.name} for?`,
