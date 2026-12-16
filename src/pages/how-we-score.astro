@@ -61,7 +61,7 @@ function boldify(t: string) {
                 <thead><tr><th scope="col">Label</th><th scope="col">What it means</th></tr></thead>
                 <tbody>
                   {CHECK_LABELS[k].map((l) => (
-                    <tr><td class="tag-cell"><VerdictChip tone={l.tone} text={l.label} size="sm" /></td><td>{l.meaning}</td></tr>
+                    <tr><td class="tag-cell"><VerdictChip tone={l.tone} text={l.label} size="sm" icon={l.icon} /></td><td>{l.meaning}</td></tr>
                   ))}
                 </tbody>
               </table>
