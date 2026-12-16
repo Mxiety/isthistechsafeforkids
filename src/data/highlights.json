@@ -398,5 +398,39 @@
         "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
       }
     }
+  ],
+  "snapchat": [
+    {
+      "title": "Private by default",
+      "text": "Teen accounts (13 to 17) have private friend lists and can only communicate with mutually accepted friends or people already saved in their contacts.",
+      "source": {
+        "label": "Snapchat Privacy: Teens",
+        "url": "https://values.snap.com/privacy/teens"
+      }
+    },
+    {
+      "title": "Location off by default",
+      "text": "Snap Map location sharing is off for everyone. When turned on, only friends the teen picks can see it.",
+      "source": {
+        "label": "Snapchat Support: How do I share my location on Snap Map?",
+        "url": "https://help.snapchat.com/hc/en-us/articles/7012309470740-How-do-I-share-my-location-on-Snap-Map"
+      }
+    },
+    {
+      "title": "Friends-only sharing under 16",
+      "text": "Since May 2026, teens under 16 can share Stories and Spotlight videos only with accepted friends, and can't have a public profile.",
+      "source": {
+        "label": "Snap: A Friends-Only Way to Create and Share for Snapchatters Under 16",
+        "url": "https://newsroom.snap.com/friends-only-way-to-create-and-share-for-snapchatters-under-16"
+      }
+    },
+    {
+      "title": "Family Center",
+      "text": "Parents can see who their teen has chatted with recently (without reading messages), their friends and new friends, time spent in the app and location settings, and can turn off My AI.",
+      "source": {
+        "label": "Snapchat Support: What is Family Center?",
+        "url": "https://help.snapchat.com/hc/en-us/articles/7121384944788-What-is-Family-Center"
+      }
+    }
   ]
 }

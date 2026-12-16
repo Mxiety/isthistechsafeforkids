@@ -330,5 +330,25 @@
       "rating": "Age-restricted in Australia: no accounts under 16",
       "finding": "Explains how Reddit works, its age rules and how to report abuse. An earlier eSafety report (Feb 2025) found Reddit did not ask for any age information at sign-up."
     }
+  ],
+  "snapchat": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Guide to Snapchat",
+      "url": "https://www.commonsensemedia.org/app-reviews/snapchat",
+      "date": "",
+      "rating": "Recommended for ages 16 and up",
+      "finding": "Notes that age checks are minimal (a birth date at sign-up), that disappearing messages make bullying and risky contact harder to spot, and that features like Snapstreaks push teens to stay constantly connected."
+    },
+    {
+      "org": "NYU and Northeastern Cybersafety Research Center, with Heat Initiative",
+      "type": "Independent safety audit",
+      "title": "Broken, Buried, or Missing: child safety features on four apps",
+      "url": "https://engineering.nyu.edu/news/many-child-safety-features-social-apps-dont-work-report-finds",
+      "date": "2026-06",
+      "rating": "About 60% of tested features across four apps were broken, buried or missing",
+      "finding": "On Snapchat, an adult test account could search for, find and message a teen test account, and the app often recommended unknown people to teen accounts. The companies largely disputed the findings, saying the tests didn't reflect typical use."
+    }
   ]
 }

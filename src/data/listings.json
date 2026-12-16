@@ -1211,5 +1211,55 @@
         "text": "All communities on Reddit are subject to Reddit's general safety policies. Each community (called subreddit) may list additional rules that are specific to that space. These are usually noted on the right side of the page (when viewing on desktop)."
       }
     ]
+  },
+  {
+    "platform": "Snapchat",
+    "ages": "13+ (Snap bans under 13)",
+    "proofOfAge": {
+      "answer": "Mostly a birth date typed at sign-up. Snap uses extra age checks in some countries, like the UK and Australia.",
+      "source": {
+        "label": "Common Sense Media: Parents' Ultimate Guide to Snapchat",
+        "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-snapchat"
+      }
+    },
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
+    },
+    "reviewed": "2026-12-16",
+    "version": "Mobile app (teens 13-17)",
+    "whatParentsShouldKnow": "A messaging app built around photos and chats that disappear. Teens can only chat with accepted friends or saved contacts, location sharing is off by default, and teens under 16 can't post publicly. Family Center shows parents who their teen talks to, but not what they say, and the teen has to accept the link. A 2026 NYU audit found an adult test account could still find and message a teen account, and seven states are suing Snap over child safety.",
+    "links": {
+      "privacy": "https://values.snap.com/privacy/privacy-policy",
+      "parentalControls": "https://help.snapchat.com/hc/en-us/articles/7121384944788-What-is-Family-Center",
+      "product": "https://www.snapchat.com/download"
+    }
+  },
+  {
+    "platform": "Snapchat",
+    "ages": "13+ (Snap bans under 13)",
+    "proofOfAge": {
+      "answer": "Mostly a birth date typed at sign-up. Snap uses extra age checks in some countries, like the UK and Australia.",
+      "source": {
+        "label": "Common Sense Media: Parents' Ultimate Guide to Snapchat",
+        "url": "https://www.commonsensemedia.org/articles/parents-ultimate-guide-to-snapchat"
+      }
+    },
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "Parents Control Some LAM Settings"
+    },
+    "reviewed": "2026-12-16",
+    "version": "Web",
+    "whatParentsShouldKnow": "Same account and teen settings as the app, in a browser on a computer. Family Center is set up and managed in the mobile app, so parents need the app to use it.",
+    "links": {
+      "privacy": "https://values.snap.com/privacy/privacy-policy",
+      "parentalControls": "https://help.snapchat.com/hc/en-us/articles/7121384944788-What-is-Family-Center",
+      "product": "https://help.snapchat.com/hc/en-us/articles/16258760627604-How-to-Install-and-Uninstall-Snapchat-for-Web"
+    }
   }
 ]
