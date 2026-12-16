@@ -1173,5 +1173,35 @@
         "text": "YouTube creators may advertise and ask viewers to join other community platforms, such as Discords or Guilds. In addition to YouTube itself, especially for older children, it's helpful to review the settings of those specific platforms in addition to that community's moderation settings."
       }
     ]
+  },
+  {
+    "platform": "Reddit",
+    "version": "App & web",
+    "ages": "13+ (Reddit bans under 13; 16+ in Australia)",
+    "proofOfAge": {
+      "answer": "Reddit predicts age from account signals. Accounts it flags as teens can only unlock adult features by verifying through Apple, Google or Persona (selfie or ID).",
+      "source": {
+        "label": "Reddit Help: How is Reddit using my age information?",
+        "url": "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information"
+      }
+    },
+    "whatParentsShouldKnow": "A public discussion site where most posts and comments can be read by anyone. Since December 2026, accounts Reddit knows or predicts are 13 to 17 get teen protections worldwide: no mature content, no incoming chat requests and hidden profiles. A teen who isn't flagged gets adult settings, and there are no parent tools yet (promised for early 2027). The UK fined Reddit £14.47m in 2026 for not checking users' ages.",
+    "checks": {
+      "location": "Not Shared by Default",
+      "access": "Can Make Account Without Parent",
+      "messaging": "You Decide Who Messages You",
+      "parentalControls": "No Parent Controls"
+    },
+    "reviewed": "2026-12-16",
+    "links": {
+      "privacy": "https://www.reddit.com/policies/privacy-policy",
+      "noControls": "Reddit says parental controls are coming in early 2027."
+    },
+    "notes": [
+      {
+        "label": "Platform Moderation Note",
+        "text": "All communities on Reddit are subject to Reddit's general safety policies. Each community (called subreddit) may list additional rules that are specific to that space. These are usually noted on the right side of the page (when viewing on desktop)."
+      }
+    ]
   }
 ]

@@ -364,5 +364,39 @@
       },
       "appliesTo": "YouTube Kids app"
     }
+  ],
+  "reddit": [
+    {
+      "title": "Teen protections worldwide",
+      "text": "Since December 7, 2026, accounts Reddit knows or predicts are 13 to 17 are blocked from mature content, can't turn off Safe Search, have no public profile or followers, and can start chats but not receive chat requests.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    },
+    {
+      "title": "Quiet hours (US and EU)",
+      "text": "Teen push notifications are muted from midnight to 6am, and teen home feeds show only communities they follow.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    },
+    {
+      "title": "Age checks",
+      "text": "Reddit uses age prediction so most adults never verify. Adults flagged as teens can confirm through their Apple or Google account or Persona, and Reddit receives only an age range.",
+      "source": {
+        "label": "Reddit Help: How is Reddit using my age information?",
+        "url": "https://support.reddithelp.com/hc/en-us/articles/36429514849428-How-is-Reddit-using-my-age-information"
+      }
+    },
+    {
+      "title": "Parental controls coming",
+      "text": "Reddit says parental controls will launch in early 2027. None exist yet.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    }
   ]
 }
