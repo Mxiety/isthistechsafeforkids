@@ -20,4 +20,5 @@ export const PLATFORM_INFO: { name: string; slug: string; company: string; websi
   { name: 'Netflix', slug: 'netflix', company: 'Netflix', website: 'https://www.netflix.com/' },
   { name: 'YouTube', slug: 'youtube', company: 'Google', website: 'https://www.youtube.com/' },
   { name: 'Reddit', slug: 'reddit', company: 'Reddit', website: 'https://www.reddit.com/' },
+  { name: 'Snapchat', slug: 'snapchat', company: 'Snap', website: 'https://www.snapchat.com/' },
 ];

@@ -117,7 +117,7 @@
         "links": [
           {
             "label": "Nevada AG",
-            "url": "https://ag.nv.gov/News/PR/2026/Attorney_General_Ford%C2%A0Sues%C2%A0Online_Platform%C2%A0Discord_for_Failing_to%C2%A0Protect_Nevada_Children/"
+            "url": "https://www.ag.nv.gov/news/current-press-releases/attorney-general-ford-sues-online-platform-discord-for-failing-to-protect-nevada-children/"
           }
         ]
       },
@@ -995,7 +995,7 @@
         "links": [
           {
             "label": "Nevada Attorney General",
-            "url": "https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Announces_Litigation_Against_YouTube_for_Harms_Against_Nevada_Youth/"
+            "url": "https://www.ag.nv.gov/news/archived-press-releases/2025-press-releases/06162025---attorney-general-ford-announces-litigation-against-youtube-for-harms-against-nevada-youth/"
           }
         ]
       },
@@ -1085,8 +1085,175 @@
         "what": "Investigation into Reddit and other platforms under Texas child privacy laws.",
         "links": [
           {
-            "label": "ConsumerAffairs",
-            "url": "https://www.consumeraffairs.com/news/texas-probes-online-platforms-privacy-and-safety-policies-for-minors-121224.html"
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-launches-investigations-characterai-reddit-instagram-discord-and-other"
+          }
+        ]
+      }
+    ]
+  },
+  "snapchat": {
+    "blocks": [
+      {
+        "kind": "h",
+        "text": "7 state cases, all ongoing"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Nevada (Jan 2024): Nevada Supreme Court rejected Snap's appeal in Feb 2026, so the case moves toward trial",
+          "New Mexico (Sept 2024): sextortion and child sexual exploitation; court denied Snap's motion to dismiss, Apr 2025",
+          "Florida (Apr 2025): addictive design features under Florida's HB 3 law",
+          "Utah (June 2025): addictive design, My AI chatbot and data privacy",
+          "Texas (Feb 2026)",
+          "Arkansas (June 2026)",
+          "Pennsylvania (Aug 2026): challenges Snapchat's 13+ age rating and addictive design"
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Common claims",
+        "text": "Snap misled parents about how safe the app is and how much mature content teens see, and designed features like Snapstreaks and notifications to keep kids using it."
+      },
+      {
+        "kind": "p",
+        "label": "Private cases",
+        "text": "Snap settled two California addiction cases brought by young users just before trial (Jan 2026 and Nov 2026). Terms were not disclosed, and thousands of similar cases are still pending."
+      },
+      {
+        "kind": "p",
+        "label": "Snap's response",
+        "text": "Snap said the Texas complaint distorts how the platform works and that Pennsylvania's claims misrepresent its approach to teen safety, pointing to its default teen protections and Family Center."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-11",
+        "who": "Los Angeles County Superior Court",
+        "what": "Snap settled a second bellwether addiction trial before opening statements.",
+        "links": [
+          {
+            "label": "JURIST",
+            "url": "https://www.jurist.org/news/2026/11/snap-settles-california-social-media-addiction-lawsuit-days-after-meta-to-avert-trial/"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-25",
+        "who": "Pennsylvania Attorney General",
+        "what": "Pennsylvania sued Snap over its 13+ rating and addictive design.",
+        "links": [
+          {
+            "label": "Pennsylvania Attorney General",
+            "url": "https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-announces-lawsuit-against-snapchat-for-failures-to-protect-children-from-compulsive-use/"
+          },
+          {
+            "label": "WHYY (Snap's response)",
+            "url": "https://whyy.org/articles/snapchat-sued-pennsylvania-attorney-general/"
+          }
+        ]
+      },
+      {
+        "date": "2026-06-25",
+        "who": "Arkansas Attorney General",
+        "what": "Arkansas sued Snap.",
+        "links": [
+          {
+            "label": "Arkansas Attorney General",
+            "url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-snap-inc-for-putting-minors-at-risk-and-deceiving-parents-about-protections-for-kids/"
+          }
+        ]
+      },
+      {
+        "date": "2026-02-23",
+        "who": "Nevada Attorney General",
+        "what": "Nevada Supreme Court denied Snap's appeal; the case moves forward.",
+        "links": [
+          {
+            "label": "Nevada AG",
+            "url": "https://www.ag.nv.gov/news/current-press-releases/attorney-general-ford-wins-major-court-victory-as-nevada-supreme-court-clears-path-for-snapchat-trial-over-harms-to-children/"
+          }
+        ]
+      },
+      {
+        "date": "2026-02-11",
+        "who": "Texas Attorney General",
+        "what": "Texas sued Snap over its 12+ app store rating and addictive design.",
+        "links": [
+          {
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-sues-snapchat-deceiving-parents-endangering-texas-kids-exposing-them"
+          },
+          {
+            "label": "Bloomberg Law (Snap's response)",
+            "url": "https://news.bloomberglaw.com/litigation/snap-hit-with-texas-ag-suit-over-addictive-features-teen-danger"
+          }
+        ]
+      },
+      {
+        "date": "2026-01-20",
+        "who": "Los Angeles County Superior Court",
+        "what": "Snap settled the first bellwether addiction trial before jury selection.",
+        "links": [
+          {
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/01/20/snap-reaches-settlement-in-social-media-addiction-lawsuit"
+          }
+        ]
+      },
+      {
+        "date": "2025-06-30",
+        "who": "Utah Attorney General and Division of Consumer Protection",
+        "what": "Utah sued Snap, including claims about My AI and data privacy.",
+        "links": [
+          {
+            "label": "Utah Department of Commerce",
+            "url": "https://commerce.utah.gov/2025/06/30/utah-sues-snapchat-for-unleashing-experimental-ai-technology-on-young-users-while-misrepresenting-the-safety-of-the-platform-2/"
+          }
+        ]
+      },
+      {
+        "date": "2025-04-23",
+        "who": "New Mexico Attorney General",
+        "what": "A New Mexico court denied Snap's motion to dismiss; the case moves forward.",
+        "links": [
+          {
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-secures-major-legal-victory-against-snap-inc-in-fight-to-protect-children/"
+          }
+        ]
+      },
+      {
+        "date": "2025-04-22",
+        "who": "Florida Attorney General",
+        "what": "Florida sued Snap under HB 3 and its deceptive practices law.",
+        "links": [
+          {
+            "label": "Florida Attorney General",
+            "url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-takes-legal-action-against-snapchat"
+          }
+        ]
+      },
+      {
+        "date": "2024-09-04",
+        "who": "New Mexico Attorney General",
+        "what": "New Mexico sued Snap over sextortion and child exploitation.",
+        "links": [
+          {
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-files-lawsuit-against-snap-inc-to-protect-children-from-sextortion-sexual-exploitation-and-other-harms/"
+          }
+        ]
+      },
+      {
+        "date": "2024-01-30",
+        "who": "Nevada Attorney General",
+        "what": "Nevada sued Snap over addictive design.",
+        "links": [
+          {
+            "label": "Nevada AG",
+            "url": "https://www.ag.nv.gov/news/archived-press-releases/2024-press-releases/01302024---nevada-attorney-general-announces-litigation-to-address-harms-caused-by-social-media-platforms-to-nevadas-youth/"
           }
         ]
       }

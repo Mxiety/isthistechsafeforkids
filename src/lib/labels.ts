@@ -12,7 +12,7 @@ export const CHECK_LABELS: Record<CheckKey, CheckLabel[]> = {
   ],
   access: [
     { label: 'Anyone Can Find You', tone: 'bad', meaning: "Strangers can find a minor's profile or content under default settings, or regulators found they can." },
-    { label: 'Can Make Account Without Parent', tone: 'warn', meaning: 'A minor can sign up alone, usually by typing a birth date.' },
+    { label: 'Can Make Account Without Parent', tone: 'mid', meaning: 'A minor can sign up alone, usually by typing a birth date.' },
     { label: 'Can Change Settings Without Parent', tone: 'mid', meaning: 'A parent sets the account up, but the child can change settings or get around them (for example, switching profiles).' },
     { label: 'All Settings Go Through Parent', tone: 'good', icon: 'shield', meaning: 'A child account must be created or linked by a parent, and only that parent can loosen settings.' },
     { label: 'Adult Controlled', tone: 'good', icon: 'shield', meaning: 'Accounts and settings are run by another adult, such as a school, not the parent.' },
