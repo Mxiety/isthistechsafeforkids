@@ -16,15 +16,15 @@ export const CHECK_LABELS: Record<CheckKey, CheckLabel[]> = {
     { label: 'Can Change Settings Without Parent', tone: 'mid', meaning: 'A parent sets the account up, but the child can change settings or get around them (for example, switching profiles).' },
     { label: 'All Settings Go Through Parent', tone: 'good', icon: 'shield', meaning: 'A child account must be created or linked by a parent, and only that parent can loosen settings.' },
     { label: 'Adult Controlled', tone: 'good', icon: 'shield', meaning: 'Accounts and settings are run by another adult, such as a school, not the parent.' },
-    { label: 'No Account Needed', tone: 'good', meaning: 'There are no accounts or profiles at all.' },
+    { label: 'No Account Needed', tone: 'good', icon: 'none', meaning: 'There are no accounts or profiles at all.' },
     UNKNOWN,
   ],
   messaging: [
     { label: 'Anyone Can Message You By Default', tone: 'bad', meaning: "People the child doesn't know can send messages or message requests under default settings." },
     { label: 'You Decide Who Messages You', tone: 'mid', meaning: 'By default only people the child accepts (friends, followers, invited people) can message them.' },
     { label: 'Parents Review For Messaging Available', tone: 'good', icon: 'shield', meaning: 'Parents approve contacts or control who can message the child.' },
-    { label: 'No Private Messaging', tone: 'good', meaning: 'Public or filtered chat only: no one can send the child a private message.' },
-    { label: 'No Messaging', tone: 'good', meaning: 'There is no way for people to message each other.' },
+    { label: 'No Private Messaging', tone: 'good', icon: 'none', meaning: 'Public or filtered chat only: no one can send the child a private message.' },
+    { label: 'No Messaging', tone: 'good', icon: 'none', meaning: 'There is no way for people to message each other.' },
     UNKNOWN,
   ],
   parentalControls: [
@@ -32,7 +32,7 @@ export const CHECK_LABELS: Record<CheckKey, CheckLabel[]> = {
     { label: 'Parents Control Some LAM Settings', tone: 'mid', meaning: "Parent tools exist but miss some of Location, Access or Messaging, are opt-in for the teen, or don't reach this version." },
     { label: 'No Parent Controls', tone: 'bad', meaning: 'No parent tools for this version, even though there are settings that matter.' },
     { label: 'Adult Controlled', tone: 'good', icon: 'shield', meaning: 'Settings are controlled by another adult, such as a school, not the parent.' },
-    { label: 'Not Applicable', tone: 'info', meaning: 'Nothing needs controlling: no accounts, chat, location or purchases.' },
+    { label: 'Not Applicable', tone: 'good', icon: 'none', meaning: 'Nothing needs controlling: no accounts, chat, location or purchases.' },
     UNKNOWN,
   ],
 };
