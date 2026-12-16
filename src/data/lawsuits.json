@@ -1085,8 +1085,8 @@
         "what": "Investigation into Reddit and other platforms under Texas child privacy laws.",
         "links": [
           {
-            "label": "ConsumerAffairs",
-            "url": "https://www.consumeraffairs.com/news/texas-probes-online-platforms-privacy-and-safety-policies-for-minors-121224.html"
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-launches-investigations-characterai-reddit-instagram-discord-and-other"
           }
         ]
       }
@@ -1102,7 +1102,7 @@
         "kind": "ul",
         "items": [
           "Nevada (Jan 2024): Nevada Supreme Court rejected Snap's appeal in Feb 2026, so the case moves toward trial",
-          "New Mexico (Sept 2024): sextortion and child sexual exploitation",
+          "New Mexico (Sept 2024): sextortion and child sexual exploitation; court denied Snap's motion to dismiss, Apr 2025",
           "Florida (Apr 2025): addictive design features under Florida's HB 3 law",
           "Utah (June 2025): addictive design, My AI chatbot and data privacy",
           "Texas (Feb 2026)",
@@ -1145,7 +1145,11 @@
         "what": "Pennsylvania sued Snap over its 13+ rating and addictive design.",
         "links": [
           {
-            "label": "WHYY",
+            "label": "Pennsylvania Attorney General",
+            "url": "https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-announces-lawsuit-against-snapchat-for-failures-to-protect-children-from-compulsive-use/"
+          },
+          {
+            "label": "WHYY (Snap's response)",
             "url": "https://whyy.org/articles/snapchat-sued-pennsylvania-attorney-general/"
           }
         ]
@@ -1156,8 +1160,8 @@
         "what": "Arkansas sued Snap.",
         "links": [
           {
-            "label": "Arkansas AG (PDF)",
-            "url": "https://media.ark.org/ag/2026-06-25-Snapchat-lawsuit_FINAL.pdf"
+            "label": "Arkansas Attorney General",
+            "url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-snap-inc-for-putting-minors-at-risk-and-deceiving-parents-about-protections-for-kids/"
           }
         ]
       },
@@ -1178,8 +1182,8 @@
         "what": "Texas sued Snap over its 12+ app store rating and addictive design.",
         "links": [
           {
-            "label": "Texas Tribune",
-            "url": "https://www.texastribune.org/2026/02/11/texas-ken-paxton-snapchat-lawsuit/"
+            "label": "Texas Attorney General",
+            "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-sues-snapchat-deceiving-parents-endangering-texas-kids-exposing-them"
           },
           {
             "label": "Bloomberg Law (Snap's response)",
@@ -1210,6 +1214,17 @@
         ]
       },
       {
+        "date": "2025-04-23",
+        "who": "New Mexico Attorney General",
+        "what": "A New Mexico court denied Snap's motion to dismiss; the case moves forward.",
+        "links": [
+          {
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-secures-major-legal-victory-against-snap-inc-in-fight-to-protect-children/"
+          }
+        ]
+      },
+      {
         "date": "2025-04-22",
         "who": "Florida Attorney General",
         "what": "Florida sued Snap under HB 3 and its deceptive practices law.",
@@ -1221,13 +1236,13 @@
         ]
       },
       {
-        "date": "2024-09-05",
+        "date": "2024-09-04",
         "who": "New Mexico Attorney General",
         "what": "New Mexico sued Snap over sextortion and child exploitation.",
         "links": [
           {
-            "label": "CBS News",
-            "url": "https://www.cbsnews.com/news/snap-child-sexual-exploitation-new-mexico"
+            "label": "New Mexico Department of Justice",
+            "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-files-lawsuit-against-snap-inc-to-protect-children-from-sextortion-sexual-exploitation-and-other-harms/"
           }
         ]
       },
