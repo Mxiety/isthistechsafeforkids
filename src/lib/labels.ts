@@ -32,7 +32,7 @@ export const CHECK_LABELS: Record<CheckKey, CheckLabel[]> = {
     { label: 'Parents Control Some LAM Settings', tone: 'mid', meaning: "Parent tools exist but miss some of Location, Access or Messaging, are opt-in for the teen, or don't reach this version." },
     { label: 'No Parent Controls', tone: 'bad', meaning: 'No parent tools for this version, even though there are settings that matter.' },
     { label: 'Adult Controlled', tone: 'good', icon: 'shield', meaning: 'Settings are controlled by another adult, such as a school, not the parent.' },
-    { label: 'Not Applicable', tone: 'good', icon: 'none', meaning: 'Nothing needs controlling: no accounts, chat, location or purchases.' },
+    { label: 'Not Applicable', tone: 'info', icon: 'none', meaning: 'Nothing needs controlling: no accounts, chat, location or purchases.' },
     UNKNOWN,
   ],
 };
