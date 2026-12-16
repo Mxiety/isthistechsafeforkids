@@ -1177,7 +1177,7 @@
   {
     "platform": "Reddit",
     "version": "App & web",
-    "ages": "13+ (Reddit bans under 13; 16+ in Australia)",
+    "ages": "13+ (Reddit bans under 13)",
     "proofOfAge": {
       "answer": "Reddit predicts age from account signals. Accounts it flags as teens can only unlock adult features by verifying through Apple, Google or Persona (selfie or ID).",
       "source": {
