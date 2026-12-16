@@ -1,10 +1,16 @@
 ---
 /** The colored label tag used for LAMP results (same look on platform pages and What's LAMP). */
-interface Props { tone: string; text: string; size?: 'md' | 'sm' }
-const { tone, text, size = 'md' } = Astro.props;
+interface Props { tone: string; text: string; size?: 'md' | 'sm'; icon?: 'shield' | 'none' }
+const { tone, text, size = 'md', icon } = Astro.props;
 ---
 <span class:list={['chip', tone, size]}>
-  {tone === 'good' && (
+  {tone === 'good' && icon === 'shield' && (
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" /><path d="M9 12l2 2 4-4" /></svg>
+  )}
+  {icon === 'none' && (
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M8 12h8" /></svg>
+  )}
+  {tone === 'good' && !icon && (
     <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
   )}
   {(tone === 'mid' || tone === 'warn') && (
@@ -16,7 +22,7 @@ const { tone, text, size = 'md' } = Astro.props;
   {tone === 'unknown' && (
     <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.7v.5" /><path d="M12 18v.01" /></svg>
   )}
-  {tone === 'info' && (
+  {tone === 'info' && !icon && (
     <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v6" /><path d="M12 7.5v.01" /></svg>
   )}
   {text}

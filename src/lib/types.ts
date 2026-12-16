@@ -14,6 +14,8 @@ export interface CheckLabel {
   label: string;
   tone: Tone;
   meaning: string;
+  /** 'shield': shield with a check (parent or adult in control). 'none': minus in a circle (feature not present). */
+  icon?: 'shield' | 'none';
 }
 
 /** A check's value is one of its labels, written exactly as in the tracker. */
