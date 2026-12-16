@@ -25,7 +25,7 @@ const tone = label?.tone ?? 'unknown';
     <LampLetter letter={info.letter} />
     <h4>{info.name}</h4>
   </div>
-  <div class="verdict"><VerdictChip tone={tone} text={verdict} /></div>
+  <div class="verdict"><VerdictChip tone={tone} text={verdict} icon={label?.icon} /></div>
   <p class="q">{info.question}</p>
   {label && <p class="meaning">{label.meaning}</p>}
   {controls?.parentalControls ? (
