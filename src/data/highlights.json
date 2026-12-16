@@ -364,5 +364,39 @@
       },
       "appliesTo": "YouTube Kids app"
     }
+  ],
+  "reddit": [
+    {
+      "title": "Teen protections worldwide",
+      "text": "Since December 7, 2026, accounts Reddit knows or has good reason to believe belong to 13 to 17 year olds are restricted from mature content, and features including chat, public profiles and followers are restricted.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    },
+    {
+      "title": "Safe Search locked on",
+      "text": "Safe Search is on for teens globally and cannot be turned off, so families don't have to set it up.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    },
+    {
+      "title": "Quiet hours and followed-only feeds (US and EU first)",
+      "text": "Teens get quiet hours for push notifications, and their home feeds show only posts from communities they follow.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    },
+    {
+      "title": "How age is checked",
+      "text": "An age prediction model uses signals like account age, email and app-store age signals. If those aren't enough, Reddit may ask for Apple's age-range feature or Persona; Persona deletes the ID or selfie right after the check and Reddit gets only the result.",
+      "source": {
+        "label": "Reddit (r/RedditSafety): Expanding safeguards for teens on Reddit",
+        "url": "https://www.reddit.com/r/RedditSafety/comments/1yf8br8/expanding_safeguards_for_teens_on_reddit/"
+      }
+    }
   ]
 }

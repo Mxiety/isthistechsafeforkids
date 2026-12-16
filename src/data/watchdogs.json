@@ -310,5 +310,25 @@
     }
   ],
   "playstation": [],
-  "imagine-island": []
+  "imagine-island": [],
+  "reddit": [
+    {
+      "org": "Common Sense Media",
+      "type": "Age rating and parent guide",
+      "title": "Parents' Guide to Reddit",
+      "url": "https://www.commonsensemedia.org/website-reviews/reddit",
+      "date": "",
+      "rating": "Recommended for ages 15 and up",
+      "finding": "Finds a mix of credible, silly and offensive content, and notes that adult-only communities were not walled off from under-18s. The review predates Reddit's 2026 teen protections."
+    },
+    {
+      "org": "eSafety Commissioner (Australia)",
+      "type": "Government safety guide",
+      "title": "The eSafety Guide: Reddit",
+      "url": "https://www.esafety.gov.au/key-topics/esafety-guide/reddit",
+      "date": "",
+      "rating": "Age-restricted in Australia: no accounts under 16",
+      "finding": "Explains how Reddit works, its age rules and how to report abuse. An earlier eSafety report (Feb 2025) found Reddit did not ask for any age information at sign-up."
+    }
+  ]
 }

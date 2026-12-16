@@ -19,4 +19,5 @@ export const PLATFORM_INFO: { name: string; slug: string; company: string; websi
   { name: 'PBS KIDS Games', slug: 'pbs-kids-games', company: 'PBS KIDS', website: 'https://pbskids.org/' },
   { name: 'Netflix', slug: 'netflix', company: 'Netflix', website: 'https://www.netflix.com/' },
   { name: 'YouTube', slug: 'youtube', company: 'Google', website: 'https://www.youtube.com/' },
+  { name: 'Reddit', slug: 'reddit', company: 'Reddit', website: 'https://www.reddit.com/' },
 ];

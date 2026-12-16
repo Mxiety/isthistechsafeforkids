@@ -1011,5 +1011,85 @@
         ]
       }
     ]
+  },
+  "reddit": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "No US lawsuits over child safety found as of Dec 2026."
+      },
+      {
+        "kind": "h",
+        "text": "1 regulator fine (final), 1 investigation"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "UK Information Commissioner's Office: £14.47m fine (Feb 2026) for using children's data unlawfully, including not checking users' ages. Reddit withdrew its appeal in Dec 2026, so the fine is final.",
+          "Texas Attorney General: investigation into minors' privacy and safety (Dec 2024). An investigation, not a lawsuit."
+        ]
+      },
+      {
+        "kind": "p",
+        "label": "Reddit's response",
+        "text": "Reddit said it did not ask users of any age to share identity information because of its commitment to privacy and safety, and called the UK demand to collect more data on every user counterintuitive."
+      },
+      {
+        "kind": "p",
+        "label": "Reddit's own case",
+        "text": "Reddit sued in Australia's High Court, arguing the under-16 social media ban violates the right to political communication. Australia's health minister called it an attempt to protect profits."
+      }
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "date": "2026-12-04",
+        "who": "UK Information Commissioner's Office",
+        "what": "Reddit withdrew its appeal; the £14.47m fine is final.",
+        "links": [
+          {
+            "label": "ICO",
+            "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/"
+          }
+        ]
+      },
+      {
+        "date": "2026-02-24",
+        "who": "UK Information Commissioner's Office",
+        "what": "£14.47m fine for children's privacy failures.",
+        "links": [
+          {
+            "label": "ICO",
+            "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/reddit-issued-with-1447m-fine-for-children-s-privacy-failures/"
+          },
+          {
+            "label": "UNILAD Tech (Reddit's response)",
+            "url": "https://www.uniladtech.com/social-media/reddit-fined-childrens-personal-information-676140-20260224"
+          }
+        ]
+      },
+      {
+        "date": "2025-12-12",
+        "who": "High Court of Australia",
+        "what": "Reddit challenged Australia's under-16 social media ban.",
+        "links": [
+          {
+            "label": "AP News",
+            "url": "https://apnews.com/article/australia-social-media-ban-reddit-court-lawsuit-5d0d55e4f5668f66a5a3eed8f841d1ed"
+          }
+        ]
+      },
+      {
+        "date": "2024-12-12",
+        "who": "Texas Attorney General",
+        "what": "Investigation into Reddit and other platforms under Texas child privacy laws.",
+        "links": [
+          {
+            "label": "ConsumerAffairs",
+            "url": "https://www.consumeraffairs.com/news/texas-probes-online-platforms-privacy-and-safety-policies-for-minors-121224.html"
+          }
+        ]
+      }
+    ]
   }
 }
