@@ -17,7 +17,7 @@
       "messaging": "Anyone Can Message You By Default",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06",
+    "reviewed": "2026-12-15",
     "links": {
       "product": "https://discord.com/download",
       "privacy": "https://discord.com/privacy",
@@ -27,6 +27,10 @@
       {
         "label": "Platform Moderation Note",
         "text": "Each Discord your child joins has different moderation settings and rules. It's helpful to review those settings, which should be visible as soon as you join a community."
+      },
+      {
+        "label": "Web Visibility Note",
+        "text": "Starting December 2026, messages in public channels of Discoverable servers can appear on the web. Teens can turn this off in User Settings > Data and Privacy, but earlier messages stay up unless deleted."
       }
     ]
   },
@@ -48,7 +52,7 @@
       "messaging": "Anyone Can Message You By Default",
       "parentalControls": "Parents Control Some LAM Settings"
     },
-    "reviewed": "2026-12-06",
+    "reviewed": "2026-12-15",
     "links": {
       "product": "https://discord.com/download",
       "privacy": "https://discord.com/privacy",
@@ -58,6 +62,10 @@
       {
         "label": "Platform Moderation Note",
         "text": "Each Discord your child joins has different moderation settings and rules. It's helpful to review those settings, which should be visible as soon as you join a community."
+      },
+      {
+        "label": "Web Visibility Note",
+        "text": "Starting December 2026, messages in public channels of Discoverable servers can appear on the web. Teens can turn this off in User Settings > Data and Privacy, but earlier messages stay up unless deleted."
       }
     ]
   },

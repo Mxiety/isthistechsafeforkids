@@ -81,10 +81,10 @@
     },
     {
       "title": "Age checks for adults",
-      "text": "Adults can confirm their age with an on-device face estimate or an ID check where Discord receives only the age. Global rollout was pushed to the second half of 2026.",
+      "text": "Adults can confirm their age with an on-device face estimate or an ID check where Discord receives only the age. Rolled out in September 2026.",
       "source": {
-        "label": "Discord: A Safer Discord by Default",
-        "url": "https://discord.com/safety/how-discord-is-building-safer-experiences-for-teens"
+        "label": "Discord: Important Policy Updates",
+        "url": "https://discord.com/safety/important-policy-updates"
       }
     }
   ],
