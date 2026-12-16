@@ -47,7 +47,7 @@ Digital literacy inside families depends on generations living in the household,
 
 > Curiosity about a child's interests builds trust.
 
-Parents usually learn what's happening in a child's life because the child tells them, not because they watch. In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.[^stattin]
+Parents usually learn what's happening in a child's life because the child tells them, not because they watch.[^schittenhelm] In a study of 14-year-olds in Sweden, what parents knew came mainly from their children's willingness to share, and that openness, more than tracking, was linked to staying out of trouble. The authors concluded that surveillance is not the best prescription for parents.[^stattin]
 
 Online, that openness is under strain. In Thorn's 2025 survey of young people, more than one in four minors said they had an online sexual interaction.[^thorn] Teens in a University of Central Florida study said they would rather their parents talk to them than install monitoring apps, because they wanted trust and respect.[^ucf]
 
@@ -122,6 +122,8 @@ RGB LAMP is built for the enabling approach: understand the tech, set guidelines
 [^katz]: Katz, V. S., Gonzalez, C., & Clark, K. (2017). Digital inequality and developmental trajectories of low-income, immigrant, and minority children. *Pediatrics, 140*(Supplement 2), S132-S136. <https://doi.org/10.1542/peds.2016-1758R>
 
 [^cdc]: Centers for Disease Control and Prevention. (2024, May 15). Risk and protective factors. Adverse Childhood Experiences (ACEs). <https://www.cdc.gov/aces/risk-factors/index.html>
+
+[^schittenhelm]: Schittenhelm, C., Weber, C., Kops, M., & Wachs, S. (2025). Why they speak up (or don't): Reasons for and against cybergrooming disclosure among adolescent victims. *Journal of Youth and Adolescence, 54*, 2269-2287. <https://doi.org/10.1007/s10964-025-02192-x>
 
 [^stattin]: Stattin, H., & Kerr, M. (2000). Parental monitoring: A reinterpretation. *Child Development, 71*(4), 1072-1085. <https://pubmed.ncbi.nlm.nih.gov/11016567/>
 
