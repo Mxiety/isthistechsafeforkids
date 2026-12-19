@@ -11,7 +11,7 @@ interface Props {
   platformName: string;
 }
 const { listing, platformName } = Astro.props;
-const id = slugify(listing.version);
+const id = listing.anchor ?? slugify(listing.version);
 const links = listing.links;
 ---
 <section id={id} class="listing card" aria-labelledby={`${id}-title`}>

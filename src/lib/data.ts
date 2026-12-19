@@ -44,6 +44,7 @@ function validate(rows: unknown[]): Listing[] {
       checks: r.checks as Record<CheckKey, CheckVerdict>,
       reviewed: r.reviewed,
     };
+    if (r.anchor) listing.anchor = r.anchor;
     const detail = DETAILS[`${r.platform}|${r.version}`];
     if (detail) listing.detail = detail;
     if (r.aiSendsMessages) listing.aiSendsMessages = r.aiSendsMessages;

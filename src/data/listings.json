@@ -356,6 +356,7 @@
   {
     "platform": "Minecraft",
     "version": "Bedrock Edition",
+    "anchor": "bedrock-edition",
     "ages": "8+ per Common Sense Media; rated E10+",
     "proofOfAge": {
       "answer": "Birth date; a parent consents for children under 18.",
@@ -364,7 +365,7 @@
         "url": "https://support.microsoft.com/en-US/accounts-billing/manage/about-microsoft-account-age-verification"
       }
     },
-    "whatParentsShouldKnow": "Minecraft itself is creative and gentle, but its online play is only as safe as the account settings behind it. Child accounts start with chat off, and parents control multiplayer through Microsoft Family and the console's own settings. Australia's online safety regulator found in Oct 2026 that Mojang relies on kids self-reporting their age and doesn't proactively moderate third-party servers; Mojang told the regulator it scans for high-risk servers and acts on user reports. Stick to Realms or worlds with friends you know, and set spending limits.",
+    "whatParentsShouldKnow": "Bedrock Edition is the version of Minecraft played on tablets (iPad, Android, Amazon Fire), as well as phones, consoles and Windows PCs. Minecraft itself is creative and gentle, but its online play is only as safe as the account settings behind it. Child accounts start with chat off, and parents control multiplayer through Microsoft Family and the console's own settings. Australia's online safety regulator found in Oct 2026 that Mojang relies on kids self-reporting their age and doesn't proactively moderate third-party servers; Mojang told the regulator it scans for high-risk servers and acts on user reports. Stick to Realms or worlds with friends you know, and set spending limits.",
     "checks": {
       "location": "Not Shared by Default",
       "access": "All Settings Go Through Parent",
