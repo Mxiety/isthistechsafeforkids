@@ -59,6 +59,8 @@ export interface ListingLinks {
 export interface Listing {
   platform: string;
   version: string;
+  /** Optional fixed jump-link id, so shared links keep working if the version name changes. */
+  anchor?: string;
   ages: string;
   proofOfAge: { answer: string; source?: SourceLink };
   whatParentsShouldKnow: string;
